@@ -1,0 +1,13 @@
+import { launch, newPage } from './lib.mjs';
+const b = await launch(); const p = await newPage(b, 800, 800);
+await p.route('**/*.wasm', r => r.abort());
+await p.goto('http://localhost:8123/#home'); await p.waitForTimeout(500);
+const t0 = Date.now();
+const r = await p.evaluate(async () => { const { engine } = await import('/js/engine.js'); const kind = await engine.start(); const l = await engine.analyse('rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1', { depth: 10, movetime: 1500 }); const bm = await engine.bestMove('rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1', { elo: 1500 }); return { kind, cp: l[0]?.cp, pv: l[0]?.pv.slice(0, 4), bm }; });
+console.log(r, (Date.now() - t0) + 'ms', p.logs);
+const p2 = await newPage(b, 800, 800);
+await p2.goto('http://localhost:8123/#home'); await p2.waitForTimeout(300);
+const t1 = Date.now();
+const r2 = await p2.evaluate(async () => { const { engine } = await import('/js/engine.js'); const kind = await engine.start(); const l = await engine.analyse('rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1', { depth: 14 }); return { kind, cp: l[0]?.cp, depth: l[0]?.depth }; });
+console.log(r2, (Date.now() - t1) + 'ms');
+await b.close();

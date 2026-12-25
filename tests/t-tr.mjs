@@ -1,0 +1,14 @@
+import { launch, newPage, move, text } from './lib.mjs';
+const b = await launch(); const p = await newPage(b, 390, 844);
+await p.goto('http://localhost:8123/#explore'); await p.waitForSelector('#pname');
+for (const [a, c] of [['e2','e4'],['e7','e5'],['g1','f3'],['b8','c6'],['f1','c4'],['g8','f6'],['d2','d3'],['f8','c5'],['c2','c3']]) await move(p, a, c);
+console.log('EXPLORE Two Knights order:', await text(p, '#pname'), '|', await text(p, '#plesson'));
+await p.screenshot({ path: '/home/user/cot/test-results/explore-phone.png' });
+await p.goto('http://localhost:8123/#library'); await p.fill('#q', 'najdorf'); await p.waitForTimeout(400);
+console.log((await text(p, '#res')).split('\n').slice(0, 5).join(' | '));
+await p.screenshot({ path: '/home/user/cot/test-results/library-phone.png' });
+await p.goto('http://localhost:8123/#lesson-italian'); await p.waitForTimeout(500);
+await p.selectOption('#theme', 'dark'); await p.click('[data-tab=traps]'); await p.waitForTimeout(300);
+await p.screenshot({ path: '/home/user/cot/test-results/lesson-traps-dark-phone.png' });
+console.log('overflow:', await p.evaluate(() => document.documentElement.scrollWidth));
+console.log('LOGS', p.logs); await b.close();

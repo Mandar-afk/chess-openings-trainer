@@ -1,0 +1,134 @@
+{
+ "italian": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 1,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "ruy-lopez": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "queens-gambit": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "semi-slav": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "pirc-modern": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "sicilian": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 1,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "qgd": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "scotch": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "nimzo-indian": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "london": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "french": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "qga": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "kings-indian": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "caro-kann": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.546Z"
+ },
+ "slav": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "vienna": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 2,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "catalan": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "grunfeld": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 1,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "scandinavian": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 1,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "english": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "petrov": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 1,
+  "at": "2026-12-24T21:13:24.548Z"
+ },
+ "dutch": {
+  "pass": true,
+  "errors": 0,
+  "warnings": 0,
+  "at": "2026-12-24T21:13:24.548Z"
+ }
+}

@@ -1,0 +1,1274 @@
+{
+ "id": "pirc-modern",
+ "name": "Pirc and Modern Defense",
+ "side": "black",
+ "eco": "B06-B09",
+ "families": [
+  "Pirc Defense",
+  "Modern Defense"
+ ],
+ "start": "1. e4",
+ "idea": [
+  "The Pirc (1.e4 d6 2.d4 Nf6 3.Nc3 g6) and the Modern (1.e4 g6) are 'hypermodern' defences. Black lets White build a big pawn centre on e4 and d4, puts the bishop on g7 where it stares down the long diagonal at d4, castles quickly, and only then attacks the centre with a pawn break: ...e5 or ...c5.",
+  "The key idea to understand is that a big centre is both a strength and a target. If Black breaks too early, White's extra space wins; if Black waits too long, White pushes e4-e5 and gains even more room. So in every line of this lesson Black finishes development first and then hits the centre at the right moment, usually with ...e5 after ...Bg4 and ...Nc6, or with ...c5 against f2-f4 setups.",
+  "This repertoire: against the calm Classical (4.Nf3) Black pins with ...Bg4 and plays ...Nc6 and ...e5; against the Austrian Attack (4.f4) Black castles and strikes with ...c5, or dissolves the centre with ...dxe5 if White pushes e5 early; against the 150 Attack (Be3, Qd2) Black plays ...c6 and ...b5 for queenside space before committing the king. If you start with 1...g6 instead, you can usually transpose to the same positions with ...d6 and ...Nf6, so you only have one set of plans to learn."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: Classical with ...Bg4, ...Nc6 and ...e5",
+   "name": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+   "summary": "Against the quiet Classical setup, Black pins the f3 knight with ...Bg4, adds pressure on d4 with ...Nc6 and then breaks with ...e5. White must close the centre with d5, and the game turns into a closed fight where Black gets the ...f5 break and the e5 square.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes space in the centre and opens lines for the queen and the f1 bishop."
+    },
+    {
+     "san": "d6",
+     "why": "The Pirc starts modestly. The d6 pawn covers e5 and prepares ...Nf6 so that White cannot easily push e4-e5 with gain of time. Black allows a big centre now and plans to attack it later.",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "d4",
+     "why": "White grabs the full centre with two pawns side by side.",
+     "highlights": [
+      "e4",
+      "d4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops a piece and hits the e4 pawn straight away, so White has to spend a move defending it.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "The most natural defence of e4: a developing move that also covers d5.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "g6",
+     "why": "This is the Pirc proper. The bishop is heading for g7, where it will press on d4 and along the whole long diagonal.",
+     "arrows": [
+      "y:g7d4"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "The Classical Variation: White simply develops, keeps the centre solid and plans to castle kingside. It is the calmest way to meet the Pirc."
+    },
+    {
+     "san": "Bg7",
+     "why": "The bishop arrives on the long diagonal, aiming at d4 now and at b2 if the centre ever opens.",
+     "arrows": [
+      "g7d4"
+     ]
+    },
+    {
+     "san": "Be2",
+     "why": "A modest but solid square: it prepares castling and supports the f3 knight."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles. The king is very safe behind the g7 bishop and the f7, g6, h7 pawns."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles too. Both sides have finished the basics; now the fight is about the centre."
+    },
+    {
+     "san": "Bg4",
+     "why": "Black pins the f3 knight, which is one of the main defenders of d4. This prepares ...Nc6 and ...e5 with real pressure on d4.",
+     "arrows": [
+      "g4f3",
+      "f3d4"
+     ],
+     "highlights": [
+      "d4"
+     ]
+    },
+    {
+     "san": "Be3",
+     "why": "White protects d4 a second time and develops the last minor piece.",
+     "arrows": [
+      "e3d4"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Another piece aimed at d4. Black is now ready for the central break ...e5.",
+     "arrows": [
+      "c6d4"
+     ]
+    },
+    {
+     "san": "Qd2",
+     "why": "Connects the rooks and adds support to the e3 bishop. White may later think about Bh6 to trade Black's strong bishop."
+    },
+    {
+     "san": "e5",
+     "why": "The key break. Now d4 is hit by the e5 pawn and the c6 knight, while ...Bxf3 can remove a defender. White has to decide what to do with the centre right now.",
+     "arrows": [
+      "e5d4",
+      "c6d4"
+     ],
+     "highlights": [
+      "d4"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Best: White closes the centre with gain of time on the c6 knight. If White ignores the tension, ...Bxf3 and ...exd4 win a pawn (see the mistakes section).",
+     "arrows": [
+      "d5c6"
+     ]
+    },
+    {
+     "san": "Ne7",
+     "why": "The knight drops back to e7, from where it supports the ...f5 break and can reroute to g6 or c8. The centre is closed, so the play moves to the wings.",
+     "arrows": [
+      "e7g6"
+     ]
+    },
+    {
+     "san": "Rad1",
+     "why": "A useful move: the rook supports the d5 pawn and White keeps the plan Ne1 and f2-f4 in reserve."
+    },
+    {
+     "san": "Bd7",
+     "why": "Black keeps the light-squared bishop instead of trading it for the knight. With Black's centre pawns on dark squares (d6, e5), this bishop has a good future, and from d7 it supports ...f5 and ...b5."
+    },
+    {
+     "san": "Ne1",
+     "why": "White wants to play f2-f4 to attack the e5 pawn, so the knight gets out of the way of the f-pawn.",
+     "arrows": [
+      "f2f4"
+     ]
+    },
+    {
+     "san": "Ng4",
+     "why": "A neat reply: the knight attacks the e3 bishop. White does not want to give up that bishop for the knight, so it will take on g4 instead.",
+     "arrows": [
+      "g4e3"
+     ]
+    },
+    {
+     "san": "Bxg4",
+     "why": "White removes the knight before it can take on e3 and weaken the dark squares around White's king."
+    },
+    {
+     "san": "Bxg4",
+     "why": "Black recaptures, and the bishop now attacks the d1 rook through the empty e2 square.",
+     "arrows": [
+      "g4d1"
+     ]
+    },
+    {
+     "san": "f3",
+     "why": "Blocks the bishop's attack on d1 and prepares f3-f4."
+    },
+    {
+     "san": "Bd7",
+     "why": "The bishop goes back to its safe square, where it still supports ...f5."
+    },
+    {
+     "san": "f4",
+     "why": "White carries out the plan and strikes at e5 to open the f-file.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "exf4",
+     "why": "Black takes. The g7 bishop's diagonal opens and the e5 square becomes a lovely home for Black's pieces.",
+     "highlights": [
+      "e5"
+     ]
+    },
+    {
+     "san": "Bxf4",
+     "why": "White recaptures and the bishop becomes active."
+    },
+    {
+     "san": "f5",
+     "why": "Black hits e4 at once. This opens the f-file for Black's rook as well, and the position is comfortable: the g7 bishop is strong and e5 is a permanent outpost.",
+     "arrows": [
+      "f5e4"
+     ],
+     "highlights": [
+      "e5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schlechter",
+   "title": "Classical with 5.h3: ...c6, ...Qa5 and ...e5",
+   "name": "Pirc Defense: Classical Variation, Schlechter Variation",
+   "summary": "With 5.h3 White stops ...Bg4 and ...Ng4, so the pin plan from the main line is not available. Black uses a different but very common setup: ...c6, ...Nbd7, ...Qa5 and then ...e5, putting pressure on e4 after the exchange on d4.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Bg7"
+    },
+    {
+     "san": "h3",
+     "why": "The Schlechter idea: h3 takes away g4 from Black's bishop and knight. White can now play Be3 without fearing ...Ng4, and the ...Bg4 pin is gone.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles first. Without ...Bg4 available, Black will look for queenside play and the ...e5 break instead."
+    },
+    {
+     "san": "Be3",
+     "why": "Develops and protects d4. Thanks to h3 the bishop cannot be harassed by ...Ng4.",
+     "arrows": [
+      "e3d4"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "A flexible move: it controls d5 and b5, prepares ...Qa5 or ...b5, and keeps the d-pawn solidly protected after a later ...e5."
+    },
+    {
+     "san": "Qd2",
+     "why": "White lines up queen and bishop. This prepares Bh6 to trade Black's g7 bishop, and castling queenside is possible too.",
+     "arrows": [
+      "e3h6"
+     ]
+    },
+    {
+     "san": "Nbd7",
+     "why": "Develops the last knight and supports the coming ...e5.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "a4",
+     "why": "Stops ...b5 and grabs space on the queenside.",
+     "arrows": [
+      "a4a5"
+     ]
+    },
+    {
+     "san": "Qa5",
+     "why": "The queen eyes the c3 knight along the a5-e1 diagonal. Right now White's queen on d2 stands in between, but if it ever leaves, the knight is pinned to the king and stops defending e4.",
+     "arrows": [
+      "a5e1"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "Defends e4 a second time and prepares to castle, which will end the pin.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "The standard Pirc break, now well prepared by the d7 knight.",
+     "arrows": [
+      "e5d4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "White castles, so the a5-e1 diagonal no longer leads to the king and the c3 knight is free again."
+    },
+    {
+     "san": "exd4",
+     "why": "Black releases the tension. The g7 bishop's diagonal opens and the e5 square becomes available for Black's knights.",
+     "arrows": [
+      "g7d4"
+     ],
+     "highlights": [
+      "e5"
+     ]
+    },
+    {
+     "san": "Nxd4",
+     "why": "White recaptures with the knight, which is strong in the centre."
+    },
+    {
+     "san": "Re8",
+     "why": "The rook goes to the open e-file and attacks e4, which can no longer be supported by a pawn.",
+     "arrows": [
+      "e8e4"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "Rfe1",
+     "why": "White defends e4 with the rook."
+    },
+    {
+     "san": "Nc5",
+     "why": "The knight attacks the d3 bishop and adds a third piece aimed at e4.",
+     "arrows": [
+      "c5e4",
+      "c5d3"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "why": "White keeps the bishop by stepping back, and from f1 it still has the d3 square and the long road to c4 or g2."
+    },
+    {
+     "san": "Qc7",
+     "why": "The queen leaves a5, where it could be harassed by Nb3 or b4, and stays flexible on the c7-h2 diagonal. Black has a solid position with clear targets on e4 and play on the e-file."
+    }
+   ]
+  },
+  {
+   "id": "austrian",
+   "title": "Austrian Attack 4.f4: castle, then ...Na6 and ...c5",
+   "name": "Pirc Defense: Austrian Attack, Weiss Variation",
+   "summary": "The Austrian is White's most aggressive try: a three-pawn centre and a kingside attack. Black castles, prepares ...c5 with ...Na6, and when White closes the centre with d5 Black expands on the queenside with ...Rb8 and ...b5 while White attacks with Qe1-h4 and f5.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "f4",
+     "why": "The Austrian Attack: White builds a big centre with e4, d4 and f4 and threatens to push e5, chasing the f6 knight. This is the sharpest answer to the Pirc.",
+     "arrows": [
+      "e4e5"
+     ],
+     "highlights": [
+      "f6"
+     ]
+    },
+    {
+     "san": "Bg7",
+     "why": "Black stays calm and develops. A bigger centre also gives Black more targets to hit later with ...c5 or ...e5.",
+     "arrows": [
+      "g7d4"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops, supports d4 and prepares e4-e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black puts the king in safety before the centre opens. Note that 5...e5? here is a well-known trap to avoid (see the traps section)."
+    },
+    {
+     "san": "Bd3",
+     "why": "The Weiss Variation: the bishop supports e4 so White can castle and keep the centre together.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Na6",
+     "why": "The knight goes to a6 so that it does not block the c-pawn. From a6 it supports ...c5 and can jump to b4 or c7.",
+     "arrows": [
+      "a6c5",
+      "a6b4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and keeps the f-pawn ready to advance."
+    },
+    {
+     "san": "c5",
+     "why": "Black strikes at d4 from the side. Against a big pawn centre, the right plan is to challenge it with pawns.",
+     "arrows": [
+      "c5d4"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "White keeps the centre closed and gains space. The g7 bishop's diagonal is now partly blocked by the e4/d5 chain.",
+     "arrows": [
+      "d5c6"
+     ]
+    },
+    {
+     "san": "Rb8",
+     "why": "Black prepares ...b5. The rook will support the b-pawn and later the open b-file.",
+     "arrows": [
+      "b7b5"
+     ]
+    },
+    {
+     "san": "a3",
+     "why": "Keeps Black's knight out of b4, where it would trade off White's strong d3 bishop.",
+     "highlights": [
+      "b4"
+     ]
+    },
+    {
+     "san": "Nc7",
+     "why": "The knight reroutes to c7, where it supports ...b5 and watches d5.",
+     "arrows": [
+      "c7b5"
+     ]
+    },
+    {
+     "san": "a4",
+     "why": "White stops ...b5 for the moment.",
+     "arrows": [
+      "a4b5"
+     ]
+    },
+    {
+     "san": "b6",
+     "why": "Black prepares ...a6 and ...b5 anyway, while keeping the c5 pawn protected."
+    },
+    {
+     "san": "Qe1",
+     "why": "The typical Austrian queen manoeuvre: the queen heads for h4 to join a kingside attack.",
+     "arrows": [
+      "e1h4"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Supports ...b5. Black will not be distracted from the queenside plan."
+    },
+    {
+     "san": "Qh4",
+     "why": "The queen arrives on h4, ready to support f4-f5 and Bh6 against Black's king.",
+     "arrows": [
+      "h4h7"
+     ]
+    },
+    {
+     "san": "b5",
+     "why": "Black carries out the queenside break. The race is on: White attacks the king, Black opens lines on the queenside.",
+     "arrows": [
+      "b5a4"
+     ]
+    },
+    {
+     "san": "f5",
+     "why": "White starts the kingside attack. Black's best defence is counter-play: open the b-file and hit e4 and a4, and use the knight on c7 against d5.",
+     "arrows": [
+      "f5g6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "austrian-e5",
+   "title": "Austrian with an early 6.e5: dissolve the centre with ...dxe5",
+   "name": "Pirc Defense: Austrian Attack, Unzicker Attack",
+   "summary": "If White pushes e5 before finishing development, Black takes at once with ...dxe5 and puts a knight on d5. After the trades, White's e5 pawn is isolated from its friends and Black attacks it with ...f6. This is a simple, solid answer to an aggressive move.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "f4"
+    },
+    {
+     "san": "Bg7"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "e5",
+     "why": "White pushes at once to chase the f6 knight, before developing the kingside pieces.",
+     "arrows": [
+      "e4e5"
+     ]
+    },
+    {
+     "san": "dxe5",
+     "why": "Black opens the centre immediately instead of retreating the knight.",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "fxe5",
+     "why": "Recapturing with the f-pawn keeps a pawn on e5 and avoids a queen trade."
+    },
+    {
+     "san": "Nd5",
+     "why": "The knight jumps to d5, a strong central square where no White pawn can chase it any more.",
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Bc4",
+     "why": "White attacks the d5 knight.",
+     "arrows": [
+      "c4d5"
+     ]
+    },
+    {
+     "san": "Be6",
+     "why": "Black supports the knight. If White exchanges, Black's pieces come to good central squares.",
+     "arrows": [
+      "e6d5"
+     ]
+    },
+    {
+     "san": "Nxd5",
+     "why": "White trades knights."
+    },
+    {
+     "san": "Bxd5",
+     "why": "Black recaptures and offers to trade White's active bishop."
+    },
+    {
+     "san": "Bxd5",
+     "why": "White takes, removing Black's good bishop."
+    },
+    {
+     "san": "Qxd5",
+     "why": "The queen lands in the centre and hits d4 and a2. White has to be careful because the king is still in the middle.",
+     "arrows": [
+      "d5d4",
+      "d5a2"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "why": "White develops the queen and covers e4, so ...Qe4+ is not possible, and prepares to castle."
+    },
+    {
+     "san": "Qe6",
+     "why": "Black moves the queen before c2-c4 can gain time against it. On e6 it blockades the e5 pawn and stops it from going further.",
+     "highlights": [
+      "e5"
+     ]
+    },
+    {
+     "san": "c4",
+     "why": "White grabs space and prepares d4-d5 to chase the queen."
+    },
+    {
+     "san": "Nd7",
+     "why": "The last minor piece develops and heads for b6 or f6, adding pressure on e5.",
+     "arrows": [
+      "d7f6"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and finally gets the king out of the centre."
+    },
+    {
+     "san": "f6",
+     "why": "Black attacks the e5 pawn again and prepares to open the f-file for the rook. White's centre is starting to crumble.",
+     "arrows": [
+      "f6e5"
+     ],
+     "highlights": [
+      "e5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "150",
+   "title": "150 Attack (Be3, Qd2): ...c6 and ...b5 first",
+   "name": "Pirc Defense: 150 Attack",
+   "summary": "In the 150 Attack White wants Qd2, Bh6 and a kingside pawn storm. Black delays castling and grabs queenside space with ...c6 and ...b5, threatening ...b4 to win the e4 pawn. When White defends with Bd3, Black breaks with ...e5 and only castles once White has committed the king.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "Be3",
+     "why": "The 150 Attack begins: White plans Qd2 and Bh6 to trade Black's dark-squared bishop, then perhaps castles long and pushes h4-h5.",
+     "arrows": [
+      "e3h6"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "Black delays ...Bg7 and ...O-O, so White's attack has no fixed target yet. ...c6 prepares ...b5 and gives the queen a5 or b6.",
+     "arrows": [
+      "c6b5"
+     ]
+    },
+    {
+     "san": "Qd2",
+     "why": "White lines up queen and bishop for Bh6.",
+     "arrows": [
+      "d2h6"
+     ]
+    },
+    {
+     "san": "b5",
+     "why": "Black grabs queenside space and threatens ...b4, which would chase the c3 knight away from the defence of e4.",
+     "arrows": [
+      "b5b4",
+      "b4c3"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "White defends e4 in advance, so ...b4 no longer wins a pawn.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Nbd7",
+     "why": "Develops and prepares the central break ...e5.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops; White keeps the choice of castling on either side."
+    },
+    {
+     "san": "e5",
+     "why": "Black hits the centre, as in every Pirc line.",
+     "arrows": [
+      "e5d4"
+     ]
+    },
+    {
+     "san": "dxe5",
+     "why": "White releases the tension and opens the d-file."
+    },
+    {
+     "san": "dxe5",
+     "why": "Black recaptures with the pawn. The centre is now symmetrical and solid, and Black's queenside pawns give extra space."
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Ng4 hitting the e3 bishop.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Protects b5 so that White's a4 will not win it.",
+     "arrows": [
+      "a6b5"
+     ]
+    },
+    {
+     "san": "a4",
+     "why": "White probes the queenside pawns and tries to open the a-file.",
+     "arrows": [
+      "a4b5"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Develops. If White takes on b5, Black recaptures and keeps a pawn on the queenside."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles short, away from Black's queenside pawn majority."
+    },
+    {
+     "san": "Bg7",
+     "why": "Now that White's king has committed, the bishop comes to g7 to defend Black's king and support e5."
+    },
+    {
+     "san": "Ne2",
+     "why": "The knight reroutes towards g3 to aim at the f5 square.",
+     "arrows": [
+      "e2g3",
+      "g3f5"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles. The position is balanced: Black has queenside space, and the open d-file will be contested by the rooks."
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "Modern move order 1...g6: transposing to the Classical",
+   "name": "Modern Defense: Two Knights Variation",
+   "summary": "With 1...g6 Black fianchettoes first and keeps the knight at home. If White plays the natural Nc3 and Nf3, Black brings the knight to f6 and the position is exactly the Pirc Classical from the main line, so you use the same plans.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "g6",
+     "why": "The Modern Defence: Black fianchettoes first and keeps the options of ...d6, ...Nf6, ...c6 or ...a6 open.",
+     "arrows": [
+      "y:g7d4"
+     ]
+    },
+    {
+     "san": "d4",
+     "why": "White takes the centre with both pawns.",
+     "highlights": [
+      "e4",
+      "d4"
+     ]
+    },
+    {
+     "san": "Bg7",
+     "why": "The bishop goes straight to g7 and pressures d4.",
+     "arrows": [
+      "g7d4"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and protects e4."
+    },
+    {
+     "san": "d6",
+     "why": "Controls e5 so White cannot push e4-e5 freely. Black can now choose between ...Nf6 (back into the Pirc) and other setups.",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops classically."
+    },
+    {
+     "san": "Nf6",
+     "why": "Black brings the knight out and the position is now identical to the Pirc Classical after 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7. Same position, same plans.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Be2"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "Bg4"
+    },
+    {
+     "san": "Be3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Qd2"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Ne7",
+     "why": "Back in the main line structure: closed centre, with ...f5 and play for the e5 square to come."
+    }
+   ]
+  },
+  {
+   "id": "modern-f4",
+   "title": "Modern move order against 4.f4: into the Austrian",
+   "name": "Modern Defense: Pseudo-Austrian Attack",
+   "summary": "If White answers the Modern with an early f4, Black develops the knight to f6 and castles, reaching the Austrian Attack from the Pirc. Then the familiar plan with ...Na6, ...c5 and ...Rb8 applies.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Bg7"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "f4",
+     "why": "White builds the big three-pawn centre before Black's knight has come to f6.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops and hits e4. After White's next move we are in the Pirc Austrian, with the same plans as before.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "Bd3"
+    },
+    {
+     "san": "Na6"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "c5"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Rb8",
+     "why": "Exactly the Austrian line: Black prepares ...b5 while White aims for a kingside attack."
+    }
+   ]
+  },
+  {
+   "id": "geller",
+   "title": "Modern against Geller's System (Nf3 and c3)",
+   "name": "Modern Defense: Geller's System",
+   "summary": "Some White players meet 1...g6 with Nf3 and c3, building a rock-solid centre that blunts the g7 bishop. Black plays ...Nf6, castles and prepares ...e5 with ...Nbd7. After d5, Black challenges the chain with ...c6 and puts a knight on c5.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Bg7"
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops the king's knight first and keeps the option of c3 instead of Nc3."
+    },
+    {
+     "san": "d6",
+     "why": "As always, the d6 pawn controls e5."
+    },
+    {
+     "san": "c3",
+     "why": "Geller's System: the c3 pawn supports d4, so the g7 bishop hits a wall. The downside is that the knight cannot use c3.",
+     "arrows": [
+      "c3d4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops and hits e4.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "Defends e4 and prepares to castle.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles, as in every line of this lesson."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and keeps the solid centre."
+    },
+    {
+     "san": "Nbd7",
+     "why": "Black prepares the ...e5 break, with the d7 knight supporting it.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Ng4 and ...Bg4.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims a share of the centre with a pawn.",
+     "arrows": [
+      "e5d4"
+     ]
+    },
+    {
+     "san": "Re1",
+     "why": "The rook supports the e4 pawn."
+    },
+    {
+     "san": "Re8",
+     "why": "Black backs up the e5 pawn and puts the rook on the e-file, which will matter if the centre opens."
+    },
+    {
+     "san": "d5",
+     "why": "White closes the centre and gains space.",
+     "arrows": [
+      "d5c6"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "Black challenges the d5 pawn at once to open the c-file.",
+     "arrows": [
+      "c6d5"
+     ]
+    },
+    {
+     "san": "c4",
+     "why": "White supports d5 with another pawn."
+    },
+    {
+     "san": "Nc5",
+     "why": "The knight lands on c5, attacking the d3 bishop and the e4 pawn.",
+     "arrows": [
+      "c5d3",
+      "c5e4"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "White develops and defends e4 again."
+    },
+    {
+     "san": "cxd5",
+     "why": "Black opens the c-file first, so that White must recapture with a pawn."
+    },
+    {
+     "san": "cxd5",
+     "why": "White recaptures and keeps the d5 pawn."
+    },
+    {
+     "san": "Nxd3",
+     "why": "Black trades the knight for White's good bishop and gets the bishop pair."
+    },
+    {
+     "san": "Qxd3",
+     "why": "White recaptures. Black has the two bishops and plans ...Nh5 and ...f5, or play on the c-file.",
+     "highlights": [
+      "d3"
+     ]
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "Closed centre: d5 against e5 (Classical)",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O Bg4 7. Be3 Nc6 8. Qd2 e5 9. d5 Ne7 10. Rad1 Bd7",
+   "text": "After ...e5 and d5 the centre is locked, like a King's Indian. Each side plays where its pawns point: White on the queenside and with f2-f4, Black on the kingside with ...f5. The e5 pawn is the heart of Black's position; if White gets f4xe5 in good conditions, Black's g7 bishop can become strong, so the f-file and the e5 square decide the game.",
+   "white": [
+    "Play f2-f4 (after Ne1 or Nh4 moves the knight away) to attack e5 and open the f-file.",
+    "Gain queenside space with b4 and c4-c5 to open lines against d6 and c7.",
+    "Trade dark-squared bishops with Bh6 to weaken Black's king.",
+    "Keep the e4 pawn well protected so that ...f5 never wins it."
+   ],
+   "black": [
+    "Prepare ...f5 with ...Ne8, ...Nh5 or ...Ng4 and then open the f-file.",
+    "Use the e5 square for a piece after ...exf4.",
+    "Keep the light-squared bishop for ...f5 support; trade only when it wins time.",
+    "If White plays on the queenside, answer with ...c6 or ...b5 to fight for space there."
+   ],
+   "arrows": [
+    "f7f5",
+    "f2f4",
+    "b2b4"
+   ],
+   "highlights": [
+    "e5",
+    "d5"
+   ]
+  },
+  {
+   "title": "Austrian centre: e4, d5, f4 against ...c5",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Bd3 Na6 7. O-O c5 8. d5 Rb8",
+   "text": "White has a big space advantage and attacking chances on the kingside; Black has a solid king, a long-range bishop and the queenside to play on. The squares e5 and c5 matter: White wants e4-e5 to open lines towards Black's king, Black wants the centre to stay closed long enough for ...b5 to bite.",
+   "white": [
+    "Bring the queen to h4 with Qe1-h4 and push f4-f5 to attack the king.",
+    "Prepare e4-e5 to open the long diagonal of the d3 bishop towards h7.",
+    "Keep Black's knight out of b4 with a3 and slow ...b5 with a4."
+   ],
+   "black": [
+    "Expand with ...Rb8, ...Nc7, ...a6 and ...b5 to open the b-file.",
+    "Strike back at the centre with ...e6, opening the e-file against White's d5 pawn.",
+    "Use the g7 bishop and the f6 knight to keep e4-e5 under control, and trade White's attacking pieces when possible."
+   ],
+   "arrows": [
+    "b7b5",
+    "e4e5",
+    "e1h4"
+   ],
+   "highlights": [
+    "e5",
+    "c5"
+   ]
+  },
+  {
+   "title": "Open d-file after ...e5 and dxe5 (150 Attack)",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 5. Qd2 b5 6. Bd3 Nbd7 7. Nf3 e5 8. dxe5 dxe5 9. h3 a6 10. a4 Bb7 11. O-O Bg7 12. Ne2 O-O",
+   "text": "The centre pawns face each other on e4 and e5 with the d-file open. Neither side has a weakness yet, so piece play decides: who controls the d-file, and who gets a knight to a strong square such as f5 for White or c5 for Black. Black's queenside pawns (a6, b5, c6) give extra space and the chance of ...c5 and ...c4.",
+   "white": [
+    "Reroute the knight with Ne2-g3 to the f5 square.",
+    "Put pressure on b5 with a4 and try to open the a-file.",
+    "Trade Black's dark-squared bishop with Bh6 if Black's king is on g8."
+   ],
+   "black": [
+    "Take the d-file with ...Qe7 and ...Rfd8.",
+    "Gain more queenside space with ...c5 and ...c4, kicking the d3 bishop.",
+    "Use c5 as a home for a knight, from where it hits e4 and d3."
+   ],
+   "arrows": [
+    "e2g3",
+    "g3f5",
+    "c6c5"
+   ],
+   "highlights": [
+    "f5",
+    "c5"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "set",
+   "title": "The ...b5 pawn is not free: 6.Nxb5? Nxe4!",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 5. Qd2 b5 6. Nxb5 Nxe4 7. Qd3 Bf5 8. Qb3 cxb5",
+   "mistakePly": 10,
+   "explain": "White sees that b5 is only defended by the c6 pawn and sacrifices the knight, hoping for two pawns and a check on b5. But the e4 pawn was only defended by the c3 knight, so as soon as the knight leaves, e4 falls with an attack on White's queen.",
+   "punish": "Do not take the knight at once. 6...Nxe4! hits the d2 queen and takes a pawn. After 7.Qd3 Bf5 the bishop defends the e4 knight with tempo, and after 8.Qb3 cxb5 Black has simply won a piece for a pawn.",
+   "arrows": [
+    "f6e4",
+    "e4d2",
+    "c6b5"
+   ],
+   "highlights": [
+    "e4",
+    "b5"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "The pin on c3: Bh6? lets ...Nxe4 win a pawn",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. h3 O-O 6. Be3 c6 7. Qd2 Nbd7 8. a4 Qa5 9. Bh6 Bxh6 10. Qxh6 Nxe4",
+   "mistakePly": 16,
+   "explain": "Bh6 is White's favourite idea in these lines, but here the queen on d2 stands between the c3 knight and White's king on the a5-e1 diagonal. Once the queen goes to h6, the knight on c3 is pinned to the king by Black's queen on a5, so it no longer defends e4.",
+   "punish": "Take on h6 and then grab the pawn: 9...Bxh6 10.Qxh6 Nxe4. The c3 knight cannot take back because it is pinned, and Black is a clean pawn up with a strong knight in the centre. Whenever your queen is on a5 and White's king is on e1, check which White pieces are pinned before every move.",
+   "arrows": [
+    "a5e1",
+    "f6e4",
+    "g7h6"
+   ],
+   "highlights": [
+    "c3",
+    "e4"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "Austrian Attack: 5...e5? loses material",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 e5 6. dxe5 dxe5 7. Qxd8+ Kxd8 8. fxe5 Ng4 9. Bg5+ Ke8 10. Nd5",
+   "mistakePly": 9,
+   "explain": "Breaking with ...e5 is usually right in the Pirc, but not here, before Black has castled and while White's f4 pawn can recapture. After the exchanges on e5 and the queen trade, Black's king is stuck in the centre and the f6 knight is chased by the e5 pawn.",
+   "punish": "White plays 6.dxe5 and after 6...dxe5 7.Qxd8+ Kxd8 8.fxe5 the knight has no good square. After 8...Ng4 9.Bg5+ Ke8 10.Nd5 White threatens Nxc7+ forking king and rook and Black loses material. Even the better 6...Nfd7 leaves White with a big advantage. Castle first with 5...O-O and break with ...c5 instead.",
+   "arrows": [
+    "d5c7",
+    "c7a8",
+    "g5e7"
+   ],
+   "highlights": [
+    "c7",
+    "e8"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "The fork trick that does not work: 6...Nxe4?",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O Nxe4 7. Nxe4 d5 8. Nc3",
+   "mistakePly": 11,
+   "explain": "Club players know the 'fork trick': take on e4 and then fork two pieces with ...d5. It only works when White has a bishop on c4 or d3 that the d5 pawn also attacks. Here White's bishop is on e2, so ...d5 attacks just one piece.",
+   "punish": "After 7.Nxe4 d5 the knight simply steps back with 8.Nc3 and Black has given up a knight for one pawn. Before trying ...Nxe4 and ...d5, always check that the pawn on d5 will really attack two White pieces.",
+   "arrows": [
+    "d6d5",
+    "e4c3"
+   ],
+   "highlights": [
+    "e4",
+    "e2"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "9.h3? ignores the tension: ...Bxf3, ...exd4 and ...Nxe4",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O Bg4 7. Be3 Nc6 8. Qd2 e5 9. h3 Bxf3 10. Bxf3 exd4 11. Bxd4 Nxe4 12. Bxe4 Nxd4",
+   "mistakePly": 16,
+   "explain": "After ...e5 White must decide the centre with d5. A natural move like 9.h3 lets Black remove the f3 knight and open the e-file and the long diagonal, and suddenly the d4 bishop is attacked by both the c6 knight and the g7 bishop.",
+   "punish": "9...Bxf3 10.Bxf3 exd4 11.Bxd4 Nxe4! The knight leaves f6, so the g7 bishop now also hits d4. After 12.Bxe4 Nxd4 Black has won a pawn. White can grab b7 back with Bxb7, but after ...Rb8 Black's pieces are very active and Stockfish still gives Black about a pawn's advantage. The same trick works against other slow moves such as 9.Rad1.",
+   "arrows": [
+    "g4f3",
+    "f6e4",
+    "g7d4"
+   ],
+   "highlights": [
+    "d4",
+    "e4"
+   ]
+  },
+  {
+   "title": "150 Attack: 6.d5? and the ...b4 trick",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 5. Qd2 b5 6. d5 b4 7. Nd1 Nxe4",
+   "mistakePly": 10,
+   "explain": "White attacks the c6 pawn, but forgets that the c3 knight is the only defender of e4. The ...b5 advance was played exactly to threaten ...b4.",
+   "punish": "6...b4! kicks the knight. Wherever it goes, it stops defending e4, and after 7.Nd1 Nxe4 Black is a clean pawn up with an active knight. In the 150 Attack always count the defenders of e4 when Black's b-pawn reaches b5.",
+   "arrows": [
+    "b5b4",
+    "b4c3",
+    "f6e4"
+   ],
+   "highlights": [
+    "e4",
+    "c3"
+   ]
+  },
+  {
+   "title": "Austrian: 8.Be3? walks into ...Ng4",
+   "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Bd3 Na6 7. O-O c5 8. Be3 Ng4 9. Bc1 cxd4 10. Nb5 Ne3 11. Bxe3 dxe3",
+   "mistakePly": 14,
+   "explain": "Be3 looks like normal development, but the bishop can be hit by ...Ng4, and when it moves away the d4 pawn, already attacked by the c5 pawn and the g7 bishop, has lost a defender.",
+   "punish": "8...Ng4! attacks the bishop. After 9.Bc1 cxd4 Black has won a pawn, and the knight goes on to e3. After 10.Nb5 Ne3 11.Bxe3 dxe3 Black is a pawn up with the bishop pair, and the pawn on e3 cramps White. White had to play 8.d5 as in the Austrian line.",
+   "arrows": [
+    "f6g4",
+    "g4e3",
+    "c5d4"
+   ],
+   "highlights": [
+    "e3",
+    "d4"
+   ]
+  },
+  {
+   "title": "Modern: 4.e5? just loses a pawn",
+   "moves": "1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. e5 dxe5 5. dxe5 Qxd1+ 6. Nxd1 Bxe5",
+   "mistakePly": 6,
+   "explain": "In the Pirc, e4-e5 at least chases a knight from f6. In the Modern the knight is still on g8, so e5 attacks nothing, and the pawn on e5 can be won because the g7 bishop already aims at it.",
+   "punish": "4...dxe5 5.dxe5 Qxd1+ 6.Nxd1 Bxe5. The queens are off and Black has an extra pawn and a fine position. This is one reason the Modern move order keeps the knight at home: White's e5 push loses its point.",
+   "arrows": [
+    "g7e5",
+    "d8d1"
+   ],
+   "highlights": [
+    "e5"
+   ]
+  }
+ ]
+}

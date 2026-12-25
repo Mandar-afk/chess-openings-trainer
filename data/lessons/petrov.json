@@ -1,0 +1,1126 @@
+{
+ "id": "petrov",
+ "name": "Petrov's Defense",
+ "side": "black",
+ "eco": "C42-C43",
+ "families": [
+  "Petrov's Defense"
+ ],
+ "start": "1. e4 e5 2. Nf3 Nf6",
+ "idea": [
+  "Black answers 2.Nf3 with a counterattack: instead of defending e5, the knight hits e4. The positions are symmetrical and solid, and Black gets free, active piece play without weakening the pawn structure.",
+  "The key rule: after 3.Nxe5 kick the knight with 3...d6 first and only then take on e4. Taking at once lets White use the e-file with Qe2. Throughout the opening, watch out for pins on the e-file against your king: the e4 knight is your best piece, but it can also become a target.",
+  "Against White's main tries (3.Nxe5, 3.d4, 3.Nc3 and 3.Bc4) Black develops quickly, castles and fights for the e4 and e5 squares. This lesson also shows the traps Black can set, the tricks Black must avoid, and how to punish White's typical mistakes."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: Classical Attack, 5.d4 d5 6.Bd3 Bd6",
+   "name": "Petrov's Defense: Classical Attack, Marshall Variation",
+   "summary": "Black wins back the pawn with ...d6 and ...Nxe4, supports the knight with ...d5 and develops the bishop to d6. When White attacks with c4 and Nc3, Black trades on c3 and takes on c4 to get free play against White's centre.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "The main move: White takes the pawn."
+    },
+    {
+     "san": "d6",
+     "why": "First kick the knight! Taking on e4 straight away runs into Qe2 tricks on the e-file (see Traps).",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "The knight retreats to its best square."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Now Black wins the pawn back. Material is level and Black's knight stands actively in the centre."
+    },
+    {
+     "san": "d4",
+     "why": "The Classical Attack: White builds a centre and prepares Bd3 to challenge the e4 knight.",
+     "arrows": [
+      "d4d5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Supports the e4 knight with a pawn and gives Black an equal share of the centre.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "Develops and attacks the e4 knight.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Bd6",
+     "why": "Black develops actively, aiming at h2, and prepares to castle.",
+     "arrows": [
+      "d6h2"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and gets the rook ready for e1."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles too; the f8 rook can come to e8 later."
+    },
+    {
+     "san": "c4",
+     "why": "White attacks d5, the pawn that supports the e4 knight.",
+     "arrows": [
+      "c4d5"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "Black holds d5 with a pawn and keeps the knight firmly on e4.",
+     "arrows": [
+      "c6d5"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "White challenges the e4 knight once more.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Nxc3",
+     "why": "Black trades the knight before it is attacked too often."
+    },
+    {
+     "san": "bxc3",
+     "why": "White recaptures. The c-pawns are doubled but control d4, and the b-file opens."
+    },
+    {
+     "san": "dxc4",
+     "why": "Black gives up the centre pawn for free piece play: White's bishop must recapture."
+    },
+    {
+     "san": "Bxc4",
+     "why": "White recaptures. White has central pawns on c3 and d4 and active pieces."
+    },
+    {
+     "san": "Bg4",
+     "why": "Black pins the f3 knight and adds pressure on d4.",
+     "arrows": [
+      "g4d1"
+     ],
+     "highlights": [
+      "d4"
+     ]
+    },
+    {
+     "san": "Re1",
+     "why": "White's rook takes the open e-file."
+    },
+    {
+     "san": "Nd7",
+     "why": "Black develops the last minor piece; the knight can go to f6 or b6."
+    },
+    {
+     "san": "h3",
+     "why": "White asks the bishop to decide."
+    },
+    {
+     "san": "Bh5",
+     "why": "Black keeps the pin. The game is balanced: White's centre against Black's well-placed pieces and the targets on c3 and d4.",
+     "arrows": [
+      "h5d1"
+     ],
+     "highlights": [
+      "c3",
+      "d4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nc3",
+   "title": "5.Nc3: opposite-side castling",
+   "name": "Petrov's Defense: Nimzowitsch Attack",
+   "summary": "White trades knights, recaptures with the d-pawn and castles long. Black castles short, regroups with ...Nd7-f6 and prepares counterplay with ...c6, ...d5 and ...Qa5.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "The main move: White takes the pawn."
+    },
+    {
+     "san": "d6",
+     "why": "First kick the knight! Taking on e4 straight away runs into Qe2 tricks on the e-file (see Traps).",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "The knight retreats to its best square."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Now Black wins the pawn back. Material is level and Black's knight stands actively in the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "White challenges the e4 knight with a developing move.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Nxc3",
+     "why": "Black trades knights."
+    },
+    {
+     "san": "dxc3",
+     "why": "White recaptures towards the centre to open the d-file and the c1 bishop, planning queenside castling."
+    },
+    {
+     "san": "Be7",
+     "why": "Black develops and prepares to castle."
+    },
+    {
+     "san": "Be3",
+     "why": "White develops, aiming for Qd2 and O-O-O."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "Qd2",
+     "why": "Connects the rooks; long castling comes next."
+    },
+    {
+     "san": "Nd7",
+     "why": "The knight heads for f6, where it guards the king and supports ...d5.",
+     "arrows": [
+      "d7f6"
+     ]
+    },
+    {
+     "san": "O-O-O",
+     "why": "Opposite-side castling: White will attack Black's king with the kingside pawns."
+    },
+    {
+     "san": "c6",
+     "why": "Prepares ...d5 and ...Qa5, starting Black's own play against White's king.",
+     "arrows": [
+      "d8a5"
+     ]
+    },
+    {
+     "san": "h4",
+     "why": "White's pawn storm begins.",
+     "arrows": [
+      "h4h5"
+     ]
+    },
+    {
+     "san": "Re8",
+     "why": "Black brings the rook to the e-file and frees f8 so the bishop can help defend the king."
+    },
+    {
+     "san": "Bd3",
+     "why": "White points the bishop at h7.",
+     "arrows": [
+      "d3h7"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The knight guards h7 and the kingside. Black is solid and will counter with ...d5, ...b5 and ...Qa5.",
+     "arrows": [
+      "f6h7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cozio",
+   "title": "5.Qe2: the Cozio Attack",
+   "name": "Petrov's Defense: Cozio Attack",
+   "summary": "White pins the e4 knight. Black must answer 5...Qe7 at once; after the queens come off, Black reaches a comfortable endgame with ...c6, ...Na6 and ...Nc5.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "The main move: White takes the pawn."
+    },
+    {
+     "san": "d6",
+     "why": "First kick the knight! Taking on e4 straight away runs into Qe2 tricks on the e-file (see Traps).",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "The knight retreats to its best square."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Now Black wins the pawn back. Material is level and Black's knight stands actively in the centre."
+    },
+    {
+     "san": "Qe2",
+     "why": "The Cozio Attack. White pins the e4 knight against Black's king.",
+     "arrows": [
+      "r:e2e8"
+     ],
+     "highlights": [
+      "r:e4"
+     ]
+    },
+    {
+     "san": "Qe7",
+     "why": "The only good move: Black puts the queen on the e-file so the knight is no longer pinned to the king.",
+     "arrows": [
+      "e7e2"
+     ]
+    },
+    {
+     "san": "d3",
+     "why": "Attacks the e4 knight.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The knight retreats; there is no pin any more."
+    },
+    {
+     "san": "Bg5",
+     "why": "Develops with a pin on the f6 knight.",
+     "arrows": [
+      "g5f6"
+     ]
+    },
+    {
+     "san": "Qxe2+",
+     "why": "Black trades queens. The game becomes a quiet endgame where Black has no problems."
+    },
+    {
+     "san": "Bxe2",
+     "why": "White recaptures."
+    },
+    {
+     "san": "Be7",
+     "why": "Breaks the pin and prepares to castle."
+    },
+    {
+     "san": "Nc3",
+     "why": "White develops the knight."
+    },
+    {
+     "san": "c6",
+     "why": "Takes d5 and b5 away from White's knight.",
+     "highlights": [
+      "d5",
+      "b5"
+     ]
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Bg4 and ...Ng4.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "Na6",
+     "why": "The knight heads for c5 via a6.",
+     "arrows": [
+      "a6c5"
+     ]
+    },
+    {
+     "san": "Bd2",
+     "why": "The bishop steps back and White prepares long castling."
+    },
+    {
+     "san": "Bd7",
+     "why": "Black develops and connects the rooks."
+    },
+    {
+     "san": "O-O-O",
+     "why": "White castles long."
+    },
+    {
+     "san": "Nc5",
+     "why": "The knight lands on a fine square, eyeing d3 and e4. Black is fully equal.",
+     "arrows": [
+      "c5d3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "title": "3.d4: the Modern Attack",
+   "name": "Petrov's Defense: Modern Attack, Center Variation",
+   "summary": "Black takes on e4 and supports the knight with ...d5. After White wins back the pawn, ...Nd7 trades off the e5 knight and Black develops calmly to a balanced position.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "d4",
+     "why": "The Modern Attack: White opens the centre at once.",
+     "arrows": [
+      "d4e5"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "Black takes the e4 pawn. The e5 pawn is attacked, but so is White's centre."
+    },
+    {
+     "san": "Bd3",
+     "why": "Develops and attacks the e4 knight.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Supports the knight with a pawn.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "White wins back the pawn."
+    },
+    {
+     "san": "Nd7",
+     "why": "Black challenges the strong e5 knight at once.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "Nxd7",
+     "why": "White trades knights."
+    },
+    {
+     "san": "Bxd7",
+     "why": "Black recaptures and develops a piece."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and gets the king safe."
+    },
+    {
+     "san": "Be7",
+     "why": "Black develops calmly and prepares to castle."
+    },
+    {
+     "san": "Nd2",
+     "why": "White challenges the e4 knight.",
+     "arrows": [
+      "d2e4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The knight retreats rather than allow a trade that helps White develop."
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Bg4 and ...Ng4.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "Nf3",
+     "why": "The knight heads for e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Re8",
+     "why": "Black takes the e-file. The symmetrical pawns give a balanced game."
+    }
+   ]
+  },
+  {
+   "id": "three-knights",
+   "title": "3.Nc3: pin the knight with 3...Bb4",
+   "name": "Petrov's Defense: Three Knights Game",
+   "summary": "Black pins the knight that defends e4. After White takes on e5, Black castles, trades on c3 and wins back the e4 pawn, then reroutes the knight to e6.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "The Three Knights. White defends e4 instead of taking on e5.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "why": "Black pins the knight that defends e4 and keeps the game in Petrov style.",
+     "arrows": [
+      "b4c3"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "White takes the pawn."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles first. The e4 pawn is attacked twice and ...Re8 will add pressure on the e-file.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nd3",
+     "why": "The knight retreats and attacks the b4 bishop.",
+     "arrows": [
+      "d3b4"
+     ]
+    },
+    {
+     "san": "Bxc3",
+     "why": "Black trades so the knight can take e4."
+    },
+    {
+     "san": "dxc3",
+     "why": "White recaptures towards the centre, opening the c1 bishop."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Black wins the pawn back; material is level."
+    },
+    {
+     "san": "Be2",
+     "why": "White develops and prepares to castle."
+    },
+    {
+     "san": "Re8",
+     "why": "The rook takes the e-file and supports the e4 knight.",
+     "arrows": [
+      "e8e4"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "White castles kingside."
+    },
+    {
+     "san": "d6",
+     "why": "Black opens the c8 bishop and controls e5."
+    },
+    {
+     "san": "Re1",
+     "why": "White challenges the e-file."
+    },
+    {
+     "san": "Bf5",
+     "why": "Black develops and protects the e4 knight.",
+     "arrows": [
+      "f5e4"
+     ]
+    },
+    {
+     "san": "f3",
+     "why": "White kicks the knight."
+    },
+    {
+     "san": "Ng5",
+     "why": "The knight retreats to g5, heading for e6.",
+     "arrows": [
+      "g5e6"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "why": "White clears the e-file for the rook."
+    },
+    {
+     "san": "Ne6",
+     "why": "The knight reaches e6, a safe square that eyes f4, d4 and c5. Black is comfortable.",
+     "arrows": [
+      "e6f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "italian",
+   "title": "3.Bc4: take the pawn and play ...f6",
+   "name": "Petrov's Defense: Italian Variation",
+   "summary": "Against 3.Bc4 Black simply takes on e4. If White gambits with 4.Nc3, Black trades knights and must play 5...f6 to stop Ng5. Black keeps the extra pawn with a solid position.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bc4",
+     "why": "White ignores e5 and develops. This lets Black take the e4 pawn; Stockfish rates 3.Bc4 as a small error."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Black takes the pawn."
+    },
+    {
+     "san": "Nc3",
+     "why": "White offers a gambit: development in return for a pawn.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Nxc3",
+     "why": "Black trades the knight and removes a White attacker."
+    },
+    {
+     "san": "dxc3",
+     "why": "White recaptures towards the centre and opens lines for the queen and bishop."
+    },
+    {
+     "san": "f6",
+     "why": "The key move: ...f6 protects e5 and stops Ng5 against f7. Almost every other move loses to Ng5 (see Traps).",
+     "arrows": [
+      "f6e5"
+     ],
+     "highlights": [
+      "g5",
+      "f7"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "why": "White prepares f4 to open the f-file against Black's king.",
+     "arrows": [
+      "f2f4"
+     ]
+    },
+    {
+     "san": "g6",
+     "why": "Black takes the f5 square away from the knight.",
+     "highlights": [
+      "f5"
+     ]
+    },
+    {
+     "san": "f4",
+     "why": "White opens lines.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "Qe7",
+     "why": "The queen defends e5 and watches the e-file."
+    },
+    {
+     "san": "f5",
+     "why": "White keeps pushing to open the kingside.",
+     "arrows": [
+      "f5g6"
+     ]
+    },
+    {
+     "san": "Qg7",
+     "why": "The queen guards the kingside squares and e5."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles towards the half-open f-file."
+    },
+    {
+     "san": "c6",
+     "why": "Black prepares ...d5, gaining time against the c4 bishop. Black is a pawn up with a solid position.",
+     "arrows": [
+      "d7d5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "french",
+   "title": "5.d3: the quiet French Attack",
+   "name": "Petrov's Defense: French Attack",
+   "summary": "White kicks the knight with d3 and then spends another tempo on d4. Black retreats to f6, mirrors White's setup and has an easy, equal game.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "White takes the centre and frees the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black answers symmetrically and claims an equal share of the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops with an attack on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The Petrov: instead of defending e5, Black counterattacks e4. If White takes on e5, Black wins back the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "why": "The main move: White takes the pawn."
+    },
+    {
+     "san": "d6",
+     "why": "First kick the knight! Taking on e4 straight away runs into Qe2 tricks on the e-file (see Traps).",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "The knight retreats to its best square."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Now Black wins the pawn back. Material is level and Black's knight stands actively in the centre."
+    },
+    {
+     "san": "d3",
+     "why": "The French Attack: White kicks the knight with a pawn.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The knight retreats; Black's position is very comfortable."
+    },
+    {
+     "san": "d4",
+     "why": "White spends a second move on the d-pawn to take more space."
+    },
+    {
+     "san": "d5",
+     "why": "Black matches White in the centre."
+    },
+    {
+     "san": "Bd3",
+     "why": "White develops the bishop to an active square."
+    },
+    {
+     "san": "Bd6",
+     "why": "Black develops symmetrically."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles kingside."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "Bg5",
+     "why": "Pins the f6 knight.",
+     "arrows": [
+      "g5f6"
+     ]
+    },
+    {
+     "san": "Bg4",
+     "why": "Black answers with the same pin. The symmetrical position is equal.",
+     "arrows": [
+      "g4f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "The Classical Petrov: Black's knight on e4",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 c6",
+   "text": "The pawns are symmetrical (d4 against d5), but Black's knight on e4 is a strong central piece supported by the d5 pawn. White tries to undermine it with c4, Nc3 and Re1; Black tries to keep it or trade it at a moment that leaves White with weaknesses.",
+   "white": [
+    "Attack d5 with c4 and the queen from b3 or c2.",
+    "Challenge the e4 knight with Nc3 and Re1.",
+    "Aim the d3 bishop and queen at h7."
+   ],
+   "black": [
+    "Support the knight with ...d5, ...Bf5 or ...f5, and use ...Re8 on the e-file.",
+    "Trade on c3 and take on c4 when it leaves White with doubled c-pawns.",
+    "Pin the f3 knight with ...Bg4 to add pressure on d4."
+   ],
+   "arrows": [
+    "c4d5",
+    "c3e4",
+    "d5e4"
+   ],
+   "highlights": [
+    "e4",
+    "d4"
+   ]
+  },
+  {
+   "title": "Opposite-side castling after 5.Nc3 Nxc3 6.dxc3",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Nc3 Nxc3 6. dxc3 Be7 7. Be3 O-O 8. Qd2 Nd7 9. O-O-O",
+   "text": "White has doubled c-pawns but quick development and a king on the queenside, ready for a pawn storm on the kingside. Black has a solid, healthy structure and counterplay against White's king.",
+   "white": [
+    "Push h4-h5 and g4-g5 against Black's king.",
+    "Aim the bishop at h7 with Bd3.",
+    "Put the rooks on the d- and e-files."
+   ],
+   "black": [
+    "Defend with ...Nf6 and ...Re8, bringing the bishop back to f8.",
+    "Counterattack with ...c6, ...d5, ...b5 and ...Qa5.",
+    "Keep the centre closed so White's attack is slower than it looks."
+   ],
+   "arrows": [
+    "h4h5",
+    "d7f6",
+    "b7b5"
+   ],
+   "highlights": [
+    "h7",
+    "c3"
+   ]
+  },
+  {
+   "title": "Symmetrical centre in the Modern Attack (3.d4)",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bd3 d5 5. Nxe5 Nd7 6. Nxd7 Bxd7 7. O-O Be7",
+   "text": "Both sides have a pawn in the centre (d4 and d5) and an open e-file. Black has two bishops and easy development; White has a small lead in time and will try to use the e5 square.",
+   "white": [
+    "Challenge the e4 knight with Nd2 or Re1.",
+    "Attack the d5 pawn with c4.",
+    "Use the e5 square for a knight via d2 and f3."
+   ],
+   "black": [
+    "Castle and take the e-file with ...Re8.",
+    "Keep the knight on e4 or retreat it to f6 when White challenges it.",
+    "Trade the light-squared bishops with ...Bf5 to reduce White's attacking chances."
+   ],
+   "arrows": [
+    "f3e5",
+    "e8e1"
+   ],
+   "highlights": [
+    "e5",
+    "e4"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "set",
+   "title": "The Marshall trap: ...Bxh2+ and ...Nxf2",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 Bg4 9. cxd5 f5 10. Re1 Bxh2+ 11. Kxh2 Nxf2 12. Qc2 Nxd3 13. Qxd3 Bxf3",
+   "mistakePly": 18,
+   "explain": "8...Bg4 is a little risky (8...c6 is the main move), but it sets a trap. After 9...f5, the natural 10.Re1 lets Black sacrifice on h2 and fork the queen with the knight on f2.",
+   "punish": "10...Bxh2+ 11.Kxh2 Nxf2 forks the queen and the d3 bishop. After 12.Qc2 Nxd3 13.Qxd3 Bxf3 Black has won material and White's king is exposed. White should play 10.Nc3.",
+   "arrows": [
+    "d6h2",
+    "e4f2",
+    "f2d1"
+   ],
+   "highlights": [
+    "r:h2",
+    "r:f2"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "3.Bc4: 5.Bxf7+? just loses a piece",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nc3 Nxc3 5. Bxf7+ Kxf7 6. dxc3 d5 7. Nxe5+ Kg8",
+   "mistakePly": 8,
+   "explain": "White checks on f7 hoping that Nxe5+ will cause trouble, but the knight on c3 is still hanging and Black's king is perfectly safe on g8.",
+   "punish": "Take with 5...Kxf7, then 6...d5 grabs the centre. After 7.Nxe5+ Kg8 Black is a piece up, and the king on g8 is safe behind the pawns.",
+   "arrows": [
+    "f7c4",
+    "d7d5"
+   ],
+   "highlights": [
+    "r:f7"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "3...Nxe4? 4.Qe2 Nf6?? 5.Nc6+ wins the queen",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4 4. Qe2 Nf6 5. Nc6+ Qe7 6. Nxe7 Bxe7",
+   "mistakePly": 7,
+   "explain": "Copying White with 3...Nxe4 lets White play Qe2 on the open e-file. Retreating the knight opens the file completely, and the e5 knight moves with a discovered check, attacking the queen.",
+   "punish": "5.Nc6+ is check from the queen on e2 and attacks Black's queen at the same time. Black loses the queen. Against 3.Nxe5 always play 3...d6 first; if you did take, 4...Qe7 is the only move.",
+   "arrows": [
+    "e5c6",
+    "r:e2e8",
+    "c6d8"
+   ],
+   "highlights": [
+    "r:d8",
+    "r:e8"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "Cozio: 5...d5?? leaves the pinned knight hanging",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Qe2 d5 6. d3 f5 7. dxe4 fxe4 8. Nd4",
+   "mistakePly": 9,
+   "explain": "After 5.Qe2 the e4 knight is pinned to Black's king and cannot move. Supporting it with ...d5 does not help: d3 attacks it again and the knight is lost.",
+   "punish": "6.d3 wins the knight; after 6...f5 7.dxe4 fxe4 8.Nd4 Black has only two pawns for the piece. The right answer to 5.Qe2 is 5...Qe7.",
+   "arrows": [
+    "d3e4",
+    "r:e2e8"
+   ],
+   "highlights": [
+    "r:e4"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "3.Bc4 gambit: forget ...f6 and Ng5 crashes in",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nc3 Nxc3 5. dxc3 d6 6. Ng5 Be6 7. Bxe6 fxe6 8. Qf3",
+   "mistakePly": 9,
+   "explain": "After 5.dxc3 White threatens Ng5 against f7, supported by the c4 bishop and the queen coming to f3 or h5. A normal developing move like ...d6 or ...Nc6 does nothing about it.",
+   "punish": "6.Ng5 attacks f7. After 6...Be6 7.Bxe6 fxe6 8.Qf3 White hits f7 and b7 and wins material. Black must play 5...f6, which keeps the knight out of g5.",
+   "arrows": [
+    "f3g5",
+    "g5f7",
+    "f3b7"
+   ],
+   "highlights": [
+    "r:f7",
+    "r:b7"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Cochrane Gambit: 4.Nxf7? gives up a knight for two pawns",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nxf7 Kxf7 5. d4 c5",
+   "mistakePly": 6,
+   "explain": "Instead of retreating, White sacrifices the knight on f7 to drag Black's king out and build a big centre. It is dangerous if Black is careless, but objectively White does not get enough for the piece.",
+   "punish": "Take with 4...Kxf7 and strike at the centre with ...c5 at the first chance. Develop, tuck the king away with ...Kg8 later, and the extra piece will tell.",
+   "arrows": [
+    "c7c5",
+    "c5d4"
+   ],
+   "highlights": [
+    "d4",
+    "f7"
+   ]
+  },
+  {
+   "title": "3.d4 Nxe4 4.Nc3? Nxc3 5.bxc3 e4",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Nc3 Nxc3 5. bxc3 e4 6. Nd2 d5",
+   "mistakePly": 6,
+   "explain": "White develops naturally, but the trade on c3 gives White doubled pawns, and Black's e-pawn can advance with gain of time against the f3 knight.",
+   "punish": "4...Nxc3 5.bxc3 e4 kicks the knight, and 6...d5 gives Black a strong pawn chain. White is a pawn down with a damaged structure.",
+   "arrows": [
+    "e5e4",
+    "e4f3"
+   ],
+   "highlights": [
+    "r:c3",
+    "r:c2"
+   ]
+  },
+  {
+   "title": "3.d4 Nxe4 4.Bc4? does not win the pawn back",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bc4 d5 5. Bb3 exd4",
+   "mistakePly": 6,
+   "explain": "White develops the bishop to c4, aiming at f7, but it is simply kicked by ...d5. White has not regained the pawn and Black's centre grows.",
+   "punish": "4...d5 gains time on the bishop, and after 5.Bb3 exd4 Black has an extra pawn and a strong knight on e4. Against 3.d4 White should play 4.Bd3 or 4.dxe5.",
+   "arrows": [
+    "d7d5",
+    "d5c4",
+    "e5d4"
+   ],
+   "highlights": [
+    "d5",
+    "e4"
+   ]
+  },
+  {
+   "title": "3.Bc4 gambit: 5.bxc3? recaptures the wrong way",
+   "moves": "1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nc3 Nxc3 5. bxc3 d5 6. Bb3 e4 7. Nd4",
+   "mistakePly": 8,
+   "explain": "Recapturing with the b-pawn keeps White's d-pawn blocking the c1 bishop and the queen. White loses the open lines that were the whole point of the gambit.",
+   "punish": "5...d5 hits the bishop and 6...e4 kicks the knight. Black is a pawn up with a big centre and White has no attack. Remember the difference: after 5.dxc3 Black needs 5...f6, after 5.bxc3 Black just takes the centre.",
+   "arrows": [
+    "d7d5",
+    "e5e4"
+   ],
+   "highlights": [
+    "d5",
+    "e4"
+   ]
+  }
+ ]
+}

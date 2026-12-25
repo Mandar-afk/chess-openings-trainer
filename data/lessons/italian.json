@@ -1,0 +1,920 @@
+{
+ "id": "italian",
+ "name": "Italian Game",
+ "side": "white",
+ "eco": "C50-C54",
+ "families": [
+  "Italian Game"
+ ],
+ "start": "1. e4 e5 2. Nf3 Nc6 3. Bc4",
+ "idea": [
+  "White develops fast, puts the bishop on c4 where it looks straight at f7, and castles early. The f7 pawn is Black's weakest point at the start because only the king defends it.",
+  "The modern way to play it is slow and solid: c3 and d3 build a small, unbreakable centre, then White improves every piece (Re1, h3, the knight trip Nbd2-f1-g3) before choosing a break with d3-d4 or a kingside attack.",
+  "You win the Italian at club level by knowing the plans, not by memorising long lines. Black's most common errors are tactical slips around f7 and e5, and this lesson shows you how to punish them."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: the slow Giuoco Pianissimo",
+   "name": "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line",
+   "summary": "Both sides develop calmly. White builds with c3, d3, Re1 and h3, then sends the queen's knight to g3 via d2 and f1 while keeping the light-squared bishop. Black breaks with ...d5 at the end.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "f1c4",
+      "d1h5"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre and keeps White from playing d4 for free."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops with a threat: the e5 pawn is attacked.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Defends e5 and develops a knight towards the centre.",
+     "arrows": [
+      "c6e5"
+     ]
+    },
+    {
+     "san": "Bc4",
+     "why": "The Italian bishop. It controls d5 and points at f7, the square only Black's king defends.",
+     "arrows": [
+      "c4f7"
+     ],
+     "highlights": [
+      "r:f7"
+     ]
+    },
+    {
+     "san": "Bc5",
+     "why": "The Giuoco Piano. Black copies White and aims the bishop at f2.",
+     "arrows": [
+      "c5f2"
+     ]
+    },
+    {
+     "san": "c3",
+     "why": "Prepares d4 later and takes the d4 square away from Black's knight.",
+     "arrows": [
+      "c3d4"
+     ],
+     "highlights": [
+      "d4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and attacks e4, so White must look after the pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "d3",
+     "why": "Defends e4 calmly. White keeps the centre closed and plans to improve every piece first; that is why this line is called 'very quiet' (pianissimo).",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "d6",
+     "why": "Supports e5 and opens the diagonal for the c8 bishop."
+    },
+    {
+     "san": "O-O",
+     "why": "King to safety, and the f1 rook can come to e1."
+    },
+    {
+     "san": "O-O",
+     "why": "Black also tucks the king away."
+    },
+    {
+     "san": "Re1",
+     "why": "Defends e4 with the rook, which frees the b1 knight to leave d2 later without dropping the pawn.",
+     "arrows": [
+      "e1e4"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Makes the a7 square available for the bishop, so a later b4 or d4 does not gain time against it. It also stops Bb5 and Nb5."
+    },
+    {
+     "san": "Bb3",
+     "why": "Steps back before Black can hit the bishop with ...Na5 or ...b5. On b3 it still aims down the a2-g8 diagonal.",
+     "arrows": [
+      "b3f7"
+     ]
+    },
+    {
+     "san": "Ba7",
+     "why": "Safe from d3-d4, and the bishop keeps its eye on f2.",
+     "arrows": [
+      "a7f2"
+     ]
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Bg4 pinning the knight and ...Ng4 hitting f2. It also gives the king an escape square later.",
+     "highlights": [
+      "g4"
+     ]
+    },
+    {
+     "san": "h6",
+     "why": "The same idea for Black: no Bg5 pin and no Ng5 jumping at f7.",
+     "highlights": [
+      "g5"
+     ]
+    },
+    {
+     "san": "Nbd2",
+     "why": "The start of the Italian knight tour: d2, then f1, then g3 or e3, heading for f5 or d5.",
+     "arrows": [
+      "b1d2",
+      "d2f1"
+     ]
+    },
+    {
+     "san": "Re8",
+     "why": "Supports e5 so Black can think about ...d5 or ...Be6 without the centre falling apart."
+    },
+    {
+     "san": "Nf1",
+     "why": "Clears the way for the c1 bishop and heads for g3, where the knight eyes f5 and h5.",
+     "arrows": [
+      "f1g3",
+      "g3f5"
+     ]
+    },
+    {
+     "san": "Be6",
+     "why": "Black offers to trade White's strong b3 bishop.",
+     "arrows": [
+      "e6b3"
+     ]
+    },
+    {
+     "san": "Bc2",
+     "why": "White keeps the bishop instead of trading. From c2 it supports e4 and can later help a kingside attack or the d4 break.",
+     "arrows": [
+      "c2h7"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Black's freeing break in the centre, backed by the e6 bishop and the f6 knight. From here White chooses between Ng3, exd5 and d4 depending on how the centre opens.",
+     "arrows": [
+      "d5e4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "Black plays ...a5: use the b5 hole",
+   "name": "Italian Game: Classical Variation, Giuoco Pianissimo, with a4 a5",
+   "summary": "White grabs queenside space with a4. If Black answers ...a5 the b5 square can never be covered by a pawn again, so White puts a bishop there and then strikes in the centre with d4.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Bc5"
+    },
+    {
+     "san": "c3"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "d3"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "a4",
+     "why": "Gains space on the queenside, stops ...b5 and prepares a2 as a retreat for the bishop.",
+     "arrows": [
+      "a4a5"
+     ]
+    },
+    {
+     "san": "a5",
+     "why": "Stops White from playing a5 and b4 against the bishop, but the b5 square is now a permanent hole.",
+     "highlights": [
+      "r:b5"
+     ]
+    },
+    {
+     "san": "Re1",
+     "why": "Defends e4 so the d2 knight can move later, as in the main line."
+    },
+    {
+     "san": "h6",
+     "why": "Prevents Bg5 and Ng5."
+    },
+    {
+     "san": "h3",
+     "why": "Stops ...Bg4 and ...Ng4 before White starts manoeuvring."
+    },
+    {
+     "san": "Be6",
+     "why": "Black offers a trade of light-squared bishops."
+    },
+    {
+     "san": "Bb5",
+     "why": "Uses the b5 hole created by ...a5. The bishop avoids the trade and pins the c6 knight, which defends e5.",
+     "arrows": [
+      "b5c6",
+      "c6e5"
+     ],
+     "highlights": [
+      "b5"
+     ]
+    },
+    {
+     "san": "Na7",
+     "why": "Black challenges the bishop so it must decide what to do."
+    },
+    {
+     "san": "d4",
+     "why": "With Black's knight on the edge, White strikes in the centre at once and attacks the c5 bishop.",
+     "arrows": [
+      "d4c5",
+      "d4e5"
+     ]
+    },
+    {
+     "san": "exd4",
+     "why": "Black gives up the centre to keep material level."
+    },
+    {
+     "san": "cxd4",
+     "why": "Recaptures towards the centre. White now has the ideal pawn pair on e4 and d4.",
+     "highlights": [
+      "d4",
+      "e4"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "why": "The bishop steps out of the way with a pin-free square, hitting the e1 rook from a distance."
+    },
+    {
+     "san": "Bd2",
+     "why": "Offers to trade Black's active bishop and develops a piece."
+    },
+    {
+     "san": "Nxb5",
+     "why": "Black removes the annoying bishop."
+    },
+    {
+     "san": "axb5",
+     "why": "Recaptures, opening the a-file for White's rook. White has more central space."
+    }
+   ]
+  },
+  {
+   "id": "twoknights-be7",
+   "title": "Two Knights: 3...Nf6 4.d3 Be7",
+   "name": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+   "summary": "Against 3...Nf6 we keep the same calm setup with 4.d3. If Black puts the bishop on e7 the game gets a Ruy Lopez flavour: Black chases the c4 bishop and White re-routes it to c2, then plays d4.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Nf6",
+     "why": "The Two Knights Defence: Black develops and attacks e4 at once.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "d3",
+     "why": "The safe answer. White protects e4 and avoids the sharp lines after 4.Ng5 or 4.d4.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Be7",
+     "why": "A modest square for the bishop; Black wants a solid position with ...d6."
+    },
+    {
+     "san": "O-O",
+     "why": "King safety first."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles too."
+    },
+    {
+     "san": "Re1",
+     "why": "Supports e4 and prepares c3 and d4."
+    },
+    {
+     "san": "d6",
+     "why": "Holds e5 and opens the c8 bishop."
+    },
+    {
+     "san": "c3",
+     "why": "Prepares d4 and gives the bishop a route back to c2 if it is chased."
+    },
+    {
+     "san": "Na5",
+     "why": "Black chases the strong c4 bishop.",
+     "arrows": [
+      "a5c4"
+     ]
+    },
+    {
+     "san": "Bb5",
+     "why": "The bishop sidesteps the knight and will drop back along the a4-e8 diagonal to c2, its best square.",
+     "arrows": [
+      "b5a4",
+      "a4c2"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Asks the bishop to move again."
+    },
+    {
+     "san": "Ba4",
+     "why": "Keeps the bishop on the long route to c2."
+    },
+    {
+     "san": "c5",
+     "why": "Black gains space and prepares ...b5."
+    },
+    {
+     "san": "d4",
+     "why": "With the bishop safe, White breaks in the centre.",
+     "arrows": [
+      "d4e5",
+      "d4c5"
+     ]
+    },
+    {
+     "san": "cxd4",
+     "why": "Black opens the c-file."
+    },
+    {
+     "san": "cxd4",
+     "why": "Recaptures with a pawn and keeps the strong e4/d4 centre."
+    },
+    {
+     "san": "b5",
+     "why": "Hits the bishop again."
+    },
+    {
+     "san": "Bc2",
+     "why": "The bishop arrives on its best square, supporting e4 and aiming at Black's king.",
+     "arrows": [
+      "c2h7"
+     ]
+    },
+    {
+     "san": "Bg4",
+     "why": "Black pins the f3 knight to add pressure on d4."
+    },
+    {
+     "san": "d5",
+     "why": "White closes the centre with gain of space. Black's a5 knight now has few good squares, and White can play on the kingside.",
+     "highlights": [
+      "r:a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twoknights-bc5",
+   "title": "Two Knights move order: transposing to the main line",
+   "name": "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line",
+   "summary": "If Black plays 3...Nf6 and then ...Bc5, our 4.d3 and 5.c3 reach exactly the main-line position. The order of moves is different, but the position is the same, so you already know what to do.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "d3"
+    },
+    {
+     "san": "Bc5",
+     "why": "Black puts the bishop on its most active square."
+    },
+    {
+     "san": "c3",
+     "why": "Now the position is the same as the main line after 4.c3 Nf6 5.d3. Think in positions, not move orders."
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "Re1"
+    },
+    {
+     "san": "a6"
+    },
+    {
+     "san": "Bb3"
+    },
+    {
+     "san": "Ba7"
+    },
+    {
+     "san": "h3",
+     "why": "Back in the main line. Continue with Nbd2, Nf1 and Ng3 as you learned."
+    }
+   ]
+  },
+  {
+   "id": "hungarian",
+   "title": "Hungarian Defence: 3...Be7",
+   "name": "Italian Game: Hungarian Defense",
+   "summary": "Black avoids all tactics with 3...Be7. We stay with the same setup (d3, O-O, Re1, c3) and the game transposes to the Two Knights line with ...Be7, so there is nothing new to memorise.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Be7",
+     "why": "Very solid: the bishop guards f6 and g5 and Black avoids every early tactic on f7."
+    },
+    {
+     "san": "d3",
+     "why": "Our standard setup. d4 is also good, but d3 keeps the plans you already know."
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops the knight and hits e4."
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "Re1"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "c3",
+     "why": "We have reached exactly the Two Knights ...Be7 position from the previous line. The app recognises it by position."
+    },
+    {
+     "san": "Na5"
+    },
+    {
+     "san": "Bb5"
+    },
+    {
+     "san": "a6"
+    },
+    {
+     "san": "Ba4",
+     "why": "Same plan: the bishop heads for c2, then White plays d4."
+    }
+   ]
+  },
+  {
+   "id": "qe7",
+   "title": "Centre-holding line: 4...Qe7",
+   "name": "Italian Game: Classical Variation, Tarrasch Variation",
+   "summary": "After 4...Qe7 Black wants to hold e5 at any cost. White plays d4 at once and grabs space; Black's queen on e7 blocks the bishop and makes development slow.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Bc5"
+    },
+    {
+     "san": "c3"
+    },
+    {
+     "san": "Qe7",
+     "why": "The queen defends e5 so it will not fall when White plays d4.",
+     "arrows": [
+      "e7e5"
+     ]
+    },
+    {
+     "san": "d4",
+     "why": "With the knight not yet on f6, White can play d4 straight away and take the centre.",
+     "arrows": [
+      "d4c5"
+     ]
+    },
+    {
+     "san": "Bb6",
+     "why": "Keeps the bishop on the diagonal while staying out of reach."
+    },
+    {
+     "san": "O-O",
+     "why": "Castles before opening the centre."
+    },
+    {
+     "san": "d6",
+     "why": "Black holds e5 firmly."
+    },
+    {
+     "san": "a4",
+     "why": "Threatens a5, trapping or chasing away the b6 bishop.",
+     "arrows": [
+      "a4a5"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Gives the bishop the a7 square."
+    },
+    {
+     "san": "h3",
+     "why": "Keeps Black's bishop off g4."
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops at last."
+    },
+    {
+     "san": "Re1",
+     "why": "Protects e4 so White can keep the tension."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles. White is a little better thanks to more space; plans include b4 and d5 to gain more room.",
+     "arrows": [
+      "b2b4",
+      "d4d5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "title": "Paris Defence: 3...d6 transposes too",
+   "name": "Italian Game: Paris Defense",
+   "summary": "3...d6 is a passive but solid choice. We answer with the same c3 and d3 setup; after ...Nf6, ...Be7 and castling we are back in the Two Knights ...Be7 position from line 3.",
+   "moves": [
+    {
+     "san": "e4"
+    },
+    {
+     "san": "e5"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "d6",
+     "why": "The Paris Defence: Black supports e5 with a pawn but shuts in the f8 bishop."
+    },
+    {
+     "san": "c3",
+     "why": "Keeps our standard plan and prepares d4. It also stops ...Nd4 ideas."
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops and hits e4."
+    },
+    {
+     "san": "d3",
+     "why": "Protects e4 calmly, as in every line of this lesson."
+    },
+    {
+     "san": "Be7",
+     "why": "The bishop can only develop to e7 because the d6 pawn blocks the c5 square."
+    },
+    {
+     "san": "O-O",
+     "why": "King to safety before any central break."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles too; the position is now a quiet manoeuvring game."
+    },
+    {
+     "san": "Re1",
+     "why": "Same position as the Two Knights ...Be7 line after 7.c3. Plans: Bb5-a4-c2 if chased, then d4."
+    },
+    {
+     "san": "Na5",
+     "why": "Black chases the bishop, exactly as in the Two Knights line."
+    },
+    {
+     "san": "Bb5"
+    },
+    {
+     "san": "a6"
+    },
+    {
+     "san": "Ba4",
+     "why": "The bishop continues to c2 and White prepares d4."
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "The slow Italian centre (c3 and d3 against d6)",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 9. h3 h6",
+   "text": "Neither side has a pawn break ready, so the fight is about improving pieces. White's small centre (c3, d3, e4) is very solid. The key squares are f5 and d5 for White's knights, and d4 as White's main pawn break.",
+   "white": [
+    "Knight tour Nbd2-f1-g3, aiming at f5 and h5.",
+    "Prepare the d3-d4 break once all pieces are developed; it opens the centre while your king is safe.",
+    "Keep the light-squared bishop with Bc2 if Black offers ...Be6.",
+    "Gain queenside space with a4 and b4 when Black's bishop sits on c5 or a7."
+   ],
+   "black": [
+    "Trade light-squared bishops with ...Be6.",
+    "Break with ...d5 when e4 can be attacked by several pieces.",
+    "Re-route the c6 knight via e7 to g6, mirroring White's knight tour."
+   ],
+   "arrows": [
+    "d3d4",
+    "g3f5",
+    "e6b3"
+   ],
+   "highlights": [
+    "f5",
+    "d4"
+   ]
+  },
+  {
+   "title": "Open centre after d4 and cxd4",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 a6 9. Ba4 c5 10. d4 cxd4 11. cxd4 b5 12. Bc2",
+   "text": "White has the classic e4 and d4 pair; Black has pressure on the c-file and against d4. If White can push d5 at the right moment, Black's knights lose their good squares.",
+   "white": [
+    "Push d5 to gain space and shut Black's pieces out.",
+    "Develop with Nc3 or Nbd2 and keep the c2 bishop aimed at h7.",
+    "Play on the kingside once the centre is closed."
+   ],
+   "black": [
+    "Pressure d4 with ...Bg4, ...Nc6 and ...exd4.",
+    "Use the open c-file with ...Rc8.",
+    "Bring the a5 knight back towards the centre via c4 or c6."
+   ],
+   "arrows": [
+    "d4d5",
+    "c2h7"
+   ],
+   "highlights": [
+    "d4",
+    "c8"
+   ]
+  },
+  {
+   "title": "The b5 hole after ...a5",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. a4 a5",
+   "text": "After a4 and ...a5 the b5 square can no longer be attacked by a Black pawn. A White piece on b5 is hard to remove, and it presses on the c6 knight that defends e5.",
+   "white": [
+    "Put a bishop (or later a knight) on b5.",
+    "Combine the pressure on c6 with the d4 break.",
+    "Keep the a-file in mind: after a trade on b5, axb5 opens it for your rook."
+   ],
+   "black": [
+    "Challenge a bishop on b5 with ...Na7 or ...Ne7.",
+    "Use the b4 square, which is a hole for White in the same way.",
+    "Trade light-squared bishops with ...Be6."
+   ],
+   "arrows": [
+    "c4b5"
+   ],
+   "highlights": [
+    "b5",
+    "r:b4"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "set",
+   "title": "Knight to the rim: ...Nh5 loses to Bxf7+",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 Nh5 6. Bxf7+ Kxf7 7. Nxe5+ Nxe5 8. Qxh5+ Ng6 9. Qd5+ Ke8 10. Qxc5",
+   "mistakePly": 9,
+   "explain": "Black wants to jump to f4, but the knight on h5 is undefended and the e5 pawn loses its guard once the king is pulled to f7. White sacrifices the bishop on f7, wins the e5 pawn with check, then picks up the h5 knight and the c5 bishop.",
+   "punish": "6.Bxf7+ Kxf7 7.Nxe5+ wins the e5 pawn with check and opens the d1-h5 diagonal for the queen. After 8.Qxh5+ and 9.Qd5+ White also collects the bishop on c5 and is two pawns up with Black's king exposed.",
+   "arrows": [
+    "c4f7",
+    "f3e5",
+    "d1h5"
+   ],
+   "highlights": [
+    "r:h5",
+    "r:f7"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "Blackburne Shilling Gambit: don't grab with Nxf7",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxe5 Qg5 5. Nxf7 Qxg2 6. Rf1 Qxe4+ 7. Be2 Nf3#",
+   "mistakePly": 8,
+   "explain": "After 3...Nd4 4.Nxe5 Qg5 the greedy 5.Nxf7, forking queen and rook, walks into a famous mate. Black takes on g2, then e4 with check, and the knight mates on f3 because the e2 bishop pins nothing and the king has no squares.",
+   "punish": "5...Qxg2 hits the rook; 6.Rf1 Qxe4+ 7.Be2 Nf3# is checkmate. Against 3...Nd4 simply play 4.Nxd4 or 4.O-O: Black has wasted time and you are better.",
+   "arrows": [
+    "g5g2",
+    "d4f3"
+   ],
+   "highlights": [
+    "r:f3",
+    "r:e1"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "The fishing pole: don't take the knight on g4",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Ng4 7. h3 h5 8. hxg4 hxg4 9. Nh2 Qh4",
+   "mistakePly": 14,
+   "explain": "Black leaves the knight on g4 as bait. Taking it with 8.hxg4 opens the h-file for Black's rook, and the g4 pawn chases White's knight away. Stockfish rates the position as winning for White before 8.hxg4 and slightly better for Black after it.",
+   "punish": "After 8...hxg4 the natural 9.Nh2 runs into 9...Qh4 with a mating attack down the h-file. Instead of 8.hxg4, keep improving with 8.d4 or 8.a4: the knight on g4 achieves nothing and Black's h-pawn advance has weakened the kingside.",
+   "arrows": [
+    "h8h1",
+    "d8h4"
+   ],
+   "highlights": [
+    "r:h2",
+    "r:h1"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "Two Knights: ...Nh5? walks into Ng5",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Nh5 5. Ng5 d5 6. exd5 Nf4 7. Bxf4 exf4 8. Qe2+",
+   "mistakePly": 7,
+   "explain": "Black moves the defender of f7 and h7 away to the rim, hoping for ...Nf4. Now f7 has only the king to guard it, and both White's bishop and knight can hit it.",
+   "punish": "5.Ng5! threatens Nxf7 forking queen and rook and Bxf7+. After 5...d5 6.exd5 Nf4 7.Bxf4 exf4 8.Qe2+ White wins material because the c6 knight is attacked and Black's king is stuck in the centre. Stockfish rates White as close to winning.",
+   "arrows": [
+    "f3g5",
+    "g5f7",
+    "c4f7"
+   ],
+   "highlights": [
+    "r:f7",
+    "r:h5"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "4...Na5? lets Bxf7+ and b4 win material",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Na5 5. Bxf7+ Kxf7 6. b4 Be7 7. Nxe5+ Ke8 8. bxa5",
+   "mistakePly": 7,
+   "explain": "Black wants to trade off the c4 bishop, but the a5 knight and the c5 bishop are both loose, and f7 is still only defended by the king.",
+   "punish": "Sacrifice on f7 first, then 6.b4 attacks the bishop and the knight at the same time. After 6...Be7 the e5 pawn falls with check, and only then does White take the a5 knight. White ends up two pawns ahead and Black's king can no longer castle.",
+   "arrows": [
+    "c4f7",
+    "b4c5",
+    "b4a5"
+   ],
+   "highlights": [
+    "r:a5",
+    "r:c5"
+   ]
+  },
+  {
+   "title": "5...Ng4? attacking f2 too early",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 Ng4 6. d4 exd4 7. cxd4",
+   "mistakePly": 9,
+   "explain": "Club players love ...Ng4 to hit f2, but f2 is easy to defend and the knight is out of play. Meanwhile the c5 bishop stands in the way of White's d-pawn.",
+   "punish": "Answer with 6.d4! White gains the centre with tempo on the bishop. After 6...exd4 7.cxd4 Black's bishop must move again and White has a big centre; Stockfish gives White a clear plus.",
+   "arrows": [
+    "d3d4",
+    "d4c5"
+   ],
+   "highlights": [
+    "r:g4"
+   ]
+  },
+  {
+   "title": "...d5 too early: the pawn moves twice",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O d5 7. exd5 Nxd5 8. Qb3 Be6 9. Qxb7",
+   "mistakePly": 11,
+   "explain": "Black pushes the d-pawn a second time to break in the centre, but White is fully ready. After the exchange on d5 the knight is pinned against f7 and b7 is undefended.",
+   "punish": "8.Qb3! attacks d5 and f7 at once. Black has to give up the b7 pawn and White's queen gets active. Look for Qb3 whenever Black's knight lands on d5 in front of your c4 bishop.",
+   "arrows": [
+    "b3d5",
+    "b3b7",
+    "c4f7"
+   ],
+   "highlights": [
+    "r:b7",
+    "r:d5"
+   ]
+  },
+  {
+   "title": "4...Be7? retreating lets White take the whole centre",
+   "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Be7 5. d4 exd4 6. cxd4 d6 7. Qb3 Na5 8. Bxf7+ Kf8",
+   "mistakePly": 7,
+   "explain": "Retreating the bishop without a reason gives White a free tempo. With Black's knight not yet on f6, White plays d4 and builds the perfect centre.",
+   "punish": "5.d4 and 6.cxd4 give White the e4/d4 centre; 7.Qb3 then hits f7 and b7. If Black tries ...Na5, the bishop takes on f7 with check and White wins a pawn with Black's king stuck in the middle.",
+   "arrows": [
+    "c3d4",
+    "b3f7"
+   ],
+   "highlights": [
+    "d4",
+    "e4",
+    "r:f7"
+   ]
+  }
+ ]
+}

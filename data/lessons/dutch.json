@@ -1,0 +1,1083 @@
+{
+ "id": "dutch",
+ "name": "Dutch Defense",
+ "side": "black",
+ "eco": "A80-A89",
+ "families": [
+  "Dutch Defense"
+ ],
+ "start": "1. d4 f5",
+ "idea": [
+  "With 1...f5 Black fights for the e4 square from the very first move and gets an unbalanced game straight away. The price is a slightly weakened kingside: the e8-h5 diagonal and the e6 square are looser than usual, which is why White has so many early tricks with Qh5+, Bg5 and h4.",
+  "Our system is the Leningrad: ...Nf6, ...g6, ...Bg7, ...O-O and ...d6. The g7 bishop guards the king and presses along the long diagonal, and Black's main plan is the ...e5 break, often prepared by ...Qe8 (which also eyes h5 for the queen). Black also uses ...a5 and ...Na6-c5 to get a knight to a great square on the queenside.",
+  "Against the early sidelines (Staunton Gambit 2.e4, 2.Bg5, 2.Nc3 and the h4-h5 attacks) you need to know a few concrete answers and, above all, the traps. Black's most common club-level disasters are mates on h5 or g6 after careless ...h6 and ...g5 moves, and this lesson shows them."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: Leningrad with 7...Qe8 8.d5 a5",
+   "name": "Dutch Defense: Leningrad Variation",
+   "summary": "Both sides fianchetto. Black plays ...d6 and ...Qe8, and after White's d5 grabs the c5 square with ...a5 and ...Na6-c5. When White opens the centre with e4, Black trades on e4, offers to trade the light-squared bishops with ...Bh3 and gets a fine knight on c5.",
+   "moves": [
+    {
+     "san": "d4",
+     "why": "Takes the centre and opens the c1 bishop.",
+     "arrows": [
+      "d2d4"
+     ]
+    },
+    {
+     "san": "f5",
+     "why": "The Dutch: Black controls e4 with a pawn and plans a kingside fight.",
+     "arrows": [
+      "f5e4"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "c4",
+     "why": "Gains space and keeps the option of Nc3 and e4.",
+     "arrows": [
+      "c4d5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and adds control of e4.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "g3",
+     "why": "The most popular plan: the g2 bishop will fight against e4 and the long diagonal.",
+     "arrows": [
+      "f1g2"
+     ]
+    },
+    {
+     "san": "g6",
+     "why": "The Leningrad: the bishop goes to g7 to protect the king and work on the long diagonal.",
+     "arrows": [
+      "f8g7"
+     ]
+    },
+    {
+     "san": "Bg2",
+     "why": "The bishop arrives on the long diagonal."
+    },
+    {
+     "san": "Bg7",
+     "why": "Black's bishop mirrors White's and points at d4 and b2.",
+     "arrows": [
+      "g7d4"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and prepares to castle."
+    },
+    {
+     "san": "O-O",
+     "why": "King to safety behind the g7 bishop."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and connects the rooks."
+    },
+    {
+     "san": "d6",
+     "why": "Prepares ...e5, the main break, and frees the c8 bishop.",
+     "arrows": [
+      "e7e5"
+     ],
+     "highlights": [
+      "e5"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and supports e4 and d5.",
+     "arrows": [
+      "c3e4",
+      "c3d5"
+     ]
+    },
+    {
+     "san": "Qe8",
+     "why": "A typical Leningrad move: it supports ...e5 and can swing to h5 or f7.",
+     "arrows": [
+      "e8h5",
+      "e7e5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "White gains space and stops ...e5 from being comfortable.",
+     "arrows": [
+      "d4d5"
+     ]
+    },
+    {
+     "san": "a5",
+     "why": "Secures c5 for a knight; White can no longer kick it with b4.",
+     "arrows": [
+      "a7a5"
+     ],
+     "highlights": [
+      "c5"
+     ]
+    },
+    {
+     "san": "Nd4",
+     "why": "The knight goes to a central square and eyes e6.",
+     "arrows": [
+      "d4e6"
+     ],
+     "highlights": [
+      "e6"
+     ]
+    },
+    {
+     "san": "Na6",
+     "why": "Heads for c5, the square Black prepared with ...a5.",
+     "arrows": [
+      "a6c5"
+     ]
+    },
+    {
+     "san": "e4",
+     "why": "White breaks in the centre.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "fxe4",
+     "why": "Black takes and opens the f-file for the rook.",
+     "arrows": [
+      "f5e4"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "White recaptures with the knight."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Black trades knights."
+    },
+    {
+     "san": "Bxe4",
+     "why": "The bishop recaptures and sits on a strong central square."
+    },
+    {
+     "san": "Bh3",
+     "why": "Attacks the f1 rook and offers to trade light-squared bishops, which weakens the squares around White's king.",
+     "arrows": [
+      "h3f1"
+     ]
+    },
+    {
+     "san": "Re1",
+     "why": "The rook steps away from the bishop's attack."
+    },
+    {
+     "san": "Nc5",
+     "why": "The knight lands on c5 and hits the e4 bishop.",
+     "arrows": [
+      "c5e4"
+     ],
+     "highlights": [
+      "c5"
+     ]
+    },
+    {
+     "san": "Bh1",
+     "why": "White keeps the light-squared bishop rather than trade it."
+    },
+    {
+     "san": "a4",
+     "why": "Black gains more queenside space and stops b3 ideas.",
+     "arrows": [
+      "a5a4"
+     ]
+    },
+    {
+     "san": "Be3",
+     "why": "White develops the last minor piece."
+    },
+    {
+     "san": "Qd7",
+     "why": "Connects the rooks and adds pressure on the light squares.",
+     "arrows": [
+      "d7h3"
+     ]
+    },
+    {
+     "san": "Qd2",
+     "why": "White connects the rooks too."
+    },
+    {
+     "san": "Rf7",
+     "why": "The rook prepares to double on the f-file. Black is solid and active.",
+     "arrows": [
+      "a8f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "title": "Leningrad: 8.b3 and the ...e5 break",
+   "name": "Dutch Defense: Leningrad Variation",
+   "summary": "If White develops quietly with b3, Black plays the main break ...e5 at once. After the exchange on e5 and White's e4, Black develops with ...Nc6, takes on f5 with the bishop and pushes ...e4 to gain space.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "g6"
+    },
+    {
+     "san": "Bg2"
+    },
+    {
+     "san": "Bg7"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "d6"
+    },
+    {
+     "san": "Nc3"
+    },
+    {
+     "san": "Qe8"
+    },
+    {
+     "san": "b3",
+     "why": "White prepares Bb2 or Ba3, but leaves the centre alone.",
+     "arrows": [
+      "c1b2"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "The main Leningrad break: Black takes space in the centre at once.",
+     "arrows": [
+      "e7e5"
+     ]
+    },
+    {
+     "san": "dxe5",
+     "why": "White exchanges."
+    },
+    {
+     "san": "dxe5",
+     "why": "Black recaptures; the e5 pawn controls d4 and f4.",
+     "arrows": [
+      "d6e5"
+     ],
+     "highlights": [
+      "d4",
+      "f4"
+     ]
+    },
+    {
+     "san": "e4",
+     "why": "White hits the f5 pawn to open lines."
+    },
+    {
+     "san": "Nc6",
+     "why": "Develops and protects e5.",
+     "arrows": [
+      "c6e5",
+      "c6d4"
+     ]
+    },
+    {
+     "san": "Nd5",
+     "why": "The knight jumps to a strong central square, attacking c7.",
+     "arrows": [
+      "d5c7"
+     ]
+    },
+    {
+     "san": "Qd8",
+     "why": "The queen covers c7 and the d-file.",
+     "arrows": [
+      "d8c7"
+     ]
+    },
+    {
+     "san": "exf5",
+     "why": "White takes the f5 pawn."
+    },
+    {
+     "san": "Bxf5",
+     "why": "Black recaptures with the bishop, which is now active.",
+     "arrows": [
+      "c8f5"
+     ]
+    },
+    {
+     "san": "Bb2",
+     "why": "White develops."
+    },
+    {
+     "san": "e4",
+     "why": "Gains space with tempo on the f3 knight.",
+     "arrows": [
+      "e5e4"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "why": "The knight hits the f5 bishop."
+    },
+    {
+     "san": "Qd6",
+     "why": "Protects the f6 knight's square and keeps the bishop guarded.",
+     "arrows": [
+      "d6f6"
+     ]
+    },
+    {
+     "san": "Nxf6+",
+     "why": "White trades knights."
+    },
+    {
+     "san": "Bxf6",
+     "why": "Black recaptures with a good, active position.",
+     "arrows": [
+      "g7f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nf3-b3",
+   "title": "2.Nf3 and 3.g3 with b3: the e4 outpost",
+   "name": "Dutch Defense",
+   "summary": "White fianchettoes without c4. Black plays the normal Leningrad setup and uses the e4 square for the knight with ...Ne4, followed by ...d6 and ...Nc6.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and covers e5."
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and controls e4."
+    },
+    {
+     "san": "g3",
+     "why": "White fianchettoes."
+    },
+    {
+     "san": "g6",
+     "why": "The Leningrad setup.",
+     "arrows": [
+      "f8g7"
+     ]
+    },
+    {
+     "san": "Bg2",
+     "why": "The bishop takes the long diagonal."
+    },
+    {
+     "san": "Bg7",
+     "why": "Black mirrors with the g7 bishop."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and connects the rooks."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles behind the g7 bishop."
+    },
+    {
+     "san": "b3",
+     "why": "White plans Bb2 to fight on the long diagonal."
+    },
+    {
+     "san": "Ne4",
+     "why": "The knight jumps to the outpost that the f5 pawn supports.",
+     "arrows": [
+      "f6e4"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "Bb2",
+     "why": "White develops the bishop."
+    },
+    {
+     "san": "d6",
+     "why": "Supports the e4 knight and prepares ...Nc6 and ...e5.",
+     "arrows": [
+      "e7e5"
+     ]
+    },
+    {
+     "san": "Nbd2",
+     "why": "White challenges the e4 knight."
+    },
+    {
+     "san": "Nc6",
+     "why": "Develops and prepares ...e5. Black is comfortable.",
+     "arrows": [
+      "e7e5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "staunton",
+   "title": "Staunton Gambit: 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 g6 5.h4",
+   "name": "Dutch Defense: Staunton Gambit, Alekhine Variation",
+   "summary": "White gives a pawn for quick development and attacks with h4-h5 against Black's fianchetto. Black keeps the extra pawn, strikes in the centre with ...d5 and develops the bishop to f5 and e6.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "e4",
+     "why": "The Staunton Gambit: White offers a pawn to open lines.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "fxe4",
+     "why": "Black takes the pawn.",
+     "arrows": [
+      "f5e4"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "White develops and attacks e4.",
+     "arrows": [
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Defends the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bg5",
+     "why": "Pins the knight that defends e4.",
+     "arrows": [
+      "g5f6"
+     ]
+    },
+    {
+     "san": "g6",
+     "why": "Black prepares ...Bg7 in Leningrad style.",
+     "arrows": [
+      "f8g7"
+     ]
+    },
+    {
+     "san": "h4",
+     "why": "White's typical attack: h5 to open the h-file against the fianchetto.",
+     "arrows": [
+      "h4h5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Black strikes in the centre and keeps e4 protected.",
+     "arrows": [
+      "d7d5"
+     ]
+    },
+    {
+     "san": "h5",
+     "why": "White carries on with the plan."
+    },
+    {
+     "san": "Bf5",
+     "why": "Develops and protects e4 once more.",
+     "arrows": [
+      "f5e4"
+     ]
+    },
+    {
+     "san": "Bxf6",
+     "why": "White removes the knight."
+    },
+    {
+     "san": "exf6",
+     "why": "Black recaptures towards the centre; f6 covers g5 and e5.",
+     "arrows": [
+      "e7f6"
+     ]
+    },
+    {
+     "san": "g4",
+     "why": "White attacks the f5 bishop with a pawn."
+    },
+    {
+     "san": "Be6",
+     "why": "The bishop steps back but still covers the light squares. Black is a pawn up; White has attacking chances on the h-file.",
+     "arrows": [
+      "e6g4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hopton",
+   "title": "2.Bg5: ...g6, ...Bg7 and ...c6",
+   "name": "Dutch Defense: Hopton Attack",
+   "summary": "White develops the bishop to g5 before Black has played ...Nf6, aiming at e7 and stopping ...Nf6 in some lines. Black answers calmly with ...g6, ...Bg7, ...c6 and ...d5, and takes the bishop when it has the chance.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "Bg5",
+     "why": "The Hopton Attack: the bishop eyes e7 and makes ...h6 and ...g5 dangerous.",
+     "arrows": [
+      "g5e7"
+     ]
+    },
+    {
+     "san": "g6",
+     "why": "Black keeps the kingside solid and prepares ...Bg7. Avoid ...h6 and ...g5 here.",
+     "arrows": [
+      "f8g7"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "why": "White develops and prepares e4."
+    },
+    {
+     "san": "Bg7",
+     "why": "The bishop covers e5 and the long diagonal."
+    },
+    {
+     "san": "e3",
+     "why": "Solid development."
+    },
+    {
+     "san": "c6",
+     "why": "Prepares ...d5 and ...Qb6 against b2.",
+     "arrows": [
+      "d8b6"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops."
+    },
+    {
+     "san": "Nf6",
+     "why": "Now ...Nf6 is fine because White cannot exploit the pin.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "White prepares e4."
+    },
+    {
+     "san": "d5",
+     "why": "A Stonewall-style centre: Black holds e4 firmly.",
+     "arrows": [
+      "d7d5"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "h4",
+     "why": "White starts an h-pawn attack."
+    },
+    {
+     "san": "Be6",
+     "why": "Develops and protects d5.",
+     "arrows": [
+      "e6d5"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "why": "The knight reroutes towards f4."
+    },
+    {
+     "san": "Ne4",
+     "why": "Jumps to the outpost and attacks the g5 bishop.",
+     "arrows": [
+      "e4g5"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "a4",
+     "why": "White makes a waiting move on the queenside."
+    },
+    {
+     "san": "Nxg5",
+     "why": "Black takes the bishop and gets the bishop pair.",
+     "arrows": [
+      "e4g5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raphael",
+   "title": "2.Nc3 Nf6 3.Bg5 d5",
+   "name": "Dutch Defense: Raphael Variation",
+   "summary": "With 2.Nc3 White prepares e4. Black stops it with ...Nf6 and ...d5. After Bxf6 exf6 Black's pawns look odd, but they control e4 and e5 and Black gets the bishop pair.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "Nc3",
+     "why": "White prepares e4.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and covers e4.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bg5",
+     "why": "Pins the knight that guards e4.",
+     "arrows": [
+      "g5f6"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Black holds e4 with a pawn. Against Bg5, 3...g6 allows a quick h4-h5 attack.",
+     "arrows": [
+      "d7d5"
+     ],
+     "highlights": [
+      "e4"
+     ]
+    },
+    {
+     "san": "Bxf6",
+     "why": "White gives up the bishop to damage Black's pawns."
+    },
+    {
+     "san": "exf6",
+     "why": "Black recaptures, opening the e-file and the f8 bishop.",
+     "arrows": [
+      "e7f6"
+     ]
+    },
+    {
+     "san": "e3",
+     "why": "White develops calmly."
+    },
+    {
+     "san": "Be6",
+     "why": "Develops and protects d5.",
+     "arrows": [
+      "e6d5"
+     ]
+    },
+    {
+     "san": "h4",
+     "why": "White eyes h5 and the g6 square."
+    },
+    {
+     "san": "g6",
+     "why": "Stops h5 from being annoying and prepares ...Bh6 or ...Bd6.",
+     "arrows": [
+      "g6h5"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "The bishop aims at f5 and g6."
+    },
+    {
+     "san": "Qd7",
+     "why": "Connects with the bishop and prepares ...Nc6 and ...O-O-O.",
+     "arrows": [
+      "e8c8"
+     ]
+    },
+    {
+     "san": "a3",
+     "why": "White prevents ...Bb4."
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops and has a solid position with the bishop pair.",
+     "arrows": [
+      "c6e7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h4-attack",
+   "title": "Early h4-h5 against the Leningrad",
+   "name": "Dutch Defense: Queen's Knight Variation",
+   "summary": "White throws the h-pawn forward to open the h-file against Black's fianchetto. Black takes the h5 pawn with the knight, retreats it when needed and castles once the centre is settled.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "f5"
+    },
+    {
+     "san": "c4",
+     "why": "White gains space."
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and controls e4."
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and prepares e4."
+    },
+    {
+     "san": "g6",
+     "why": "The Leningrad setup."
+    },
+    {
+     "san": "h4",
+     "why": "White plans h5 to open the h-file before Black castles.",
+     "arrows": [
+      "h4h5"
+     ]
+    },
+    {
+     "san": "d6",
+     "why": "Develops calmly and prepares ...Bg7 and ...e5.",
+     "arrows": [
+      "c8f5"
+     ]
+    },
+    {
+     "san": "h5",
+     "why": "White pushes on."
+    },
+    {
+     "san": "Nxh5",
+     "why": "Black takes the pawn: the h-file opens, but Black is a pawn up.",
+     "arrows": [
+      "f6h5"
+     ]
+    },
+    {
+     "san": "e4",
+     "why": "White opens the centre."
+    },
+    {
+     "san": "Nf6",
+     "why": "The knight returns to protect the king and hit e4.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "The bishop supports the e4 pawn."
+    },
+    {
+     "san": "Bg7",
+     "why": "Black completes the fianchetto."
+    },
+    {
+     "san": "Nf3",
+     "why": "White develops."
+    },
+    {
+     "san": "fxe4",
+     "why": "Black opens the f-file.",
+     "arrows": [
+      "f5e4"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "White recaptures."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles into safety; the extra pawn and active pieces give Black a good game.",
+     "arrows": [
+      "f8f1"
+     ]
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "Leningrad with d5: the c5 outpost and the ...e5 or ...c6 breaks",
+   "moves": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. d5 a5",
+   "text": "White has pushed d5 to gain space and fight against ...e5. Black secures c5 with ...a5 and plans ...Na6-c5. The long diagonals are the battleground: White's g2 bishop and Black's g7 bishop both look at the opponent's queenside.",
+   "white": [
+    "Put a knight on d4 and use the e6 square.",
+    "Break with e4 to open the centre.",
+    "Play b3 and Bb2 to oppose the g7 bishop."
+   ],
+   "black": [
+    "Bring the knight to c5 via a6.",
+    "Break with ...e5 or ...c6 against White's d5 pawn.",
+    "Trade light-squared bishops with ...Bh3 to weaken White's king.",
+    "Use the f-file after ...fxe4."
+   ],
+   "arrows": [
+    "a6c5",
+    "e7e5",
+    "c8h3"
+   ],
+   "highlights": [
+    "c5",
+    "e6"
+   ]
+  },
+  {
+   "title": "Open e-file after ...e5 and dxe5",
+   "moves": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. b3 e5 9. dxe5 dxe5",
+   "text": "Black has a pawn on e5 that controls d4 and f4, and the f5 pawn supports ...e4. White has the d5 square and pressure along the d-file. The game revolves around whether Black can push ...e4 with tempo.",
+   "white": [
+    "Use the d5 square for a knight.",
+    "Attack f5 with e4 to break up Black's centre.",
+    "Put rooks on the d-file."
+   ],
+   "black": [
+    "Push ...e4 with tempo on the f3 knight.",
+    "Develop with ...Nc6 and ...Be6.",
+    "Use the long diagonal of the g7 bishop.",
+    "Bring the queen to f7 or h5."
+   ],
+   "arrows": [
+    "e5e4",
+    "g7b2"
+   ],
+   "highlights": [
+    "d5",
+    "e4"
+   ]
+  },
+  {
+   "title": "Doubled f-pawns after Bxf6 exf6",
+   "moves": "1. d4 f5 2. Nc3 Nf6 3. Bg5 d5 4. Bxf6 exf6 5. e3 Be6",
+   "text": "Black's f-pawns are doubled, but they control e5, e4 and g5 and the e-file is open. Black has the bishop pair. White wants to attack the f5 pawn and play on the light squares; Black wants to castle long or short and open lines for the bishops.",
+   "white": [
+    "Attack f5 with Nge2-f4 and Bd3.",
+    "Play h4-h5 to fix Black's kingside.",
+    "Keep the position closed so the bishops stay quiet."
+   ],
+   "black": [
+    "Use the bishop pair with ...Bd6 and ...Be6.",
+    "Castle long and play ...g5 to gain space.",
+    "Put a knight on e4 or c4."
+   ],
+   "arrows": [
+    "f8d6",
+    "g6g5"
+   ],
+   "highlights": [
+    "e4",
+    "f5"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "avoid",
+   "title": "2.Bg5 h6 3.Bh4 g5 4.e4!: ...gxh4?? walks into Qh5 mate",
+   "moves": "1. d4 f5 2. Bg5 h6 3. Bh4 g5 4. e4 gxh4 5. Qh5#",
+   "mistakePly": 7,
+   "explain": "After ...h6 and ...g5 the e8-h5 diagonal is wide open, because the f-pawn has already moved. Grabbing the bishop on h4 lets the queen reach h5 with check, and there is nothing to block it.",
+   "punish": "5.Qh5# is mate. This is why we answer 2.Bg5 with 2...g6 and never weaken the kingside with ...h6 and ...g5 so early.",
+   "arrows": [
+    "d1h5",
+    "h5e8"
+   ],
+   "highlights": [
+    "r:e8",
+    "r:h5"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "2.Bg5 h6 3.Bh4 g5 4.Bg3 f4: ...Rh6?? and Bg6 mate",
+   "moves": "1. d4 f5 2. Bg5 h6 3. Bh4 g5 4. Bg3 f4 5. e3 h5 6. Bd3 Rh6 7. Qxh5+ Rxh5 8. Bg6#",
+   "mistakePly": 11,
+   "explain": "Black chases the bishop with pawns and then defends h5 with the rook. But the h5-e8 diagonal and the g6 square are wide open, so White can give up the queen.",
+   "punish": "7.Qxh5+! Rxh5 8.Bg6# is mate: the bishop on g6 checks the king, and the king has no escape squares. The lesson again: don't weaken the e8-h5 diagonal with ...h6 and ...g5.",
+   "arrows": [
+    "d1h5",
+    "d3g6"
+   ],
+   "highlights": [
+    "r:g6",
+    "r:e8"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "Staunton Gambit: 8...Bxg4? opens the g-file for White's queen",
+   "moves": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 g6 5. h4 d5 6. h5 Bf5 7. Bxf6 exf6 8. g4 Bxg4 9. Qxg4 f5 10. Qh3 Rg8 11. f3 Rg7",
+   "mistakePly": 15,
+   "explain": "When White's g-pawn attacks the f5 bishop, taking it with the bishop looks free: the g4 pawn is only defended by the queen. But after Qxg4 Black has given a whole bishop for one pawn.",
+   "punish": "9.Qxg4 wins the bishop; Black's ...f5 only kicks the queen to h3, and Black has just two pawns for the piece. Retreat with 8...Be6 instead.",
+   "arrows": [
+    "d1g4"
+   ],
+   "highlights": [
+    "r:g4"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "Leningrad: 9.b4? and ...axb4",
+   "moves": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. d5 a5 9. b4 axb4 10. Nb5 Na6 11. Bb2 c6 12. dxc6",
+   "mistakePly": 16,
+   "explain": "White wants to gain queenside space, but after ...a5 the b4 pawn is attacked by the a5 pawn and defended by nothing: the c3 knight does not cover b4.",
+   "punish": "9...axb4 wins a clean pawn. After 10.Nb5 Na6 the extra b-pawn is safe, and Black's rook already owns the a-file.",
+   "arrows": [
+    "a5b4",
+    "a8a2"
+   ],
+   "highlights": [
+    "r:b4"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "2.Bg5 line: 8.Nxd5? the trick fails",
+   "moves": "1. d4 f5 2. Bg5 g6 3. Nc3 Bg7 4. e3 c6 5. Nf3 Nf6 6. Bd3 d5 7. h4 Be6 8. Nxd5 cxd5 9. h5 Nxh5 10. Rxh5 gxh5 11. Bf4",
+   "mistakePly": 14,
+   "explain": "White hopes the d5 pawn is pinned or overloaded, but it is protected by the c6 pawn and the e6 bishop. Taking it just gives up a knight.",
+   "punish": "8...cxd5 and White's attack with h5 and Rxh5 costs even more material. Black ends up well ahead.",
+   "arrows": [
+    "c6d5"
+   ],
+   "highlights": [
+    "r:d5"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "Leningrad: 10.c5? gives Black the c5 square for free",
+   "moves": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. d5 a5 9. Nd4 Na6 10. c5 Nxc5 11. Ncb5 Na6 12. Qc2 Qf7 13. Nc3",
+   "mistakePly": 18,
+   "explain": "White wants to stop ...Nc5 by pushing the pawn there, but c5 is attacked by the a6 knight and the d6 pawn and defended by nothing.",
+   "punish": "10...Nxc5 wins a pawn. If White's knight jumps to b5, the c5 knight retreats to a6 and covers c7. Black is a pawn up.",
+   "arrows": [
+    "a6c5",
+    "d6c5"
+   ],
+   "highlights": [
+    "r:c5"
+   ]
+  },
+  {
+   "title": "Leningrad: 13.Bg5? drops the exchange",
+   "moves": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. d5 a5 9. Nd4 Na6 10. e4 fxe4 11. Nxe4 Nxe4 12. Bxe4 Bh3 13. Bg5 Bxf1 14. Kxf1 Nc5 15. Bg2 Bxd4 16. Qxd4",
+   "mistakePly": 24,
+   "explain": "After 12...Bh3 the f1 rook is attacked. Developing the bishop with Bg5 ignores the threat.",
+   "punish": "13...Bxf1 wins the exchange. After 14.Kxf1 Nc5 Black's knight hits e4, and Black has a rook for a bishop.",
+   "arrows": [
+    "h3f1",
+    "a6c5"
+   ],
+   "highlights": [
+    "r:f1"
+   ]
+  },
+  {
+   "title": "2.Nc3 line: 6.e4? the centre break does not work",
+   "moves": "1. d4 f5 2. Nc3 Nf6 3. Bg5 d5 4. Bxf6 exf6 5. e3 Be6 6. e4 fxe4 7. f3 f5 8. Nh3 c6 9. fxe4",
+   "mistakePly": 10,
+   "explain": "White wants to open the position while Black's pieces are still at home, but e4 is controlled by the d5 and f5 pawns. The pawn just gets taken.",
+   "punish": "6...fxe4 wins a pawn. Answer 7.f3 with 7...f5, so that after 9.fxe4 the e4 pawn is attacked by both the d5 and f5 pawns and will fall again. Stockfish rates Black as clearly better.",
+   "arrows": [
+    "f5e4",
+    "d5e4"
+   ],
+   "highlights": [
+    "r:e4"
+   ]
+  },
+  {
+   "title": "Staunton Gambit: 9.Qd2? lets Black open the h-file",
+   "moves": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 g6 5. h4 d5 6. h5 Bf5 7. Bxf6 exf6 8. g4 Be6 9. Qd2 gxh5 10. Rxh5 Bf7 11. Rf5 Nc6 12. f3",
+   "mistakePly": 16,
+   "explain": "White develops the queen, but the h5 pawn is attacked by the g6 pawn. After ...gxh5 the rook has to recapture and gets chased around, and White's h-file attack fizzles out.",
+   "punish": "9...gxh5! 10.Rxh5 Bf7 hits the rook with tempo. Black keeps the extra gambit pawn, White's attack is gone, and Stockfish rates Black as clearly better.",
+   "arrows": [
+    "g6h5",
+    "e6f7"
+   ],
+   "highlights": [
+    "r:h5"
+   ]
+  }
+ ]
+}

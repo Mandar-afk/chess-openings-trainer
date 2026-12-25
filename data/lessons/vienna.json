@@ -1,0 +1,1243 @@
+{
+ "id": "vienna",
+ "name": "Vienna Game",
+ "side": "white",
+ "eco": "C25-C29",
+ "families": [
+  "Vienna Game",
+  "Vienna Gambit, with Max Lange Defense"
+ ],
+ "start": "1. e4 e5 2. Nc3",
+ "idea": [
+  "White develops the queen's knight first. It guards e4 and d5, and, unlike 2.Nf3, it leaves the f-pawn free. The whole Vienna is built around the move f4: attacking e5, opening the f-file and gaining space on the kingside.",
+  "Our system: against 2...Nf6 we play the Vienna Gambit 3.f4. After the main reply 3...d5 4.fxe5 Nxe4 5.Nf3, White has a space-gaining pawn on e5 and plans Qe2, dxc3 and queenside castling with an attack. Against 2...Nc6 and 2...Bc5 we develop with Bc4 and d3, and then play f4 one move later.",
+  "At club level Black often meets the gambit with natural-looking moves that simply lose material: ...Nc6 or ...Qe7 to hold e5, or ignoring the pin on the e-file after Qe2. This lesson shows how to punish them, and the two knight tricks (...Nf2 and ...Qh4+ with ...Nxg3) that White must avoid."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: Vienna Gambit, 3...d5 4.fxe5 Nxe4 5.Nf3 Be7",
+   "name": "Vienna Game: Vienna Gambit, Breyer Variation",
+   "summary": "White takes on e5, challenges the e4 knight with Qe2 and recaptures towards the centre with dxc3. Both sides castle on opposite wings; White's e5 pawn later advances to e6 to cramp Black.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The most common reply: Black develops and eyes the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "f4",
+     "why": "The Vienna Gambit. White attacks e5 at once and wants to open the f-file, like a King's Gambit with the knight already on c3.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "The best answer: Black strikes back in the centre instead of grabbing f4.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "fxe5",
+     "why": "White takes on e5 and kicks the f6 knight.",
+     "arrows": [
+      "e5f6"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "The knight jumps into the centre, where it is very active."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops, protects e5 and prepares to challenge the e4 knight with Qe2 or d3.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Be7",
+     "why": "The Breyer Variation: Black develops calmly and prepares to castle."
+    },
+    {
+     "san": "Qe2",
+     "why": "The queen attacks the e4 knight a second time (together with the c3 knight), so Black must exchange it.",
+     "arrows": [
+      "e2e4",
+      "c3e4"
+     ]
+    },
+    {
+     "san": "Nxc3",
+     "why": "Black trades the knight before it can be won."
+    },
+    {
+     "san": "dxc3",
+     "why": "Recaptures towards the centre. The d-file opens for White's rook and the c1 bishop is free."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "Be3",
+     "why": "Develops and gets ready to castle queenside."
+    },
+    {
+     "san": "c6",
+     "why": "Supports d5 and prepares queenside play against White's future king position."
+    },
+    {
+     "san": "O-O-O",
+     "why": "Opposite-side castling: White's king goes queenside, and both sides will attack the other king."
+    },
+    {
+     "san": "Bf5",
+     "why": "Black develops the bishop to its best diagonal."
+    },
+    {
+     "san": "Qf2",
+     "why": "The queen eyes g3 and a7 and clears e2 for the bishop.",
+     "arrows": [
+      "f2g3",
+      "f2a7"
+     ]
+    },
+    {
+     "san": "Nd7",
+     "why": "The knight comes out, heading for b6 or c5."
+    },
+    {
+     "san": "Bd3",
+     "why": "Offers to trade Black's best minor piece, the f5 bishop.",
+     "arrows": [
+      "d3f5"
+     ]
+    },
+    {
+     "san": "Bxd3",
+     "why": "Black trades bishops."
+    },
+    {
+     "san": "cxd3",
+     "why": "Recaptures with a pawn that controls e4 and c4.",
+     "highlights": [
+      "e4",
+      "c4"
+     ]
+    },
+    {
+     "san": "f6",
+     "why": "Black strikes at the e5 pawn to open the f-file.",
+     "arrows": [
+      "f6e5"
+     ]
+    },
+    {
+     "san": "e6",
+     "why": "White does not exchange: the pawn advances to e6 and hits the d7 knight. The e6 pawn cramps Black, while Black hopes to attack it and counter on the queenside; the game is balanced but rich.",
+     "arrows": [
+      "e6d7"
+     ],
+     "highlights": [
+      "e6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kaufmann",
+   "title": "Vienna Gambit: 5...Bg4",
+   "name": "Vienna Game: Vienna Gambit, Kaufmann Variation",
+   "summary": "Black pins the f3 knight. White answers with the same Qe2 idea, castles long and uses the d4 square for the knight after h3 chases the bishop.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The most common reply: Black develops and eyes the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "f4",
+     "why": "The Vienna Gambit. White attacks e5 at once and wants to open the f-file, like a King's Gambit with the knight already on c3.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "The best answer: Black strikes back in the centre instead of grabbing f4.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "fxe5",
+     "why": "White takes on e5 and kicks the f6 knight.",
+     "arrows": [
+      "e5f6"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "The knight jumps into the centre, where it is very active."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops, protects e5 and prepares to challenge the e4 knight with Qe2 or d3.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Bg4",
+     "why": "Black pins the f3 knight to make e5 harder to hold.",
+     "arrows": [
+      "g4d1"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "why": "Attacks the e4 knight a second time, so Black has to exchange it.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "Nxc3",
+     "why": "Black trades the knight."
+    },
+    {
+     "san": "dxc3",
+     "why": "Recaptures towards the centre, opening the d-file and the c1 bishop."
+    },
+    {
+     "san": "Nd7",
+     "why": "The knight heads for c5 or b6 and adds pressure on e5.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "Bf4",
+     "why": "Defends e5 with the bishop.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "Supports the d5 pawn and keeps the centre solid."
+    },
+    {
+     "san": "O-O-O",
+     "why": "White castles long and puts the rook on the half-open d-file."
+    },
+    {
+     "san": "Be7",
+     "why": "Black prepares to castle."
+    },
+    {
+     "san": "h3",
+     "why": "Asks the g4 bishop what it wants to do.",
+     "arrows": [
+      "h3g4"
+     ]
+    },
+    {
+     "san": "Be6",
+     "why": "The bishop retreats to a solid square."
+    },
+    {
+     "san": "Nd4",
+     "why": "The knight jumps to d4 and hits the e6 bishop.",
+     "arrows": [
+      "d4e6"
+     ]
+    },
+    {
+     "san": "Nc5",
+     "why": "Black's knight finds a good square."
+    },
+    {
+     "san": "Kb1",
+     "why": "A useful safety move: the king steps off the c-file and away from the c1-h6 diagonal before the attacks start."
+    }
+   ]
+  },
+  {
+   "id": "bc5",
+   "title": "Vienna Gambit: 5...Bc5",
+   "name": "Vienna Game: Vienna Gambit, Main Line",
+   "summary": "Black's most active setup aims at f2 and g1. White must play 6.d4 (not 6.d3?), breaks the pin with Bd2 and ends up with a strong d4-e5 centre in a balanced position.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "The most common reply: Black develops and eyes the e4 pawn.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "f4",
+     "why": "The Vienna Gambit. White attacks e5 at once and wants to open the f-file, like a King's Gambit with the knight already on c3.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "The best answer: Black strikes back in the centre instead of grabbing f4.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "fxe5",
+     "why": "White takes on e5 and kicks the f6 knight.",
+     "arrows": [
+      "e5f6"
+     ]
+    },
+    {
+     "san": "Nxe4",
+     "why": "The knight jumps into the centre, where it is very active."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops, protects e5 and prepares to challenge the e4 knight with Qe2 or d3.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Bc5",
+     "why": "Black's most active choice: the bishop eyes f2 and g1, so White cannot castle comfortably.",
+     "arrows": [
+      "c5g1"
+     ]
+    },
+    {
+     "san": "d4",
+     "why": "Gains time on the bishop and builds a big centre. 6.d3? would be a blunder here (see Traps).",
+     "arrows": [
+      "d4c5"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "why": "Pins the c3 knight so it cannot challenge the e4 knight.",
+     "arrows": [
+      "b4c3"
+     ]
+    },
+    {
+     "san": "Bd2",
+     "why": "Breaks the pin."
+    },
+    {
+     "san": "c5",
+     "why": "Black strikes at d4.",
+     "arrows": [
+      "c5d4"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "why": "Challenges the e4 knight with another piece.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Nxd2",
+     "why": "Black trades the knight for White's bishop."
+    },
+    {
+     "san": "Qxd2",
+     "why": "Recaptures; White is well developed."
+    },
+    {
+     "san": "c4",
+     "why": "Gains space and kicks the d3 bishop.",
+     "arrows": [
+      "c4d3"
+     ]
+    },
+    {
+     "san": "Be2",
+     "why": "The bishop retreats; White will castle next."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "a3",
+     "why": "Asks the b4 bishop to decide."
+    },
+    {
+     "san": "Ba5",
+     "why": "Keeps the pin on the c3 knight."
+    },
+    {
+     "san": "b4",
+     "why": "Gains queenside space and attacks the a5 bishop.",
+     "arrows": [
+      "b4a5"
+     ]
+    },
+    {
+     "san": "cxb3",
+     "why": "Black takes en passant to open the c-file."
+    },
+    {
+     "san": "cxb3",
+     "why": "Recaptures. The position is balanced: White has central space with d4 and e5, Black has active pieces.",
+     "highlights": [
+      "d4",
+      "e5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exf4",
+   "title": "Vienna Gambit accepted: 3...exf4",
+   "name": "Vienna Game: Vienna Gambit",
+   "summary": "Taking the pawn lets White kick the knight back to g8 with 4.e5. White builds a full centre, wins the pawn back with Bxf4 and castles long with better development.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "f4"
+    },
+    {
+     "san": "exf4",
+     "why": "Black grabs the pawn. Stockfish prefers 3...d5; taking lets White gain space with gain of time."
+    },
+    {
+     "san": "e5",
+     "why": "Kicks the knight away from f6.",
+     "arrows": [
+      "e5f6"
+     ]
+    },
+    {
+     "san": "Ng8",
+     "why": "The best retreat: the knight goes home."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and stops ...Qh4+.",
+     "highlights": [
+      "h4"
+     ]
+    },
+    {
+     "san": "d6",
+     "why": "Black attacks e5 at once.",
+     "arrows": [
+      "d6e5"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "why": "Defends e5 and keeps an eye on the e-file."
+    },
+    {
+     "san": "Be7",
+     "why": "Develops and prepares ...Nf6."
+    },
+    {
+     "san": "d4",
+     "why": "Builds a full centre; White will soon win back the f4 pawn."
+    },
+    {
+     "san": "dxe5",
+     "why": "Black trades in the centre."
+    },
+    {
+     "san": "Qxe5",
+     "why": "Recaptures with the queen, hitting g7 and c7.",
+     "arrows": [
+      "e5g7",
+      "e5c7"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops and blocks the diagonal to g7."
+    },
+    {
+     "san": "Bxf4",
+     "why": "White wins the pawn back with a lead in development."
+    },
+    {
+     "san": "c6",
+     "why": "Black covers d5 and b5."
+    },
+    {
+     "san": "O-O-O",
+     "why": "White castles long, putting the rook on the open d-file."
+    },
+    {
+     "san": "Nbd7",
+     "why": "Black develops and attacks the e5 queen.",
+     "arrows": [
+      "d7e5"
+     ]
+    },
+    {
+     "san": "Qe1",
+     "why": "The queen steps back but keeps watch over the e-file. White is better developed and Black still has to castle."
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "title": "Vienna Gambit: 3...d6",
+   "name": "Vienna Game: Vienna Gambit",
+   "summary": "Black holds e5 with a pawn. White develops, castles and opens the f-file with fxe5, then puts the bishop on c4 against f7.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "f4"
+    },
+    {
+     "san": "d6",
+     "why": "A solid reply: Black holds e5 with a pawn. Stockfish prefers 3...d5, which hits back in the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and adds pressure on e5.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "Be7",
+     "why": "Develops and prepares to castle."
+    },
+    {
+     "san": "Be2",
+     "why": "A modest square: White wants to castle quickly and then open the f-file."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles; the rook on f1 will use the f-file once it opens."
+    },
+    {
+     "san": "c5",
+     "why": "Black gains space and controls d4."
+    },
+    {
+     "san": "fxe5",
+     "why": "White opens the f-file.",
+     "arrows": [
+      "f1f7"
+     ]
+    },
+    {
+     "san": "dxe5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "Bc4",
+     "why": "The bishop moves to a more active diagonal, aiming at f7.",
+     "arrows": [
+      "c4f7"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops."
+    },
+    {
+     "san": "d3",
+     "why": "Supports e4 and opens the c1 bishop."
+    },
+    {
+     "san": "Be6",
+     "why": "Black challenges the c4 bishop. White plans Be3 or Bg5 and play on the f-file.",
+     "arrows": [
+      "e6c4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nc6-bc5",
+   "title": "2...Nc6: Bc4, d3 and f4 against ...Bc5",
+   "name": "Vienna Game: Stanley Variation, Three Knights Variation",
+   "summary": "Against 2...Nc6 White plays Bc4 and d3 first, then f4. After ...Bc5 and ...d6, the push f5 gains kingside space and White follows with a g4-g5 pawn storm.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops and defends e5."
+    },
+    {
+     "san": "Bc4",
+     "why": "Against 2...Nc6 we play Bc4: the bishop aims at f7, and f4 comes a little later.",
+     "arrows": [
+      "c4f7"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Develops and attacks e4.",
+     "arrows": [
+      "f6e4"
+     ]
+    },
+    {
+     "san": "d3",
+     "why": "Defends e4. Now f4 is ready.",
+     "arrows": [
+      "d3e4"
+     ]
+    },
+    {
+     "san": "Bc5",
+     "why": "Black puts the bishop on its most active diagonal.",
+     "arrows": [
+      "c5g1"
+     ]
+    },
+    {
+     "san": "f4",
+     "why": "The Vienna idea: f4 attacks e5 and prepares to open the f-file or push on to f5.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "d6",
+     "why": "Black holds e5."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and adds pressure on e5."
+    },
+    {
+     "san": "a6",
+     "why": "Makes room for the bishop on a7 and prepares ...b5."
+    },
+    {
+     "san": "f5",
+     "why": "White grabs kingside space. The f5 pawn shuts in Black's light-squared bishop and supports a later g4-g5 attack.",
+     "arrows": [
+      "g2g4"
+     ],
+     "highlights": [
+      "f5"
+     ]
+    },
+    {
+     "san": "Na5",
+     "why": "Black hunts the c4 bishop.",
+     "arrows": [
+      "a5c4"
+     ]
+    },
+    {
+     "san": "Bb3",
+     "why": "The bishop steps back to b3 and keeps its diagonal."
+    },
+    {
+     "san": "b5",
+     "why": "Black gains queenside space."
+    },
+    {
+     "san": "Bg5",
+     "why": "Pins the f6 knight.",
+     "arrows": [
+      "g5f6"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black develops and eyes e4."
+    },
+    {
+     "san": "Qd2",
+     "why": "Connects the rooks and supports a later g4-g5."
+    },
+    {
+     "san": "Nxb3",
+     "why": "Black takes the bishop pair."
+    },
+    {
+     "san": "axb3",
+     "why": "Recaptures towards the centre and opens the a-file."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles into White's coming pawn storm."
+    },
+    {
+     "san": "g4",
+     "why": "White starts the kingside pawn storm: g4-g5 will drive away the f6 knight.",
+     "arrows": [
+      "g4g5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nc6-bb4",
+   "title": "2...Nc6: against ...Bb4 and ...d5",
+   "name": "Vienna Game: Stanley Variation, Three Knights Variation",
+   "summary": "Black pins the c3 knight and breaks with ...d5. White supports c3 with Nge2, trades on d5 and again uses the f4-f5 push for kingside space.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Nc6"
+    },
+    {
+     "san": "Bc4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "d3"
+    },
+    {
+     "san": "Bb4",
+     "why": "Black pins the c3 knight.",
+     "arrows": [
+      "b4c3"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "why": "Develops and supports the c3 knight while keeping the f-pawn free.",
+     "arrows": [
+      "e2c3"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Black breaks in the centre straight away.",
+     "arrows": [
+      "d5e4"
+     ]
+    },
+    {
+     "san": "exd5",
+     "why": "White takes the pawn so that Black recaptures with a piece."
+    },
+    {
+     "san": "Nxd5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles; the c3 knight is well protected by the e2 knight and the b2 pawn."
+    },
+    {
+     "san": "Be6",
+     "why": "Supports the d5 knight."
+    },
+    {
+     "san": "Bxd5",
+     "why": "White gives up the bishop to break up Black's centre."
+    },
+    {
+     "san": "Bxd5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "f4",
+     "why": "The f4 break again: White attacks e5 and opens the f-file for the rook.",
+     "arrows": [
+      "f4e5",
+      "f1f8"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles kingside."
+    },
+    {
+     "san": "Nxd5",
+     "why": "Removes Black's strong central bishop."
+    },
+    {
+     "san": "Qxd5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "f5",
+     "why": "Gains space and frees f4 for the knight. White's rook and pawns press on the kingside.",
+     "arrows": [
+      "f5f6"
+     ]
+    },
+    {
+     "san": "f6",
+     "why": "Black blocks the pawn."
+    },
+    {
+     "san": "Kh1",
+     "why": "Takes the king off the g1-a7 diagonal before the position opens."
+    }
+   ]
+  },
+  {
+   "id": "bc5-line",
+   "title": "2...Bc5: the same Bc4, d3, f4 plan",
+   "name": "Vienna Game: Anderssen Defense",
+   "summary": "Against 2...Bc5 White develops with Bc4 and d3 and plays f4. After ...Nc6 the game transposes to the 2...Nc6 line, so there is nothing new to memorise.",
+   "moves": [
+    {
+     "san": "e4",
+     "why": "Takes space in the centre and opens lines for the queen and the f1 bishop.",
+     "arrows": [
+      "e2e4"
+     ]
+    },
+    {
+     "san": "e5",
+     "why": "Black claims an equal share of the centre."
+    },
+    {
+     "san": "Nc3",
+     "why": "The Vienna. The knight develops, guards e4 and d5, and leaves the f-pawn free to advance to f4 later.",
+     "arrows": [
+      "f2f4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "Bc5",
+     "why": "Black develops the bishop to c5, aiming at f2.",
+     "arrows": [
+      "c5f2"
+     ]
+    },
+    {
+     "san": "Bc4",
+     "why": "We answer in the same style: the bishop aims at f7.",
+     "arrows": [
+      "c4f7"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops."
+    },
+    {
+     "san": "d3",
+     "why": "Protects e4 and prepares f4."
+    },
+    {
+     "san": "d6",
+     "why": "Black supports e5."
+    },
+    {
+     "san": "f4",
+     "why": "Our usual f4 break.",
+     "arrows": [
+      "f4e5"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops. The position is now the same as 2...Nc6 3.Bc4 Nf6 4.d3 Bc5 5.f4 d6, so the plans are already familiar."
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "a6"
+    },
+    {
+     "san": "f5",
+     "why": "As before, White gains kingside space and prepares g4-g5."
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "The Vienna Gambit centre: White's e5 pawn and opposite-side castling",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Be7 6. Qe2 Nxc3 7. dxc3 O-O 8. Be3 c6 9. O-O-O",
+   "text": "White has a pawn on e5 that takes f6 and d6 away from Black, the half-open d- and f-files, and a king on the queenside. Black has a solid d5 pawn and chances on the queenside, where White's doubled c-pawns protect the king but cannot advance.",
+   "white": [
+    "Keep the e5 pawn and push it to e6 when Black plays ...f6.",
+    "Attack on the kingside with Qf2-g3, Bd3 and h4-h5.",
+    "Trade Black's light-squared bishop with Bd3 to weaken the light squares.",
+    "Use the d4 square for a knight."
+   ],
+   "black": [
+    "Break with ...f6 to open the f-file and remove the e5 pawn.",
+    "Attack White's king with ...b5-b4 or ...Qa5.",
+    "Put the bishop on f5 or g4 to fight for the light squares."
+   ],
+   "arrows": [
+    "e5e6",
+    "f2g3",
+    "f7f6"
+   ],
+   "highlights": [
+    "e5",
+    "d4"
+   ]
+  },
+  {
+   "title": "Bc4, d3 and f4-f5: the kingside space grab",
+   "moves": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 a6 7. f5",
+   "text": "With the f-pawn on f5 White has a big space advantage on the kingside and Black's light-squared bishop is shut in. The centre is closed (e4 against e5), so play happens on the wings: White on the kingside, Black on the queenside.",
+   "white": [
+    "Pawn storm with g4-g5 to drive away the f6 knight.",
+    "Pin the f6 knight with Bg5 and bring the queen to d2.",
+    "Keep the b3 bishop on the a2-g8 diagonal, aiming at f7."
+   ],
+   "black": [
+    "Gain queenside space with ...b5 and trade the light-squared bishop with ...Na5.",
+    "Use the d4 square for a knight.",
+    "Break in the centre with ...d5 when the pieces are ready."
+   ],
+   "arrows": [
+    "g4g5",
+    "g5f6",
+    "c6d4"
+   ],
+   "highlights": [
+    "f5",
+    "d4"
+   ]
+  },
+  {
+   "title": "After 3...exf4 4.e5: White's big centre",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. Qe2 Be7 7. d4",
+   "text": "Black has an extra pawn on f4 but has undeveloped pieces and a knight back on g8. White has pawns on d4 and e5 and will win back the f4 pawn with Bxf4.",
+   "white": [
+    "Win back f4 with Bxf4 and keep the centre.",
+    "Castle long and use the d-file.",
+    "Develop fast: every tempo matters while Black's pieces are at home."
+   ],
+   "black": [
+    "Undermine e5 with ...d6 and trade pawns.",
+    "Hold the f4 pawn with ...g5 if possible.",
+    "Develop with ...Nf6 and ...O-O as quickly as possible."
+   ],
+   "arrows": [
+    "c1f4",
+    "d6e5"
+   ],
+   "highlights": [
+    "f4",
+    "e5"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "set",
+   "title": "Vienna Gambit: 4...d4? loses a piece",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 d4 5. exf6 dxc3 6. bxc3 Qxf6 7. Nf3",
+   "mistakePly": 7,
+   "explain": "Black attacks the c3 knight instead of saving the f6 knight. But White's pawn takes on f6 first, and after the trades Black is a piece short.",
+   "punish": "5.exf6! dxc3 6.bxc3 Qxf6 7.Nf3. White has won a knight for a pawn, and the open b-file is a bonus. Against 4.fxe5 Black must play 4...Nxe4.",
+   "arrows": [
+    "e5f6",
+    "b2c3"
+   ],
+   "highlights": [
+    "r:f6"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "3...exf4 4.e5 Qe7?: the pin that backfires",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Qe7 5. Qe2 Ng8 6. d4",
+   "mistakePly": 7,
+   "explain": "Black pins the e5 pawn so the knight can stay on f6. But 5.Qe2 defends e5, the knight still has to go back to g8, and the queen on e7 now blocks Black's own bishop.",
+   "punish": "5.Qe2 Ng8 6.d4. White has a big centre, will win back f4 with Bxf4 or Nd5, and Black's pieces are all on their starting squares. Black should simply play 4...Ng8.",
+   "arrows": [
+    "e2e5",
+    "d2d4",
+    "c1f4"
+   ],
+   "highlights": [
+    "r:e7",
+    "f4"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "5...Bc5: don't play 6.d3?, the knight jumps to f2",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Bc5 6. d3 Nf2 7. Qe2 Nxh1",
+   "mistakePly": 10,
+   "explain": "Kicking the knight with d3 looks natural, but the c5 bishop supports the jump to f2, where the knight forks the queen and the h1 rook.",
+   "punish": "After 6...Nf2 the queen must move and 7...Nxh1 wins the rook. Against 5...Bc5 play 6.d4!, which gains time on the bishop and closes its diagonal to f2.",
+   "arrows": [
+    "e4f2",
+    "c5f2",
+    "f2h1"
+   ],
+   "highlights": [
+    "r:f2",
+    "r:h1"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "5...Bg4: don't kick the bishop with 6.h3?",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Bg4 6. h3 Bxf3 7. Qxf3 Qh4+ 8. g3 Nxg3",
+   "mistakePly": 10,
+   "explain": "h3 weakens the g3 square. Black trades on f3 and checks on h4; after g3 the e4 knight takes on g3 and attacks the h1 rook.",
+   "punish": "6...Bxf3 7.Qxf3 Qh4+ 8.g3 Nxg3 and Black wins material, with White's king stuck in the centre. Play 6.Qe2 instead, attacking the e4 knight.",
+   "arrows": [
+    "d8h4",
+    "e4g3",
+    "g3h1"
+   ],
+   "highlights": [
+    "r:g3",
+    "r:h1"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "3...Nc6? defends e5 the wrong way",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 Nc6 4. fxe5 Nxe5 5. d4 Nc6 6. e5 Ng8 7. Nf3",
+   "mistakePly": 5,
+   "explain": "The c6 knight defends e5, but it can be chased. After fxe5 Nxe5, White's d- and e-pawns advance with gain of time and both Black knights are driven back.",
+   "punish": "4.fxe5 Nxe5 5.d4 kicks the knight, and 6.e5 sends the other knight back to g8. White has a huge centre and a big lead in development. Black should play 3...d5.",
+   "arrows": [
+    "d2d4",
+    "e5f6"
+   ],
+   "highlights": [
+    "d4",
+    "e5"
+   ]
+  },
+  {
+   "title": "3...Qe7? blocks the bishop and loses time",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 Qe7 4. fxe5 Qxe5 5. Nf3 Qe6 6. Ng5",
+   "mistakePly": 5,
+   "explain": "The queen defends e5 but gets in the way of the f8 bishop, and after fxe5 Qxe5 White develops with tempo against the exposed queen.",
+   "punish": "4.fxe5 Qxe5 5.Nf3 hits the queen, and 6.Ng5 attacks it again while eyeing f7. White is well ahead in development and Black's queen keeps moving.",
+   "arrows": [
+    "f3e5",
+    "g5e6",
+    "g5f7"
+   ],
+   "highlights": [
+    "r:e6"
+   ]
+  },
+  {
+   "title": "6...O-O? ignores the attack on e4",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Be7 6. Qe2 O-O 7. Nxe4 dxe4 8. Qxe4",
+   "mistakePly": 11,
+   "explain": "After 6.Qe2 the e4 knight is attacked twice (queen and c3 knight) and defended once (d5 pawn). Castling does nothing about it.",
+   "punish": "7.Nxe4 dxe4 8.Qxe4 wins a clean pawn, and White keeps the strong e5 pawn. Black has to play 6...Nxc3 first.",
+   "arrows": [
+    "c3e4",
+    "e2e4"
+   ],
+   "highlights": [
+    "r:e4"
+   ]
+  },
+  {
+   "title": "5...Bg4 6.Qe2 Be7? the same pawn drop",
+   "moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Bg4 6. Qe2 Be7 7. Nxe4 dxe4 8. Qxe4",
+   "mistakePly": 11,
+   "explain": "The same idea as after 5...Be7: the e4 knight is attacked twice and defended once. Developing the bishop does not help it.",
+   "punish": "7.Nxe4 dxe4 8.Qxe4 wins the pawn, and the queen on e4 also attacks the g4 bishop and b7. Black should trade with 6...Nxc3.",
+   "arrows": [
+    "c3e4",
+    "e4g4",
+    "e4b7"
+   ],
+   "highlights": [
+    "r:e4",
+    "r:g4"
+   ]
+  },
+  {
+   "title": "2...Bc5 3.Bc4 Qf6? puts the queen on the knight's square",
+   "moves": "1. e4 e5 2. Nc3 Bc5 3. Bc4 Qf6 4. Nf3 Ne7 5. O-O d6 6. d4 Bxd4 7. Nxd4 exd4 8. Nb5",
+   "mistakePly": 5,
+   "explain": "The queen threatens ...Qxf2 mate, but Nf3 blocks the f-file and the queen just takes the best square from Black's knight. White then opens the centre with d4.",
+   "punish": "4.Nf3 stops the threat, 5.O-O and 6.d4 open the centre, and after the trades 8.Nb5 attacks c7 and d4. White is clearly better developed. Black should play 3...Nf6 or 3...d6.",
+   "arrows": [
+    "f6f2",
+    "d2d4",
+    "b5c7"
+   ],
+   "highlights": [
+    "r:c7",
+    "d4"
+   ]
+  }
+ ]
+}

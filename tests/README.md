@@ -1,0 +1,1 @@
+Browser tests (Playwright). Setup used: `npm i @sparticuz/chromium playwright-core` in a separate folder, copy these files there, serve the app with `python3 -m http.server 8123` from the project folder, then e.g. `node t-replay.mjs 390 844`. Screenshots go to ../test-results/.

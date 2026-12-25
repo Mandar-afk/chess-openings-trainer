@@ -1,0 +1,1227 @@
+[
+ {
+  "id": "italian",
+  "name": "Italian Game",
+  "side": "white",
+  "eco": "C50-C54",
+  "families": [
+   "Italian Game"
+  ],
+  "start": "1. e4 e5 2. Nf3 Nc6 3. Bc4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: the slow Giuoco Pianissimo",
+    "name": "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line"
+   },
+   {
+    "id": "a5",
+    "title": "Black plays ...a5: use the b5 hole",
+    "name": "Italian Game: Classical Variation, Giuoco Pianissimo, with a4 a5"
+   },
+   {
+    "id": "twoknights-be7",
+    "title": "Two Knights: 3...Nf6 4.d3 Be7",
+    "name": "Italian Game: Two Knights Defense, Modern Bishop's Opening"
+   },
+   {
+    "id": "twoknights-bc5",
+    "title": "Two Knights move order: transposing to the main line",
+    "name": "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line"
+   },
+   {
+    "id": "hungarian",
+    "title": "Hungarian Defence: 3...Be7",
+    "name": "Italian Game: Hungarian Defense"
+   },
+   {
+    "id": "qe7",
+    "title": "Centre-holding line: 4...Qe7",
+    "name": "Italian Game: Classical Variation, Tarrasch Variation"
+   },
+   {
+    "id": "paris",
+    "title": "Paris Defence: 3...d6 transposes too",
+    "name": "Italian Game: Paris Defense"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "ruy-lopez",
+  "name": "Ruy Lopez",
+  "side": "white",
+  "eco": "C60-C99",
+  "families": [
+   "Ruy Lopez"
+  ],
+  "start": "1. e4 e5 2. Nf3 Nc6 3. Bb5",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Closed Ruy Lopez, Chigorin Defence",
+    "name": "Ruy Lopez: Closed, Chigorin Defense, Panov System"
+   },
+   {
+    "id": "anti-marshall",
+    "title": "Closed with 7...O-O: the Anti-Marshall 8.a4",
+    "name": "Ruy Lopez: Closed, Anti-Marshall"
+   },
+   {
+    "id": "open",
+    "title": "Open Variation: 5...Nxe4",
+    "name": "Ruy Lopez: Open, Classical Defense"
+   },
+   {
+    "id": "berlin",
+    "title": "Berlin Defence: 3...Nf6 4.d3 (Anti-Berlin)",
+    "name": "Ruy Lopez: Berlin Defense, Anti-Berlin Variation"
+   },
+   {
+    "id": "modern-steinitz",
+    "title": "Modern Steinitz: 4...d6",
+    "name": "Ruy Lopez: Morphy Defense, Modern Steinitz Defense"
+   },
+   {
+    "id": "steinitz",
+    "title": "Old Steinitz: 3...d6",
+    "name": "Ruy Lopez: Steinitz Defense"
+   },
+   {
+    "id": "schliemann",
+    "title": "Schliemann Defence: 3...f5",
+    "name": "Ruy Lopez: Schliemann Defense"
+   },
+   {
+    "id": "classical",
+    "title": "Classical Defence: 3...Bc5",
+    "name": "Ruy Lopez: Classical Variation, Central Variation"
+   }
+  ],
+  "counts": {
+   "lines": 8,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "scotch",
+  "name": "Scotch Game",
+  "side": "white",
+  "eco": "C44-C45",
+  "families": [
+   "Scotch Game"
+  ],
+  "start": "1. e4 e5 2. Nf3 Nc6 3. d4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Mieses Variation, 4...Nf6 5.Nxc6 bxc6 6.e5",
+    "name": "Scotch Game: Mieses Variation"
+   },
+   {
+    "id": "nb6",
+    "title": "Mieses with 8...Nb6",
+    "name": "Scotch Game: Mieses Variation"
+   },
+   {
+    "id": "dxc6",
+    "title": "Mieses: 5...dxc6 and the early queen trade",
+    "name": "Scotch Game: Schmidt Variation"
+   },
+   {
+    "id": "classical",
+    "title": "Classical Variation: 4...Bc5 5.Nxc6 Qf6",
+    "name": "Scotch Game: Classical Variation, Intermezzo Variation"
+   },
+   {
+    "id": "qh4",
+    "title": "Steinitz Variation: 4...Qh4",
+    "name": "Scotch Game: Modern Defense"
+   },
+   {
+    "id": "lolli",
+    "title": "Early knight trade: 4...Nxd4 5.Qxd4",
+    "name": "Scotch Game: Lolli Variation"
+   },
+   {
+    "id": "bb4",
+    "title": "Early check: 4...Bb4+",
+    "name": "Scotch Game: Malaniuk Variation"
+   },
+   {
+    "id": "qf6",
+    "title": "Queen attack: 4...Qf6",
+    "name": "Scotch Game"
+   }
+  ],
+  "counts": {
+   "lines": 8,
+   "structures": 3,
+   "traps": 6,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "vienna",
+  "name": "Vienna Game",
+  "side": "white",
+  "eco": "C25-C29",
+  "families": [
+   "Vienna Game",
+   "Vienna Gambit, with Max Lange Defense"
+  ],
+  "start": "1. e4 e5 2. Nc3",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Vienna Gambit, 3...d5 4.fxe5 Nxe4 5.Nf3 Be7",
+    "name": "Vienna Game: Vienna Gambit, Breyer Variation"
+   },
+   {
+    "id": "kaufmann",
+    "title": "Vienna Gambit: 5...Bg4",
+    "name": "Vienna Game: Vienna Gambit, Kaufmann Variation"
+   },
+   {
+    "id": "bc5",
+    "title": "Vienna Gambit: 5...Bc5",
+    "name": "Vienna Game: Vienna Gambit, Main Line"
+   },
+   {
+    "id": "exf4",
+    "title": "Vienna Gambit accepted: 3...exf4",
+    "name": "Vienna Game: Vienna Gambit"
+   },
+   {
+    "id": "d6",
+    "title": "Vienna Gambit: 3...d6",
+    "name": "Vienna Game: Vienna Gambit"
+   },
+   {
+    "id": "nc6-bc5",
+    "title": "2...Nc6: Bc4, d3 and f4 against ...Bc5",
+    "name": "Vienna Game: Stanley Variation, Three Knights Variation"
+   },
+   {
+    "id": "nc6-bb4",
+    "title": "2...Nc6: against ...Bb4 and ...d5",
+    "name": "Vienna Game: Stanley Variation, Three Knights Variation"
+   },
+   {
+    "id": "bc5-line",
+    "title": "2...Bc5: the same Bc4, d3, f4 plan",
+    "name": "Vienna Game: Anderssen Defense"
+   }
+  ],
+  "counts": {
+   "lines": 8,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 5
+  },
+  "verified": true
+ },
+ {
+  "id": "queens-gambit",
+  "name": "Queen's Gambit",
+  "side": "white",
+  "eco": "D06-D69",
+  "families": [
+   "Queen's Gambit",
+   "Queen's Gambit Declined",
+   "Queen's Gambit Accepted",
+   "Slav Defense"
+  ],
+  "start": "1. d4 d5 2. c4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Exchange Variation and the minority attack",
+    "name": "Queen's Gambit Declined: Exchange Variation, Reshevsky Variation"
+   },
+   {
+    "id": "be7",
+    "title": "Black avoids the exchange with 3...Be7",
+    "name": "Queen's Gambit Declined: Harrwitz Attack, Main Line"
+   },
+   {
+    "id": "qga",
+    "title": "Queen's Gambit Accepted: 3.e3 and the classical ...c5",
+    "name": "Queen's Gambit Accepted: Classical Defense, Main Line"
+   },
+   {
+    "id": "qga-e5",
+    "title": "QGA: 3...e5 and the isolated d-pawn",
+    "name": "Queen's Gambit Accepted: Old Variation"
+   },
+   {
+    "id": "slav",
+    "title": "Slav Defence: 3.Nf3 Nf6 4.Nc3 and 5.a4",
+    "name": "Slav Defense: Czech Variation, Classical System, Main Line"
+   },
+   {
+    "id": "albin",
+    "title": "Albin Countergambit: 2...e5",
+    "name": "Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation"
+   },
+   {
+    "id": "chigorin",
+    "title": "Chigorin Defence: 2...Nc6",
+    "name": "Queen's Gambit Declined: Chigorin Defense, Main Line"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "london",
+  "name": "London System",
+  "side": "white",
+  "eco": "A45-A48, D00-D02",
+  "families": [
+   "London System",
+   "Queen's Pawn Game"
+  ],
+  "start": "1. d4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: the pyramid and the Ne5-f4 attack",
+    "name": "Queen's Pawn Game: London System"
+   },
+   {
+    "id": "qb6",
+    "title": "Black plays ...c5 and ...Qb6 against b2",
+    "name": "Queen's Pawn Game: Accelerated London System"
+   },
+   {
+    "id": "steinitz",
+    "title": "1...d5 2.Bf4 c5: the early central strike",
+    "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit"
+   },
+   {
+    "id": "bf5",
+    "title": "Black copies with ...Bf5",
+    "name": "Queen's Pawn Game: London System"
+   },
+   {
+    "id": "nf6-e6",
+    "title": "1...Nf6 and ...e6: same position, different order",
+    "name": "Queen's Pawn Game: London System"
+   },
+   {
+    "id": "kid",
+    "title": "King's Indian setup: 1...Nf6 and ...g6",
+    "name": "London System, with Be2"
+   },
+   {
+    "id": "nf6-c5",
+    "title": "1...Nf6 2.Bf4 c5: meeting ...Qb6 with Nc3",
+    "name": "Indian Defense: Accelerated London System"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "catalan",
+  "name": "Catalan Opening",
+  "side": "white",
+  "eco": "E00-E09",
+  "families": [
+   "Catalan Opening"
+  ],
+  "start": "1. d4 Nf6 2. c4 e6 3. g3",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Open Catalan, classical ...Be7 and ...dxc4",
+    "name": "Catalan Opening: Open Defense, Classical Line"
+   },
+   {
+    "id": "qa4",
+    "title": "Early ...dxc4: 5.Qa4+ and Qxc4",
+    "name": "Catalan Opening: Open Defense, Alekhine Variation"
+   },
+   {
+    "id": "sharp",
+    "title": "...Nc6 and ...Bb4+: the sharp Open Catalan",
+    "name": "Catalan Opening: Open Defense, Modern Sharp Variation"
+   },
+   {
+    "id": "closed",
+    "title": "Closed Catalan: ...Nbd7, ...c6 and the e4 break",
+    "name": "Catalan Opening: Closed, Main Line"
+   },
+   {
+    "id": "tarrasch",
+    "title": "4...c5: the Tarrasch-style counter",
+    "name": "Catalan Opening: Tarrasch Defense"
+   },
+   {
+    "id": "bb4-retreat",
+    "title": "3...Bb4+ 4.Bd2 Be7: the check-and-retreat",
+    "name": "Bogo-Indian Defense: Retreat Variation"
+   },
+   {
+    "id": "bb4-trade",
+    "title": "3...Bb4+ 4.Bd2 Bxd2+: trading dark bishops",
+    "name": "Catalan Opening"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "english",
+  "name": "English Opening",
+  "side": "white",
+  "eco": "A10-A39",
+  "families": [
+   "English Opening"
+  ],
+  "start": "1. c4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: 1...e5 and the Reversed Dragon",
+    "name": "English Opening: King's English Variation, Two Knights Variation, Reversed Dragon"
+   },
+   {
+    "id": "closed",
+    "title": "1...e5 2.Nc3 Nc6: the Closed English and the b4-b5 plan",
+    "name": "English Opening: King's English Variation, Closed System"
+   },
+   {
+    "id": "smyslov",
+    "title": "1...e5 2.Nc3 Nf6 3.g3 Bb4: the Smyslov System",
+    "name": "English Opening: King's English Variation, Two Knights Variation, Smyslov System"
+   },
+   {
+    "id": "kid",
+    "title": "1...Nf6 and ...g6: King's Indian formation",
+    "name": "English Opening: Anglo-Indian Defense, Queen's Knight Variation"
+   },
+   {
+    "id": "grunfeld",
+    "title": "1...Nf6 2.Nc3 d5: the Anglo-Grünfeld",
+    "name": "English Opening: Anglo-Grünfeld Defense"
+   },
+   {
+    "id": "symmetrical",
+    "title": "1...c5: the Symmetrical English",
+    "name": "English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation"
+   },
+   {
+    "id": "e6",
+    "title": "1...e6: Nf3, g3 and a Catalan-style setup",
+    "name": "English Opening: Agincourt Defense, Neo-Catalan Declined"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "sicilian",
+  "name": "Sicilian Defense",
+  "side": "black",
+  "eco": "B20-B99",
+  "families": [
+   "Sicilian Defense"
+  ],
+  "start": "1. e4 c5",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Najdorf against the English Attack (6.Be3)",
+    "name": "Sicilian Defense: Najdorf Variation, English Attack"
+   },
+   {
+    "id": "be2",
+    "title": "Quiet 6.Be2: castle and fight for d5",
+    "name": "Sicilian Defense: Najdorf Variation, Opocensky Variation, Traditional Line"
+   },
+   {
+    "id": "bg5",
+    "title": "The sharp 6.Bg5: switch to ...e6",
+    "name": "Sicilian Defense: Najdorf Variation, Main Line"
+   },
+   {
+    "id": "bc4",
+    "title": "6.Bc4: blunt the bishop with ...e6",
+    "name": "Sicilian Defense: Najdorf Variation, Lipnitsky Attack"
+   },
+   {
+    "id": "alapin",
+    "title": "Alapin 2.c3: hit back with 2...d5",
+    "name": "Sicilian Defense: Alapin Variation, Barmen Defense, Modern Line"
+   },
+   {
+    "id": "morra",
+    "title": "Smith-Morra Gambit: accept and develop carefully",
+    "name": "Sicilian Defense: Smith-Morra Gambit Accepted, Scheveningen Formation"
+   },
+   {
+    "id": "grandprix",
+    "title": "Grand Prix (2.Nc3 and 3.f4): fianchetto and ...Nd4",
+    "name": "Sicilian Defense: Closed"
+   },
+   {
+    "id": "moscow",
+    "title": "Moscow 3.Bb5+: trade bishops with 3...Bd7",
+    "name": "Sicilian Defense: Moscow Variation, Main Line"
+   }
+  ],
+  "counts": {
+   "lines": 8,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "french",
+  "name": "French Defense",
+  "side": "black",
+  "eco": "C00-C19",
+  "families": [
+   "French Defense"
+  ],
+  "start": "1. e4 e6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical 3.Nc3 Nf6, Steinitz 4.e5",
+    "name": "French Defense: Steinitz Variation, Boleslavsky Variation"
+   },
+   {
+    "id": "bg5",
+    "title": "Classical 4.Bg5: break the pin with ...Be7",
+    "name": "French Defense: Classical Variation, Normal Variation"
+   },
+   {
+    "id": "advance",
+    "title": "Advance 3.e5: ...c5, ...Qb6 and ...c4",
+    "name": "French Defense: Advance Variation, Main Line"
+   },
+   {
+    "id": "milnerbarry",
+    "title": "Advance 6.Bd3: ...Bd7 first, then grab the pawn",
+    "name": "French Defense: Advance Variation, Milner-Barry Gambit, Main Line"
+   },
+   {
+    "id": "exchange",
+    "title": "Exchange 3.exd5: free bishop, symmetrical play",
+    "name": "French Defense: Exchange Variation"
+   },
+   {
+    "id": "tarrasch",
+    "title": "Tarrasch 3.Nd2: ...Nf6, ...c5 and ...f6",
+    "name": "French Defense: Tarrasch Variation, Closed Variation, Main Line"
+   },
+   {
+    "id": "kia",
+    "title": "2.d3 and the King's Indian Attack: queenside storm",
+    "name": "French Defense: King's Indian Attack"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "caro-kann",
+  "name": "Caro-Kann Defense",
+  "side": "black",
+  "eco": "B10-B19",
+  "families": [
+   "Caro-Kann Defense"
+  ],
+  "start": "1. e4 c6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical 4...Bf5 with h4",
+    "name": "Caro-Kann Defense: Classical Variation, Spassky Variation"
+   },
+   {
+    "id": "nf3",
+    "title": "Classical without h4: 6.Nf3 and the h-file",
+    "name": "Caro-Kann Defense: Classical Variation"
+   },
+   {
+    "id": "advance",
+    "title": "Advance 3.e5: bishop out, then ...e6 and ...c5",
+    "name": "Caro-Kann Defense: Advance Variation, Short Variation"
+   },
+   {
+    "id": "vanderwiel",
+    "title": "Advance 4.Nc3 e6 5.g4: hit back with ...c5",
+    "name": "Caro-Kann Defense: Advance Variation, Van der Wiel Attack"
+   },
+   {
+    "id": "exchange",
+    "title": "Exchange 3.exd5: develop the bishop first",
+    "name": "Caro-Kann Defense: Exchange Variation, Rubinstein Variation"
+   },
+   {
+    "id": "panov",
+    "title": "Panov 4.c4: give White an isolated d-pawn",
+    "name": "Caro-Kann Defense: Panov Attack"
+   },
+   {
+    "id": "twoknights",
+    "title": "Two Knights (2.Nc3 and 3.Nf3): take on f3",
+    "name": "Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Exchange Line"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "scandinavian",
+  "name": "Scandinavian Defense",
+  "side": "black",
+  "eco": "B01",
+  "families": [
+   "Scandinavian Defense"
+  ],
+  "start": "1. e4 d5",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: 3.Nc3 Qa5 with ...c6, ...Bf5 and ...e6",
+    "name": "Scandinavian Defense: Main Line, Mieses Variation"
+   },
+   {
+    "id": "nd5",
+    "title": "The Nd5 trick: 8.Nd5 Qd8",
+    "name": "Scandinavian Defense: Main Line, Mieses Variation"
+   },
+   {
+    "id": "nf3",
+    "title": "4.Nf3 without d4: pin with ...Bg4",
+    "name": "Scandinavian Defense: Main Line"
+   },
+   {
+    "id": "d4",
+    "title": "3.d4: pressure on d4 with ...Bg4 and ...Nc6",
+    "name": "Scandinavian Defense: Mieses-Kotrč Variation"
+   },
+   {
+    "id": "nf6",
+    "title": "Alternative: 2...Nf6 and a kingside fianchetto",
+    "name": "Scandinavian Defense: Richter Variation"
+   },
+   {
+    "id": "e5",
+    "title": "2.e5: a French Advance with the bishop outside",
+    "name": "Scandinavian Defense"
+   },
+   {
+    "id": "nc3",
+    "title": "2.Nc3: gain space with 2...d4",
+    "name": "Scandinavian Defense"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "pirc-modern",
+  "name": "Pirc and Modern Defense",
+  "side": "black",
+  "eco": "B06-B09",
+  "families": [
+   "Pirc Defense",
+   "Modern Defense"
+  ],
+  "start": "1. e4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical with ...Bg4, ...Nc6 and ...e5",
+    "name": "Pirc Defense: Classical Variation, Quiet System, Parma Defense"
+   },
+   {
+    "id": "schlechter",
+    "title": "Classical with 5.h3: ...c6, ...Qa5 and ...e5",
+    "name": "Pirc Defense: Classical Variation, Schlechter Variation"
+   },
+   {
+    "id": "austrian",
+    "title": "Austrian Attack 4.f4: castle, then ...Na6 and ...c5",
+    "name": "Pirc Defense: Austrian Attack, Weiss Variation"
+   },
+   {
+    "id": "austrian-e5",
+    "title": "Austrian with an early 6.e5: dissolve the centre with ...dxe5",
+    "name": "Pirc Defense: Austrian Attack, Unzicker Attack"
+   },
+   {
+    "id": "150",
+    "title": "150 Attack (Be3, Qd2): ...c6 and ...b5 first",
+    "name": "Pirc Defense: 150 Attack"
+   },
+   {
+    "id": "modern",
+    "title": "Modern move order 1...g6: transposing to the Classical",
+    "name": "Modern Defense: Two Knights Variation"
+   },
+   {
+    "id": "modern-f4",
+    "title": "Modern move order against 4.f4: into the Austrian",
+    "name": "Modern Defense: Pseudo-Austrian Attack"
+   },
+   {
+    "id": "geller",
+    "title": "Modern against Geller's System (Nf3 and c3)",
+    "name": "Modern Defense: Geller's System"
+   }
+  ],
+  "counts": {
+   "lines": 8,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "petrov",
+  "name": "Petrov's Defense",
+  "side": "black",
+  "eco": "C42-C43",
+  "families": [
+   "Petrov's Defense"
+  ],
+  "start": "1. e4 e5 2. Nf3 Nf6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical Attack, 5.d4 d5 6.Bd3 Bd6",
+    "name": "Petrov's Defense: Classical Attack, Marshall Variation"
+   },
+   {
+    "id": "nc3",
+    "title": "5.Nc3: opposite-side castling",
+    "name": "Petrov's Defense: Nimzowitsch Attack"
+   },
+   {
+    "id": "cozio",
+    "title": "5.Qe2: the Cozio Attack",
+    "name": "Petrov's Defense: Cozio Attack"
+   },
+   {
+    "id": "d4",
+    "title": "3.d4: the Modern Attack",
+    "name": "Petrov's Defense: Modern Attack, Center Variation"
+   },
+   {
+    "id": "three-knights",
+    "title": "3.Nc3: pin the knight with 3...Bb4",
+    "name": "Petrov's Defense: Three Knights Game"
+   },
+   {
+    "id": "italian",
+    "title": "3.Bc4: take the pawn and play ...f6",
+    "name": "Petrov's Defense: Italian Variation"
+   },
+   {
+    "id": "french",
+    "title": "5.d3: the quiet French Attack",
+    "name": "Petrov's Defense: French Attack"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "qgd",
+  "name": "Queen's Gambit Declined",
+  "side": "black",
+  "eco": "D30-D69",
+  "families": [
+   "Queen's Gambit Declined"
+  ],
+  "start": "1. d4 d5 2. c4 e6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Orthodox Defence with the ...e5 freeing plan",
+    "name": "Queen's Gambit Declined: Orthodox Defense, Classical Variation"
+   },
+   {
+    "id": "rubinstein",
+    "title": "7.Qc2 instead of Rc1: break with ...c5",
+    "name": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation"
+   },
+   {
+    "id": "exchange",
+    "title": "Exchange Variation: the Carlsbad structure",
+    "name": "Queen's Gambit Declined: Exchange Variation, Reshevsky Variation"
+   },
+   {
+    "id": "bf4",
+    "title": "5.Bf4: break with ...c5 and ...Qa5",
+    "name": "Queen's Gambit Declined: Harrwitz Attack, Main Line"
+   },
+   {
+    "id": "three-knights",
+    "title": "Quiet 5.e3: ...dxc4 and ...c5 at once",
+    "name": "Queen's Gambit Declined: Three Knights Variation"
+   },
+   {
+    "id": "botvinnik",
+    "title": "7.Bd3: take on c4 and play ...c5 (isolated d-pawn)",
+    "name": "Queen's Gambit Declined: Orthodox Defense, Botvinnik Variation"
+   }
+  ],
+  "counts": {
+   "lines": 6,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 5
+  },
+  "verified": true
+ },
+ {
+  "id": "qga",
+  "name": "Queen's Gambit Accepted",
+  "side": "black",
+  "eco": "D20-D29",
+  "families": [
+   "Queen's Gambit Accepted"
+  ],
+  "start": "1. d4 d5 2. c4 dxc4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical Defence with ...c5, ...a6 and ...b5",
+    "name": "Queen's Gambit Accepted: Classical Defense, Alekhine System, Smyslov Variation"
+   },
+   {
+    "id": "rubinstein",
+    "title": "7.a4: stop ...b5, then ...Nc6 and ...cxd4",
+    "name": "Queen's Gambit Accepted: Classical Defense, Rubinstein Variation"
+   },
+   {
+    "id": "dxc5",
+    "title": "7.dxc5: the queenless middlegame",
+    "name": "Queen's Gambit Accepted: Classical Defense, Main Line"
+   },
+   {
+    "id": "e4",
+    "title": "3.e4: strike back with 3...e5",
+    "name": "Queen's Gambit Accepted: Central Variation, McDonnell Defense"
+   },
+   {
+    "id": "e3",
+    "title": "3.e3: hit the centre with 3...e5",
+    "name": "Queen's Gambit Accepted: Old Variation"
+   },
+   {
+    "id": "nc3",
+    "title": "4.Nc3: ...c6 and ...Bf5 (a Slav position)",
+    "name": "Slav Defense: Czech Variation, Classical System, Main Line"
+   },
+   {
+    "id": "mannheim",
+    "title": "4.Qa4+: ...c6 and ...Bf5 before ...e6",
+    "name": "Queen's Gambit Accepted: Mannheim Variation"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "slav",
+  "name": "Slav Defense",
+  "side": "black",
+  "eco": "D10-D19",
+  "families": [
+   "Slav Defense"
+  ],
+  "start": "1. d4 d5 2. c4 c6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Czech Variation with ...Bf5 and ...Bb4",
+    "name": "Slav Defense: Czech Variation, Classical System, Main Line"
+   },
+   {
+    "id": "krause",
+    "title": "6.Ne5: ...Nbd7, ...Qc7 and the ...e5 break",
+    "name": "Slav Defense: Czech Variation, Carlsbad Variation"
+   },
+   {
+    "id": "exchange",
+    "title": "Exchange Variation: symmetrical, with ...Nc6 and ...Bf5",
+    "name": "Slav Defense: Exchange Variation, Trifunovic Variation"
+   },
+   {
+    "id": "schallopp",
+    "title": "4.e3: ...Bf5 and ...e6",
+    "name": "Slav Defense: Quiet Variation, Schallopp Defense"
+   },
+   {
+    "id": "a6",
+    "title": "3.Nc3 and 4.e3: the flexible ...a6 and ...b5",
+    "name": "Slav Defense"
+   },
+   {
+    "id": "alekhine",
+    "title": "5.e3: hold the pawn with ...b5 and ...b4",
+    "name": "Slav Defense: Alekhine Variation"
+   },
+   {
+    "id": "g3",
+    "title": "4.g3 (Catalan style): ...Bf5, ...e6 and ...Nbd7",
+    "name": "Slav Defense: Modern Line"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 4,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "semi-slav",
+  "name": "Semi-Slav Defense",
+  "side": "black",
+  "eco": "D43-D49",
+  "families": [
+   "Semi-Slav Defense",
+   "Semi-Slav Defense Accepted"
+  ],
+  "start": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: the Meran with 9.O-O a6 10.e4 c5",
+    "name": "Semi-Slav Defense: Meran Variation, Wade Variation"
+   },
+   {
+    "id": "wade",
+    "title": "Meran with 9.e4: ...b4, ...c5 and ...Nd5",
+    "name": "Semi-Slav Defense: Meran Variation, Wade Variation, Larsen Variation"
+   },
+   {
+    "id": "stoltz",
+    "title": "Anti-Meran: 6.Qc2 Bd6 with ...dxc4 and ...e5",
+    "name": "Semi-Slav Defense: Stoltz Variation"
+   },
+   {
+    "id": "shabalov",
+    "title": "Shabalov Attack: 6.Qc2 Bd6 7.g4 h6",
+    "name": "Semi-Slav Defense: Stoltz Variation, Shabalov Attack"
+   },
+   {
+    "id": "moscow",
+    "title": "5.Bg5 h6 6.Bxf6: the Moscow Variation",
+    "name": "Semi-Slav Defense: Moscow Variation"
+   },
+   {
+    "id": "anti-moscow",
+    "title": "Anti-Moscow Gambit: 6.Bh4 dxc4 7.e4 g5",
+    "name": "Semi-Slav Defense: Anti-Moscow Gambit"
+   },
+   {
+    "id": "qb3",
+    "title": "Sideline 5.Qb3: take on c4 and gain time",
+    "name": "Semi-Slav Defense"
+   },
+   {
+    "id": "g3",
+    "title": "Sideline 5.g3: Catalan style",
+    "name": "Semi-Slav Defense"
+   },
+   {
+    "id": "exchange",
+    "title": "Sideline 5.cxd5 exd5: the exchange structure",
+    "name": "Semi-Slav Defense"
+   }
+  ],
+  "counts": {
+   "lines": 9,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "nimzo-indian",
+  "name": "Nimzo-Indian Defense",
+  "side": "black",
+  "eco": "E20-E59",
+  "families": [
+   "Nimzo-Indian Defense"
+  ],
+  "start": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: 4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O Nc6",
+    "name": "Nimzo-Indian Defense: Normal Variation, Bernstein Defense, Exchange Line"
+   },
+   {
+    "id": "rubinstein-ne2",
+    "title": "4.e3 O-O 5.Ne2: keep the bishop with ...Be7",
+    "name": "Nimzo-Indian Defense: Reshevsky Variation"
+   },
+   {
+    "id": "classical",
+    "title": "4.Qc2: take on c3 and play ...b6 and ...Bb7",
+    "name": "Nimzo-Indian Defense: Classical Variation, Keres Defense"
+   },
+   {
+    "id": "samisch",
+    "title": "4.a3 Sämisch: target the doubled pawns",
+    "name": "Nimzo-Indian Defense: Sämisch Variation, Capablanca Variation"
+   },
+   {
+    "id": "three-knights",
+    "title": "4.Nf3 c5 5.g3: ...cxd4 and ...d5",
+    "name": "Nimzo-Indian Defense: Romanishin Variation, English Hybrid"
+   },
+   {
+    "id": "kmoch",
+    "title": "4.f3: ...d5 and take on c3",
+    "name": "Nimzo-Indian Defense: Kmoch Variation"
+   },
+   {
+    "id": "leningrad",
+    "title": "4.Bg5 Leningrad: ...c5, ...h6 and ...e5",
+    "name": "Nimzo-Indian Defense: Leningrad Variation, Benoni Defense"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 6,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "kings-indian",
+  "name": "King's Indian Defense",
+  "side": "black",
+  "eco": "E60-E99",
+  "families": [
+   "King's Indian Defense"
+  ],
+  "start": "1. d4 Nf6 2. c4 g6",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Classical, 9.Ne1 and the ...f5 attack",
+    "name": "King's Indian Defense: Orthodox Variation, Classical System, Traditional Line"
+   },
+   {
+    "id": "bayonet",
+    "title": "Bayonet Attack: 9.b4 Nh5",
+    "name": "King's Indian Defense: Orthodox Variation, Bayonet Attack, Sokolov's Line"
+   },
+   {
+    "id": "exchange",
+    "title": "Exchange Variation: 7.dxe5",
+    "name": "King's Indian Defense: Exchange Variation"
+   },
+   {
+    "id": "samisch",
+    "title": "Sämisch: 5.f3 O-O 6.Be3 c5 gambit",
+    "name": "King's Indian Defense: Sämisch Variation, Sämisch Gambit Accepted"
+   },
+   {
+    "id": "four-pawns",
+    "title": "Four Pawns Attack: ...c5, ...e6 and ...Re8",
+    "name": "King's Indian Defense: Four Pawns Attack, Normal Attack"
+   },
+   {
+    "id": "fianchetto",
+    "title": "Fianchetto Variation: ...Nbd7, ...e5, ...c6",
+    "name": "King's Indian Defense: Fianchetto Variation, Classical Main Line"
+   },
+   {
+    "id": "averbakh",
+    "title": "Averbakh Variation: 5.Be2 O-O 6.Bg5 c5",
+    "name": "King's Indian Defense: Averbakh Variation, Main Line"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "grunfeld",
+  "name": "Grünfeld Defense",
+  "side": "black",
+  "eco": "D80-D99",
+  "families": [
+   "Grünfeld Defense"
+  ],
+  "start": "1. d4 Nf6 2. c4 g6 3. Nc3 d5",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Modern Exchange with 8.Rb1 and the a2 pawn grab",
+    "name": "Grünfeld Defense: Exchange Variation, Modern Exchange Variation"
+   },
+   {
+    "id": "classical-exchange",
+    "title": "Classical Exchange: 7.Bc4 c5 8.Ne2",
+    "name": "Grünfeld Defense: Exchange Variation, Spassky Variation"
+   },
+   {
+    "id": "russian",
+    "title": "Russian System: 4.Nf3 Bg7 5.Qb3 dxc4 6.Qxc4 O-O 7.e4 a6",
+    "name": "Grünfeld Defense: Russian Variation, Hungarian Variation"
+   },
+   {
+    "id": "bf4",
+    "title": "4.Bf4: ...Bg7, ...c5 and ...Qa5",
+    "name": "Grünfeld Defense: Brinckmann Attack"
+   },
+   {
+    "id": "bg5",
+    "title": "4.Bg5: ...Ne4 hits the bishop",
+    "name": "Grünfeld Defense: Stockholm Variation"
+   },
+   {
+    "id": "fianchetto",
+    "title": "4.Nf3 Bg7 5.g3: ...dxc4 and ...Nc6",
+    "name": "Grünfeld Defense: Three Knights Variation"
+   },
+   {
+    "id": "e3",
+    "title": "4.Nf3 Bg7 5.e3 O-O 6.Qb3 e6",
+    "name": "Grünfeld Defense: Botvinnik Variation"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ },
+ {
+  "id": "dutch",
+  "name": "Dutch Defense",
+  "side": "black",
+  "eco": "A80-A89",
+  "families": [
+   "Dutch Defense"
+  ],
+  "start": "1. d4 f5",
+  "lines": [
+   {
+    "id": "main",
+    "title": "Main line: Leningrad with 7...Qe8 8.d5 a5",
+    "name": "Dutch Defense: Leningrad Variation"
+   },
+   {
+    "id": "b3",
+    "title": "Leningrad: 8.b3 and the ...e5 break",
+    "name": "Dutch Defense: Leningrad Variation"
+   },
+   {
+    "id": "nf3-b3",
+    "title": "2.Nf3 and 3.g3 with b3: the e4 outpost",
+    "name": "Dutch Defense"
+   },
+   {
+    "id": "staunton",
+    "title": "Staunton Gambit: 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 g6 5.h4",
+    "name": "Dutch Defense: Staunton Gambit, Alekhine Variation"
+   },
+   {
+    "id": "hopton",
+    "title": "2.Bg5: ...g6, ...Bg7 and ...c6",
+    "name": "Dutch Defense: Hopton Attack"
+   },
+   {
+    "id": "raphael",
+    "title": "2.Nc3 Nf6 3.Bg5 d5",
+    "name": "Dutch Defense: Raphael Variation"
+   },
+   {
+    "id": "h4-attack",
+    "title": "Early h4-h5 against the Leningrad",
+    "name": "Dutch Defense: Queen's Knight Variation"
+   }
+  ],
+  "counts": {
+   "lines": 7,
+   "structures": 3,
+   "traps": 5,
+   "mistakes": 4
+  },
+  "verified": true
+ }
+]

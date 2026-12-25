@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Openings trainer</title>
+<meta name="description" content="Learn the main chess openings: browse every named line, study lessons with a reason for every move, replay lines from memory and practise against Stockfish.">
+<link rel="stylesheet" href="css/chessground.base.css">
+<link rel="stylesheet" href="css/chessground.brown.css">
+<link rel="stylesheet" href="css/chessground.cburnett.css">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{"imports":{"chess.js":"./lib/chess.js","chessground":"./lib/chessground/chessground.js"}}</script>
+<script>window.COT_ENGINE_SOURCE = "local";</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Openings trainer</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#library" data-nav="library">Library</a>
+    <a href="#play" data-nav="play">Play</a>
+    <a href="#explore" data-nav="explore">Explore</a>
+  </nav>
+  <div class="top-right">
+    <span id="sync" class="sync" title="Where your progress is saved">Saved on this device only</span>
+    <button type="button" id="account" class="btn ghost small">Sign in</button>
+    <select id="theme" aria-label="Colour theme"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select>
+  </div>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+<dialog id="signin" aria-labelledby="signin-title">
+  <form id="signin-form" method="dialog">
+    <h2 id="signin-title">Sign in to sync your progress</h2>
+    <p class="muted small">Enter your email and we'll send you a sign-in link. Open it on this device. Your lessons, learned lines, games and mistakes then sync between your phone and laptop.</p>
+    <label for="signin-email">Email</label>
+    <input id="signin-email" type="email" autocomplete="email" required placeholder="you@example.com">
+    <p id="signin-msg" class="small" aria-live="polite"></p>
+    <div class="row"><button type="submit" class="btn" id="signin-send">Send sign-in link</button><button type="button" class="btn ghost" id="signin-close">Close</button></div>
+  </form>
+  <div id="signed-in" hidden>
+    <h2>Signed in</h2>
+    <p class="small">Signed in as <strong id="signed-email"></strong>. Progress syncs automatically.</p>
+    <div class="row"><button type="button" class="btn ghost" id="signout">Sign out</button><button type="button" class="btn" id="signed-close">Close</button></div>
+  </div>
+</dialog>
+<script src="lib/supabase.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

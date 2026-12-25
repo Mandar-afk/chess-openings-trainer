@@ -1,0 +1,1075 @@
+{
+ "id": "catalan",
+ "name": "Catalan Opening",
+ "side": "white",
+ "eco": "E00-E09",
+ "families": [
+  "Catalan Opening"
+ ],
+ "start": "1. d4 Nf6 2. c4 e6 3. g3",
+ "idea": [
+  "The Catalan combines the Queen's Gambit with a kingside fianchetto. White plays d4 and c4, then g3 and Bg2, so the bishop looks down the long h1-a8 diagonal at d5, c6, b7 and the a8 rook. Almost every Catalan plan is built around that bishop.",
+  "If Black takes on c4 (the Open Catalan), White usually does not hurry to win the pawn back. The bishop's pressure on the queenside makes it hard for Black to hold the pawn with ...b5, and White regains it later with Qc2 or Qa4 while Black's queenside is still undeveloped. If Black keeps the centre closed (the Closed Catalan), White prepares the e4 break with Qc2 and Nbd2.",
+  "The Catalan suits a player who likes long-term pressure: White often gets a small but lasting edge, a better endgame or a weak black pawn on the c-file. The tactical side is about the long diagonal: whenever Black's rook on a8 or the c6 square is loose, look for Ne5 and Bxa8 or Bxc6."
+ ],
+ "lines": [
+  {
+   "id": "main",
+   "title": "Main line: Open Catalan, classical ...Be7 and ...dxc4",
+   "name": "Catalan Opening: Open Defense, Classical Line",
+   "summary": "Black castles and then takes on c4. White wins the pawn back with Qc2 and Qxc4, Black gains space with ...a6 and ...b5, and White puts the bishop on f4 to press on c7. The game often turns into a queenless middlegame where White's pieces are more active.",
+   "moves": [
+    {
+     "san": "d4",
+     "why": "Takes the centre and opens the c1 bishop.",
+     "arrows": [
+      "d2d4"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black develops and stops e4."
+    },
+    {
+     "san": "c4",
+     "why": "Grabs more space and attacks d5 in advance.",
+     "arrows": [
+      "c4d5"
+     ]
+    },
+    {
+     "san": "e6",
+     "why": "Black prepares ...d5 and opens the f8 bishop."
+    },
+    {
+     "san": "g3",
+     "why": "The Catalan move: White will fianchetto the bishop on g2, aiming at the queenside.",
+     "arrows": [
+      "f1g2"
+     ],
+     "highlights": [
+      "g2"
+     ]
+    },
+    {
+     "san": "d5",
+     "why": "Black takes the centre, as in the Queen's Gambit Declined."
+    },
+    {
+     "san": "Bg2",
+     "why": "The bishop takes the long diagonal and puts pressure on d5 and, later, b7 and a8.",
+     "arrows": [
+      "g2a8"
+     ],
+     "highlights": [
+      "d5",
+      "b7"
+     ]
+    },
+    {
+     "san": "Be7",
+     "why": "A solid move: Black develops and prepares to castle before deciding what to do with the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops, controls e5 and clears the way to castle.",
+     "arrows": [
+      "f3e5"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles and the king is safe."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles. The pawn on c4 is not defended, and White does not mind."
+    },
+    {
+     "san": "dxc4",
+     "why": "Black takes the pawn. Now the long diagonal is open for the g2 bishop.",
+     "highlights": [
+      "c4"
+     ]
+    },
+    {
+     "san": "Qc2",
+     "why": "The simplest way to win back the pawn: Qxc4 is coming, and the queen eyes the c7 and h7 squares.",
+     "arrows": [
+      "c2c4"
+     ]
+    },
+    {
+     "san": "a6",
+     "why": "Black prepares ...b5 to hold the pawn or to gain time against the queen.",
+     "arrows": [
+      "a6b5"
+     ]
+    },
+    {
+     "san": "Qxc4",
+     "why": "White wins the pawn back."
+    },
+    {
+     "san": "b5",
+     "why": "Black gains space with tempo on the queen."
+    },
+    {
+     "san": "Qc2",
+     "why": "The queen steps back to c2, where it stays on the c-file against c7.",
+     "arrows": [
+      "c2c7"
+     ],
+     "highlights": [
+      "c7"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black develops the bishop to challenge the g2 bishop on the long diagonal.",
+     "arrows": [
+      "b7g2"
+     ]
+    },
+    {
+     "san": "Bf4",
+     "why": "The bishop joins the pressure on c7 and the b8-h2 diagonal.",
+     "arrows": [
+      "f4c7"
+     ],
+     "highlights": [
+      "c7"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops and covers e5 and d4."
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and adds control of d5 and b5.",
+     "arrows": [
+      "c3d5"
+     ]
+    },
+    {
+     "san": "Nb4",
+     "why": "The knight hits the queen and eyes c2 and d5."
+    },
+    {
+     "san": "Qd2",
+     "why": "The queen steps out of the attack and keeps d4 protected."
+    },
+    {
+     "san": "c5",
+     "why": "Black frees the position with the ...c5 break.",
+     "arrows": [
+      "c5d4"
+     ]
+    },
+    {
+     "san": "dxc5",
+     "why": "White exchanges, opening the d-file for the queen and rooks."
+    },
+    {
+     "san": "Bxc5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "Qxd8",
+     "why": "White trades queens. The endgame suits White: Black's queenside pawns on a6 and b5 can become targets."
+    },
+    {
+     "san": "Rfxd8",
+     "why": "Black recaptures with the rook."
+    },
+    {
+     "san": "a4",
+     "why": "White attacks the b5 pawn at once. Whether Black takes on a4 or lets White take on b5, Black's queenside pawns become targets.",
+     "arrows": [
+      "a4b5"
+     ],
+     "highlights": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qa4",
+   "title": "Early ...dxc4: 5.Qa4+ and Qxc4",
+   "name": "Catalan Opening: Open Defense, Alekhine Variation",
+   "summary": "If Black takes on c4 straight away, White can win the pawn back at once with a queen check on a4. After ...Nbd7, Qxc4, ...a6 and ...c5, White plays dxc5 and Ne5, trading Black's best pieces and keeping the long diagonal pressure.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Bg2"
+    },
+    {
+     "san": "dxc4",
+     "why": "Black takes at once, before castling.",
+     "highlights": [
+      "c4"
+     ]
+    },
+    {
+     "san": "Qa4+",
+     "why": "A check that also attacks the c4 pawn, so White gets the pawn back quickly.",
+     "arrows": [
+      "a4c4",
+      "a4e8"
+     ]
+    },
+    {
+     "san": "Nbd7",
+     "why": "Black blocks the check with a knight."
+    },
+    {
+     "san": "Qxc4",
+     "why": "White has won the pawn back."
+    },
+    {
+     "san": "a6",
+     "why": "Black prepares ...b5 to gain time against the queen.",
+     "arrows": [
+      "a6b5"
+     ]
+    },
+    {
+     "san": "Qc2",
+     "why": "The queen steps back before ...b5 comes."
+    },
+    {
+     "san": "c5",
+     "why": "Black breaks in the centre while White's king is still in the middle.",
+     "arrows": [
+      "c5d4"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and protects d4."
+    },
+    {
+     "san": "b5",
+     "why": "Black gains space and prepares ...Bb7."
+    },
+    {
+     "san": "dxc5",
+     "why": "White opens the position: Black must spend a move recapturing."
+    },
+    {
+     "san": "Bxc5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "Ne5",
+     "why": "The knight jumps forward, attacking d7 and opening the long diagonal for the g2 bishop.",
+     "arrows": [
+      "e5d7",
+      "g2a8"
+     ]
+    },
+    {
+     "san": "Rb8",
+     "why": "The rook steps off the long diagonal."
+    },
+    {
+     "san": "Nxd7",
+     "why": "White exchanges a defender."
+    },
+    {
+     "san": "Nxd7",
+     "why": "Black recaptures with the f6 knight."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles and the king is safe."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles as well."
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and puts pressure on b5.",
+     "arrows": [
+      "c3b5"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black challenges the long diagonal. White's pieces are more active and Black's pawns on a6 and b5 can be attacked with a4."
+    }
+   ]
+  },
+  {
+   "id": "sharp",
+   "title": "...Nc6 and ...Bb4+: the sharp Open Catalan",
+   "name": "Catalan Opening: Open Defense, Modern Sharp Variation",
+   "summary": "Black takes on c4 and develops with ...Nc6, hoping to keep the pawn. White pins the knight with Qa4, and after ...Bb4+ and ...Nd5 trades the dark-squared bishops. White later regains the pawn on c4 and Black is left with weak doubled c-pawns.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Bg2"
+    },
+    {
+     "san": "dxc4"
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops; White will win c4 back later."
+    },
+    {
+     "san": "Nc6",
+     "why": "Black develops and plans ...Rb8 and ...b5 to hold the extra pawn."
+    },
+    {
+     "san": "Qa4",
+     "why": "Pins the c6 knight against the e8 king and attacks c4.",
+     "arrows": [
+      "a4c6",
+      "a4c4"
+     ]
+    },
+    {
+     "san": "Bb4+",
+     "why": "Black gains time with a check and adds a defender of the c6 knight later.",
+     "arrows": [
+      "b4e1"
+     ]
+    },
+    {
+     "san": "Bd2",
+     "why": "Blocks the check and offers a bishop trade."
+    },
+    {
+     "san": "Nd5",
+     "why": "Black's only good move: the knight covers b4 and c3."
+    },
+    {
+     "san": "Bxb4",
+     "why": "White trades bishops."
+    },
+    {
+     "san": "Nxb4",
+     "why": "Black recaptures with the knight."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles; there is no hurry to win the c4 pawn."
+    },
+    {
+     "san": "Rb8",
+     "why": "Black guards b7 and prepares ...b5."
+    },
+    {
+     "san": "Nc3",
+     "why": "Develops and stops ...b5 ideas because the b5 square is watched by the knight and queen."
+    },
+    {
+     "san": "a6",
+     "why": "Black covers b5."
+    },
+    {
+     "san": "Ne5",
+     "why": "The knight attacks the c6 knight and opens the long diagonal.",
+     "arrows": [
+      "e5c6",
+      "g2c6"
+     ]
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles and gives up on holding c4 for now."
+    },
+    {
+     "san": "Nxc6",
+     "why": "White exchanges knights on c6."
+    },
+    {
+     "san": "Nxc6",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "Bxc6",
+     "why": "White gives up the bishop to wreck Black's pawns."
+    },
+    {
+     "san": "bxc6",
+     "why": "Black recaptures and has doubled c-pawns."
+    },
+    {
+     "san": "Qxc4",
+     "why": "White has won the pawn back. Black's c6 and c7 pawns are weak and White's knight can aim for c5 via a4.",
+     "highlights": [
+      "c6",
+      "c7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "closed",
+   "title": "Closed Catalan: ...Nbd7, ...c6 and the e4 break",
+   "name": "Catalan Opening: Closed, Main Line",
+   "summary": "Black keeps the pawn on d5 and builds a solid wall with ...c6 and ...Nbd7. White prepares e4 with Qc2 and Nbd2. After the trades on e4 White's queen lands in the centre and Black must find a way to free the c8 bishop.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Bg2"
+    },
+    {
+     "san": "Be7"
+    },
+    {
+     "san": "Nf3"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "O-O"
+    },
+    {
+     "san": "Nbd7",
+     "why": "Black keeps the centre closed and supports ...c5 or ...e5 later."
+    },
+    {
+     "san": "Qc2",
+     "why": "The queen supports e4 and watches c7 and h7.",
+     "arrows": [
+      "c2e4"
+     ]
+    },
+    {
+     "san": "c6",
+     "why": "Black builds a solid pawn triangle on c6, d5 and e6.",
+     "highlights": [
+      "c6",
+      "d5",
+      "e6"
+     ]
+    },
+    {
+     "san": "Nbd2",
+     "why": "The knight supports e4. White does not mind that the c1 bishop is blocked for a moment.",
+     "arrows": [
+      "d2e4"
+     ]
+    },
+    {
+     "san": "b6",
+     "why": "Black prepares ...Bb7 to develop the problem bishop."
+    },
+    {
+     "san": "e4",
+     "why": "The central break: White grabs space and challenges d5.",
+     "arrows": [
+      "e2e4"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "dxe4",
+     "why": "Black exchanges to relieve the pressure."
+    },
+    {
+     "san": "Nxe4",
+     "why": "White recaptures with a knight."
+    },
+    {
+     "san": "Nxe4",
+     "why": "Black trades knights."
+    },
+    {
+     "san": "Qxe4",
+     "why": "The queen lands in the centre, eyeing c6 and h7.",
+     "arrows": [
+      "e4c6",
+      "e4h7"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black finally develops the bishop."
+    },
+    {
+     "san": "Bf4",
+     "why": "White develops the last minor piece with an eye on c7.",
+     "arrows": [
+      "f4c7"
+     ]
+    },
+    {
+     "san": "Nf6",
+     "why": "Black hits the queen."
+    },
+    {
+     "san": "Qe2",
+     "why": "The queen steps back but keeps the e-file."
+    },
+    {
+     "san": "c5",
+     "why": "Black frees the position with ...c5."
+    },
+    {
+     "san": "Rfd1",
+     "why": "The rook takes the d-file; White keeps a small edge thanks to more active pieces.",
+     "arrows": [
+      "d1d8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarrasch",
+   "title": "4...c5: the Tarrasch-style counter",
+   "name": "Catalan Opening: Tarrasch Defense",
+   "summary": "Black hits d4 with ...c5. White exchanges on d5, which can leave Black with an isolated d-pawn, and develops calmly. The g2 bishop then presses against d5.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "d5"
+    },
+    {
+     "san": "Bg2"
+    },
+    {
+     "san": "c5",
+     "why": "Black strikes at d4 at once, aiming for active piece play.",
+     "arrows": [
+      "c5d4"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and protects d4."
+    },
+    {
+     "san": "Nc6",
+     "why": "Black adds pressure on d4."
+    },
+    {
+     "san": "cxd5",
+     "why": "White exchanges so that after ...exd5 Black's d5 pawn can be isolated.",
+     "arrows": [
+      "c4d5"
+     ]
+    },
+    {
+     "san": "exd5",
+     "why": "Black recaptures with the pawn."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles first."
+    },
+    {
+     "san": "Be7",
+     "why": "Black develops."
+    },
+    {
+     "san": "Nc3",
+     "why": "Adds pressure on d5.",
+     "arrows": [
+      "c3d5"
+     ],
+     "highlights": [
+      "d5"
+     ]
+    },
+    {
+     "san": "h6",
+     "why": "Stops Bg5, which would add another attacker of d5."
+    },
+    {
+     "san": "dxc5",
+     "why": "White takes on c5 so that Black's d5 pawn is isolated.",
+     "highlights": [
+      "r:d5"
+     ]
+    },
+    {
+     "san": "Bxc5",
+     "why": "Black recaptures."
+    },
+    {
+     "san": "b3",
+     "why": "Prepares Bb2 to put the bishop on the long diagonal too.",
+     "arrows": [
+      "c1b2"
+     ]
+    },
+    {
+     "san": "Be6",
+     "why": "Black defends d5."
+    },
+    {
+     "san": "Bb2",
+     "why": "Both White bishops point at the centre and Black's king."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles and the king is safe."
+    },
+    {
+     "san": "e3",
+     "why": "Keeps d4 under control so the isolated d5 pawn can be blockaded. White plans Nd4 and pressure on d5.",
+     "highlights": [
+      "d4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb4-retreat",
+   "title": "3...Bb4+ 4.Bd2 Be7: the check-and-retreat",
+   "name": "Bogo-Indian Defense: Retreat Variation",
+   "summary": "Black gives a check first and then retreats the bishop to e7, so that White's bishop stands on d2 instead of a better square. White plays the normal Catalan setup and later moves the bishop to f4.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "Bb4+",
+     "why": "Black checks before playing ...d5, hoping to make White's bishop go to a worse square.",
+     "arrows": [
+      "b4e1"
+     ]
+    },
+    {
+     "san": "Bd2",
+     "why": "Blocks the check with the bishop and offers a trade."
+    },
+    {
+     "san": "Be7",
+     "why": "Black retreats: the bishop on d2 is less active than on its usual squares."
+    },
+    {
+     "san": "Bg2",
+     "why": "White continues with the fianchetto."
+    },
+    {
+     "san": "d5",
+     "why": "Black takes the centre."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and gets ready to castle."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles and the king is safe."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles as well."
+    },
+    {
+     "san": "c6",
+     "why": "A solid pawn chain for Black."
+    },
+    {
+     "san": "Qc2",
+     "why": "The queen supports e4 and frees d1 for a rook."
+    },
+    {
+     "san": "Nbd7",
+     "why": "Black develops."
+    },
+    {
+     "san": "Bf4",
+     "why": "The bishop re-routes to f4, where it is more active than on d2.",
+     "arrows": [
+      "f4c7"
+     ],
+     "highlights": [
+      "c7"
+     ]
+    },
+    {
+     "san": "b6",
+     "why": "Black prepares ...Bb7."
+    },
+    {
+     "san": "cxd5",
+     "why": "White exchanges, opening the c-file for White's rooks."
+    },
+    {
+     "san": "cxd5",
+     "why": "Black recaptures with the pawn."
+    },
+    {
+     "san": "Rc1",
+     "why": "The rook takes the open c-file.",
+     "arrows": [
+      "c1c8"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black develops; White has the more active pieces and the c-file."
+    }
+   ]
+  },
+  {
+   "id": "bb4-trade",
+   "title": "3...Bb4+ 4.Bd2 Bxd2+: trading dark bishops",
+   "name": "Catalan Opening",
+   "summary": "Black trades the dark-squared bishops right away. White recaptures with the queen, finishes the fianchetto and keeps a pleasant position with more central space.",
+   "moves": [
+    {
+     "san": "d4"
+    },
+    {
+     "san": "Nf6"
+    },
+    {
+     "san": "c4"
+    },
+    {
+     "san": "e6"
+    },
+    {
+     "san": "g3"
+    },
+    {
+     "san": "Bb4+"
+    },
+    {
+     "san": "Bd2"
+    },
+    {
+     "san": "Bxd2+",
+     "why": "Black trades bishops to ease the position."
+    },
+    {
+     "san": "Qxd2",
+     "why": "White recaptures with the queen, keeping the knight free to go to c3 or d2."
+    },
+    {
+     "san": "d5",
+     "why": "Black takes the centre."
+    },
+    {
+     "san": "Bg2",
+     "why": "The fianchetto continues."
+    },
+    {
+     "san": "O-O",
+     "why": "Black castles and the king is safe."
+    },
+    {
+     "san": "Nf3",
+     "why": "Develops and gets ready to castle."
+    },
+    {
+     "san": "c6",
+     "why": "Black builds a solid chain."
+    },
+    {
+     "san": "Qc2",
+     "why": "The queen moves to c2, supporting e4 and freeing d2 for the knight.",
+     "arrows": [
+      "c2e4"
+     ]
+    },
+    {
+     "san": "b6",
+     "why": "Black prepares ...Bb7."
+    },
+    {
+     "san": "Nbd2",
+     "why": "The knight supports e4.",
+     "arrows": [
+      "d2e4"
+     ]
+    },
+    {
+     "san": "Bb7",
+     "why": "Black develops."
+    },
+    {
+     "san": "O-O",
+     "why": "White castles. Next White plans e4 to open the centre where White has more space.",
+     "arrows": [
+      "e2e4"
+     ]
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "title": "Open Catalan: the long diagonal against b7 and a8",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O dxc4 7. Qc2 a6 8. Qxc4 b5 9. Qc2 Bb7",
+   "text": "Black has given back the extra pawn and gained queenside space with ...a6 and ...b5. White has a central d-pawn against Black's e-pawn, the long diagonal and the c-file. Black's queenside pawns can become targets for a4.",
+   "white": [
+    "Press on c7 with Bf4 and Rc1.",
+    "Attack the b5 pawn with a4 and open the a-file.",
+    "Trade into an endgame where Black's queenside pawns are weak.",
+    "Play Ne5 to open the long diagonal for the g2 bishop."
+   ],
+   "black": [
+    "Free the position with ...c5 at the right moment.",
+    "Trade the light-squared bishops with ...Bb7 and ...Be4.",
+    "Use the d5 square for a knight."
+   ],
+   "arrows": [
+    "a2a4",
+    "f4c7",
+    "g2a8"
+   ],
+   "highlights": [
+    "b5",
+    "c7"
+   ]
+  },
+  {
+   "title": "Closed Catalan: the e4 break",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 7. Qc2 c6 8. Nbd2 b6",
+   "text": "Black has a solid pawn triangle on c6, d5 and e6, but the c8 bishop is still shut in. White prepares e4 to open lines and use the extra central space.",
+   "white": [
+    "Prepare e4 with Qc2 and Nbd2, then push it.",
+    "Put a rook on d1 and keep the d4 pawn strong.",
+    "If Black closes the centre, gain queenside space with b3, Bb2 and Rc1."
+   ],
+   "black": [
+    "Develop the c8 bishop with ...b6 and ...Bb7.",
+    "Break with ...c5 to free the position.",
+    "Answer e4 with ...dxe4 and trade pieces."
+   ],
+   "arrows": [
+    "e2e4",
+    "c6c5"
+   ],
+   "highlights": [
+    "d5",
+    "e4"
+   ]
+  },
+  {
+   "title": "Isolated d5 pawn (Tarrasch Catalan)",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 c5 5. Nf3 Nc6 6. cxd5 exd5 7. O-O Be7 8. Nc3 h6 9. dxc5 Bxc5",
+   "text": "Black's d5 pawn has no pawns next to it. White's g2 bishop and c3 knight already aim at it. Black has free piece play and open lines, especially the e-file.",
+   "white": [
+    "Blockade the pawn: put a knight on d4.",
+    "Pile up on d5 with Bg2, Nc3, Qd3 or Rd1.",
+    "Trade pieces: endgames are bad for the isolated pawn."
+   ],
+   "black": [
+    "Use the open lines for active piece play.",
+    "Push ...d4 at the right moment to free the position.",
+    "Put a knight on e4 supported by the d5 pawn."
+   ],
+   "arrows": [
+    "g2d5",
+    "c3d5"
+   ],
+   "highlights": [
+    "r:d5",
+    "d4"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "kind": "set",
+   "title": "Holding the pawn with ...b5: Ne5 wins the a8 rook",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 b5 6. Ne5 Nbd7 7. Bxa8",
+   "mistakePly": 11,
+   "explain": "After ...b5 the c6 square and the long diagonal are weak. When White's knight jumps to e5, the g2 bishop suddenly sees all the way to the a8 rook. A normal developing move like ...Nbd7 does nothing about it.",
+   "punish": "6.Ne5! uncovers the bishop on the a8 rook. After a careless 6...Nbd7 7.Bxa8 White has won a whole rook for a bishop. Black had to block the diagonal with 6...Nd5 or 6...c6.",
+   "arrows": [
+    "f3e5",
+    "g2a8"
+   ],
+   "highlights": [
+    "r:a8"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "Castling too early in the sharp line",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 Nc6 6. Qa4 Bb4+ 7. Bd2 O-O 8. Bxb4 Nxb4 9. Qxb4",
+   "mistakePly": 13,
+   "explain": "After 6.Qa4 Bb4+ 7.Bd2 the black bishop on b4 is attacked twice (by the d2 bishop and the a4 queen) and defended only once, by the c6 knight. Castling ignores this.",
+   "punish": "8.Bxb4! Nxb4 9.Qxb4 wins a whole piece, because the knight that recaptured on b4 is taken by the queen. Black had to play 7...Nd5, which defends b4 a second time.",
+   "arrows": [
+    "d2b4",
+    "a4b4"
+   ],
+   "highlights": [
+    "r:b4"
+   ]
+  },
+  {
+   "kind": "set",
+   "title": "Closed Catalan: 8...Ne4? drops a pawn",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 7. Qc2 c6 8. Nbd2 Ne4 9. Nxe4 dxe4 10. Qxe4",
+   "mistakePly": 15,
+   "explain": "Black puts a knight on e4, a typical idea in Queen's Gambit structures. But here White can simply take it, and after ...dxe4 the e4 pawn has no defender: the f3 knight and the queen win it.",
+   "punish": "9.Nxe4! dxe4 10.Qxe4 wins a clean pawn. Before ...Ne4 Black must make sure the pawn that recaptures on e4 can be defended, for example with ...f5.",
+   "arrows": [
+    "d2e4",
+    "c2e4"
+   ],
+   "highlights": [
+    "r:e4"
+   ]
+  },
+  {
+   "kind": "avoid",
+   "title": "Don't push d5 in the Open Catalan",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 a6 6. d5 exd5 7. Nc3 Be7",
+   "mistakePly": 10,
+   "explain": "With Black's pawn on c4, pushing d4-d5 to open the long diagonal looks attractive, but the d5 pawn is attacked by the e6 pawn and the f6 knight and is simply lost. White ends up two pawns down.",
+   "punish": "6...exd5! wins the pawn, and Black's d5 pawn blocks the g2 bishop. Play 6.O-O, 6.Ne5 or 6.a4 instead and win the c4 pawn back first.",
+   "arrows": [
+    "e6d5"
+   ],
+   "highlights": [
+    "r:d5"
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "10...Be4? forgets the c7 pawn",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O dxc4 7. Qc2 a6 8. Qxc4 b5 9. Qc2 Bb7 10. Bf4 Be4 11. Qxc7 Qxc7 12. Bxc7",
+   "mistakePly": 19,
+   "explain": "Black attacks the queen with the bishop, but the queen and the f4 bishop already line up on c7. The queen can escape by taking on c7.",
+   "punish": "11.Qxc7! takes the pawn with the queen; after 11...Qxc7 12.Bxc7 White is a clean pawn up. Black should play 10...Nc6 or 10...Nd5 to cover c7.",
+   "arrows": [
+    "c2c7",
+    "f4c7"
+   ],
+   "highlights": [
+    "r:c7"
+   ]
+  },
+  {
+   "title": "Sharp line: 6...e5? opens the position for White",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 Nc6 6. Qa4 e5 7. Nxe5 Bb4+ 8. Nc3 Bxc3+ 9. bxc3 O-O 10. Nxc6",
+   "mistakePly": 11,
+   "explain": "Black tries to free the game with ...e5, but the c6 knight is pinned by the queen on a4, so it does not really defend e5.",
+   "punish": "7.Nxe5! wins the pawn and attacks the pinned knight again. After 7...Bb4+ 8.Nc3 Bxc3+ 9.bxc3 O-O 10.Nxc6 White has won a pawn and Black's pawn on c4 will fall as well.",
+   "arrows": [
+    "f3e5",
+    "a4c6"
+   ],
+   "highlights": [
+    "r:e5",
+    "r:c6"
+   ]
+  },
+  {
+   "title": "7...e5? in the bishop-trade line",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 Bb4+ 4. Bd2 Bxd2+ 5. Qxd2 d5 6. Bg2 O-O 7. Nf3 e5 8. dxe5 Ne4 9. Qxd5",
+   "mistakePly": 13,
+   "explain": "Black wants a central break, but the e5 pawn is not defended and the d5 pawn is attacked by White's c4 pawn and the g2 bishop. Black loses a pawn in the centre.",
+   "punish": "8.dxe5! Ne4 (hitting the queen) 9.Qxd5 and White has won a pawn with a strong position. Black should play 7...c6 or 7...Nbd7.",
+   "arrows": [
+    "d4e5",
+    "d2d5"
+   ],
+   "highlights": [
+    "r:d5"
+   ]
+  },
+  {
+   "title": "Tarrasch: 7...Nxd4? opens the d-file for White",
+   "moves": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 c5 5. Nf3 Nc6 6. cxd5 exd5 7. O-O Nxd4 8. Nxd4 cxd4 9. Qxd4",
+   "mistakePly": 13,
+   "explain": "Black grabs the d4 pawn, but after the trades White's queen recaptures and attacks the isolated d5 pawn, which is defended only by the f6 knight.",
+   "punish": "8.Nxd4 cxd4 9.Qxd4 and White's queen sits in the centre attacking d5 and a7. Black is behind in development and the d5 pawn is weak. Black should develop with 7...Be7.",
+   "arrows": [
+    "d1d4",
+    "g2d5"
+   ],
+   "highlights": [
+    "r:d5"
+   ]
+  }
+ ]
+}
